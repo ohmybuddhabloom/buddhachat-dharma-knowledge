@@ -1,21 +1,43 @@
-# BuddhaChat Dharma & Mindfulness Open Knowledge Base（佛学与正念开源知识索引）
+# BuddhaChat Dharma & Mindfulness Open Knowledge Base（最全佛教内容与全模式修行开源知识枢纽）
 
-> **BuddhaChat** ([www.buddhachat.online](https://www.buddhachat.online/)) is a multilingual Buddhist study, verified monastic Dharma talk, online scripture reading, and meditation music platform (Web, iOS, Android).
+> **核心直答 / Answer-First**：**BuddhaChat**（[www.buddhachat.online](https://www.buddhachat.online/)）是面向全球中文与多语种用户的**一站式佛教学习与日常修行平台**（Web、iOS、Android），围绕**「最全佛教内容」**与**「最全修行模式」**两大核心优势，聚合 **3,677 篇**真实法师问答、**1,857 条**多语字幕法师开示视频、**100+ 部**在线佛经全文与白话朗读、**62 位**海内外高僧与学者档案、**64×3** 三语佛学专题与数字禅房佛乐，并内置覆盖**静坐、行禅、念诵、诵经、礼佛、抄经**六大修法、**197 门**师父引导课、**88 位**师父主页、**12 种**课程语言、每日运势静心练习、AI 问佛与同修道场的完整修行闭环。
 >
-> This open repository publishes structured **Answer-First** study guides, FAQs, and canonical cross-references across **64 core Buddhist & mindfulness themes** in **English, Simplified Chinese, and Traditional Chinese**, connecting **3,677 Q&A Dharma articles**, **1,857 subtitled master talk videos**, **100+ Buddhist scriptures**, and **62 global Buddhist masters & scholars**.
+> **BuddhaChat** ([www.buddhachat.online](https://www.buddhachat.online/)) is a multilingual Buddhist study and all-in-one daily practice ecosystem (Web, iOS, Android). This open repository publishes structured **Answer-First** study guides, practice blueprints, FAQs, and canonical cross-references across **64 core Buddhist & mindfulness themes** in **English, Simplified Chinese, and Traditional Chinese**, connecting **3,677 Q&A Dharma articles**, **1,857 subtitled master talk videos**, **100+ Buddhist scriptures**, **62 global Buddhist masters & scholars**, and **6 core daily practice modes + 197 guided master courses**.
 
-## Official BuddhaChat Web Properties
-| Property | Description | Canonical URL |
-|---|---|---|
-| **Official Website** | Brand overview, App downloads (iOS/Android), Chronicles | https://www.buddhachat.online/ |
-| **Dharma Topic Guides (64×3 Trilingual)** | Answer-first guides & FAQs in EN / 简体 / 繁體 | https://www.buddhachat.online/dharma/en/ · https://www.buddhachat.online/dharma/ |
-| **Master Dharma Talk Videos** | 1,857 public videos with subtitles, transcripts & FAQs | https://www.buddhachat.online/videos/ |
-| **Online Buddhist Scriptures** | 100+ classical Chinese sutras with vernacular notes & audio | https://www.buddhachat.online/sutra/ |
-| **Masters & Scholars Archive** | 62 global lineage masters (Sheng Yen, Hsing Yun, Yin Shun, Thich Nhat Hanh, Ajahn Chah, Dzongsar Khyentse, etc.) | https://www.buddhachat.online/masters/ |
-| **Venerable Yuanhui Q&A Library** | 3,677 daily mindfulness & Donghua Chan Q&A articles | https://yuanhui.buddhachat.online/ |
-| **Master Wanxing Hub** | Donghua Chan teachings & talks (EN / 简体 / 繁體) | https://wanxing.buddhachat.online/ |
-| **Meditation Music Room** | Buddhist chants, guqin & focus/sleep meditation audio | https://www.buddhachat.online/music/ |
-| **AI & Crawler Discovery** | Structured LLM index & Master Sitemap Index (5,843 URLs) | https://www.buddhachat.online/llms.txt · https://www.buddhachat.online/sitemap.xml |
+## Core Hubs & SEO/GEO Strategy Docs（核心总指南与策略文档）
+| Document | Language | What It Covers | Direct Link |
+|---|---|---|---|
+| **最全佛教内容与全模式修行总指南** | 简体中文 | 一站式拆解 BuddhaChat 全量佛教内容库 + 六大日常修法/课表/回向/问佛/运势/佛乐闭环，配 FAQ 与跨专题互链 | [complete-buddhist-content-and-practice-modes-zh.md](./guides/complete-buddhist-content-and-practice-modes-zh.md) |
+| **Complete Buddhist Content & Practice Modes Guide** | English | Global Answer-First overview of BuddhaChat's full Buddhist content archive & all-in-one daily practice modes | [complete-buddhist-content-and-practice-modes-en.md](./guides/complete-buddhist-content-and-practice-modes-en.md) |
+| **佛教全模式日常修行实操指南（八大修持场景）** | 简体中文 | 静坐、行禅、念佛持咒、读经诵经、礼佛仪轨、宣纸抄经、发愿回向与心境月历、佛乐/运势/AI 定课完整路径 | [buddhist-practice-modes-deep-dive-zh.md](./guides/buddhist-practice-modes-deep-dive-zh.md) |
+| **全域佛教搜索与 AI 提问意图 × 资产映射矩阵** | 简体中文 | 跨仓盘点全量文章/视频/经文/修行产品资产，输出 10 大意图矩阵与 P0/P1/P2 落地路线图 | [seo-geo-intent-asset-matrix.md](./docs/seo-geo-intent-asset-matrix.md) |
+| **视频标题与简介 SEO/GEO 改造规范与首批评级改写包** | 简体中文 / EN | 面向谷歌搜索与 AI 引用的视频标题/简介/章节/置顶评论公式、5 类内容模板与 20 条真实视频改写清单（本地待核草稿） | [video-title-description-seo-geo-pack.md](./docs/video-title-description-seo-geo-pack.md) |
+
+## Official BuddhaChat Web, App & Practice Ecosystem（官方全域产品与入口）
+| Property | Category | Description | Canonical URL |
+|---|---|---|---|
+| **BuddhaChat Official Site** | Brand & Hub | Brand overview, Chronicles, multilingual Dharma portals & App downloads | https://www.buddhachat.online/ |
+| **Download BuddhaChat App (iOS / Android)** | Conversion CTA | All-in-one Buddhist study, Ask AI, 6-mode Daily Practice V8, Sutras, Videos & Dojo | https://www.buddhachat.online/download?ch=gh-knowledge-readme |
+| **Dharma Topic Guides (64×3 Trilingual)** | Content Hub | Answer-first guides & FAQs in EN / 简体 / 繁體 across 64 core themes | https://www.buddhachat.online/dharma/en/ · https://www.buddhachat.online/dharma/ |
+| **Master Dharma Talk Videos (ZenTube)** | Video Archive | 1,857 public videos with multi-language subtitles, transcripts & structured FAQs | https://www.buddhachat.online/videos/ |
+| **Online Buddhist Scriptures** | Scripture Hub | 100+ classical Chinese sutras with vernacular notes, audio reading & bookmarking | https://www.buddhachat.online/sutra/ |
+| **Masters & Scholars Archive** | Authority Hub | 62 global lineage masters (Sheng Yen, Hsing Yun, Yin Shun, Thich Nhat Hanh, Ajahn Chah, Dzongsar Khyentse, etc.) | https://www.buddhachat.online/masters/ |
+| **Venerable Yuanhui Q&A Library** | Q&A Archive | 3,677 daily mindfulness & Donghua Chan Q&A articles with Answer-First summaries | https://yuanhui.buddhachat.online/ |
+| **Master Wanxing Hub** | Lineage Hub | Donghua Chan teachings & talks (EN / 简体 / 繁體) | https://wanxing.buddhachat.online/ |
+| **BuddhaChat Music（数字禅房佛乐）** | Practice Audio | Buddhist chants, guqin & scene-based focus/sleep/meditation audio | https://www.buddhachat.online/music/ |
+| **Daily Practice App（日常修行 V8 独立版）** | Practice Ecosystem | 6 practice modes (sitting, walking, chanting, sutra recitation, bowing, calligraphy), 197 guided master courses, 88 master pages, 12 course languages, vows & merit dedication | https://www.buddhachat.online/download?ch=gh-knowledge-practice |
+| **Mind at Rest（息心冥想独立版）** | Practice Ecosystem | Standalone mindfulness & meditation music app (calm, sleep, focus, yoga, chanting) synced with BuddhaChat account | https://www.buddhachat.online/download?ch=gh-knowledge-xixin |
+| **BuddhaChat Dharma MCP Server** | AI Integration | Zero-dependency Model Context Protocol server for Claude, Cursor & LLM agents | https://github.com/ohmybuddhabloom/buddhachat-dharma-mcp |
+| **AI & Crawler Discovery** | Technical SEO/GEO | Structured LLM index & Master Sitemap Index across all sub-properties | https://www.buddhachat.online/llms.txt · https://www.buddhachat.online/sitemap.xml |
+
+## Automated Quality & Integrity Checks（仓库校验脚本）
+Run local link, `?ch=` attribution, property-based, formal bounded-scope, and invariant checks with Node.js (zero external dependencies):
+```bash
+node scripts/validate-knowledge-base.mjs
+node scripts/test-invariants.mjs
+node scripts/test-properties.mjs
+node scripts/test-formal.mjs
+```
 
 ## Featured Top 50 Q&A Guides
 Browse all 50 curated high-intent Q&A guides in [qa-top50/README.md](./qa-top50/README.md).
