@@ -15,6 +15,7 @@ import {
   listMarkdownFiles,
   parseMarkdownLinks,
   validateKnowledgeBase,
+  validateVideoPackContent,
 } from './validate-knowledge-base.mjs';
 
 test('INV-1: Bilingual topic bijection (64 topics/zh === 64 topics/en)', () => {
@@ -122,4 +123,34 @@ test('INV-8: Full knowledge base validator passes including video SEO/GEO local-
   const res = validateKnowledgeBase(DEFAULT_REPO_ROOT);
   assert.equal(res.ok, true, `Validation errors: ${JSON.stringify(res.errors)}`);
   assert.ok(res.stats.videoRewriteExamples >= 20);
+});
+
+test('INV-9: Blocked D-grade videos (UwWNDUfyxL9, 9Gqlxd_VVRp) stay locked and negative mutations fail', () => {
+  const packPath = path.join(DEFAULT_REPO_ROOT, 'docs/video-title-description-seo-geo-pack.md');
+  const raw = fs.readFileSync(packPath, 'utf8');
+
+  // 1. Live file passes
+  assert.equal(validateVideoPackContent(raw).ok, true);
+
+  // 2. Negative mutation: UwWNDUfyxL9 D 级 -> A 级 MUST fail
+  const mutatedUw = raw.replace(/(\[`UwWNDUfyxL9`\][^\n]*?)\*\*D 级\*\*/, '$1**A 级**');
+  assert.notEqual(mutatedUw, raw, 'Mutation setup failed for UwWNDUfyxL9');
+  const resUw = validateVideoPackContent(mutatedUw);
+  assert.equal(resUw.ok, false, 'Mutating UwWNDUfyxL9 from D 级 to A 级 must fail validation');
+  assert.ok(resUw.errors.some(e => e.includes('UwWNDUfyxL9') && e.includes('rating-not-d-grade')));
+
+  // 3. Negative mutation: 9Gqlxd_VVRp D 级 -> B 级 MUST fail
+  const mutated9G = raw.replace(/(\[`9Gqlxd_VVRp`\][^\n]*?)\*\*D 级\*\*/, '$1**B 级**');
+  assert.notEqual(mutated9G, raw, 'Mutation setup failed for 9Gqlxd_VVRp');
+  const res9G = validateVideoPackContent(mutated9G);
+  assert.equal(res9G.ok, false, 'Mutating 9Gqlxd_VVRp from D 级 to B 级 must fail validation');
+  assert.ok(res9G.errors.some(e => e.includes('9Gqlxd_VVRp') && e.includes('rating-not-d-grade')));
+
+  // 4. Negative mutation: removing local-draft-only boundary MUST fail
+  const mutatedDraft = raw.replaceAll('本地待核草稿', '草稿');
+  assert.equal(validateVideoPackContent(mutatedDraft).ok, false);
+
+  // 5. Negative mutation: removing drama pause-point boundary MUST fail
+  const mutatedPause = raw.replaceAll('负责人批准前不', '稍后');
+  assert.equal(validateVideoPackContent(mutatedPause).ok, false);
 });

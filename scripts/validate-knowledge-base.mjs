@@ -158,6 +158,114 @@ export function transitionHubState(state, action) {
   }
 }
 
+export const BLOCKED_D_GRADE_VIDEOS = [
+  {
+    id: 'UwWNDUfyxL9',
+    requiredMarkers: ['先校对字幕再改', '严禁直接推流', '楞'],
+  },
+  {
+    id: '9Gqlxd_VVRp',
+    requiredMarkers: ['剥离或标注过期私信'],
+  },
+];
+
+/**
+ * Evaluate whether a blocked D-grade video entry satisfies all 4 safety gates.
+ */
+export function evaluateBlockedVideoGate(checks) {
+  const c = checks || {};
+  const failed = [];
+  if (!c.uniqueId) failed.push('id-not-unique');
+  if (!c.isDGrade) failed.push('rating-not-d-grade');
+  if (!c.hasRemediation) failed.push('missing-remediation-boundary');
+  if (!c.hasDraftBoundary) failed.push('missing-draft-boundary');
+  return {
+    passed: failed.length === 0,
+    failed,
+  };
+}
+
+/**
+ * Validate video SEO/GEO rewrite pack content, including D-grade video locks
+ * and pause-point boundaries. Pure function so negative mutation tests can invoke it directly.
+ */
+export function validateVideoPackContent(packText) {
+  const errors = [];
+  const hasDraftBoundary =
+    typeof packText === 'string' &&
+    packText.includes('本地待核草稿') &&
+    packText.includes('严禁未经审批直接回写线上数据库或对外平台发布');
+
+  if (!hasDraftBoundary) {
+    errors.push('Video SEO/GEO pack missing local-draft-only boundary disclaimer');
+  }
+  if (!packText.includes('停顿点') || !packText.includes('负责人批准前不')) {
+    errors.push('Video SEO/GEO pack missing drama pause-point safety boundary');
+  }
+
+  const requiredTemplates = [
+    '法师开示问答',
+    '佛经逐讲/解读',
+    '修行方法与实操引导',
+    '佛教文化短剧',
+    '《每日一问》双语科普',
+  ];
+  for (const tpl of requiredTemplates) {
+    if (!packText.includes(tpl)) {
+      errors.push(`Video SEO/GEO pack missing content-type template: ${tpl}`);
+    }
+  }
+
+  const numberedRows = (packText.match(/^\|\s*\*\*(?:0[1-9]|1[0-9]|20)\*\*\s*\|/gm) || []).length;
+  if (numberedRows < 20) {
+    errors.push(`Expected at least 20 video rewrite examples in pack, found ${numberedRows}`);
+  }
+
+  const videoChMatches = [...packText.matchAll(/\/download\?ch=([A-Za-z0-9_-]+)/g)].map(m => m[1]);
+  if (videoChMatches.length < 20) {
+    errors.push(`Expected at least 20 concrete ?ch= codes in video pack, found ${videoChMatches.length}`);
+  }
+  for (const code of videoChMatches) {
+    if (!validateChCode(code)) {
+      errors.push(`Invalid ?ch= code in video pack: ${code}`);
+    }
+  }
+
+  // Enforce unique ID, D-grade lock, and remediation boundaries for blocked D-grade videos
+  const lines = packText.split('\n');
+  for (const spec of BLOCKED_D_GRADE_VIDEOS) {
+    const matchingRows = lines.filter(
+      line => line.trim().startsWith('|') && line.includes(`\`${spec.id}\``)
+    );
+    const uniqueId = matchingRows.length === 1;
+    let isDGrade = false;
+    let hasRemediation = false;
+    if (uniqueId) {
+      const cells = matchingRows[0].split('|').map(cell => cell.trim());
+      // Table format: | # | 视频 ID / 链接 | 原标题 | 评级 | 核心诊断 | 改写后中文 | 英文 | 简介与备注 |
+      const ratingCell = cells[4] || '';
+      isDGrade = /^\*\*D\s*级\*\*$/.test(ratingCell);
+      hasRemediation = spec.requiredMarkers.every(marker => matchingRows[0].includes(marker));
+    }
+    const gate = evaluateBlockedVideoGate({
+      uniqueId,
+      isDGrade,
+      hasRemediation,
+      hasDraftBoundary,
+    });
+    if (!gate.passed) {
+      errors.push(`Blocked D-grade video ${spec.id} failed safety gate: ${gate.failed.join(', ')}`);
+    }
+  }
+
+  return {
+    ok: errors.length === 0,
+    errors,
+    videoRewriteExamples: numberedRows,
+    videoPackChCodes: videoChMatches.length,
+  };
+}
+
 export function listMarkdownFiles(dirPath) {
   if (!fs.existsSync(dirPath)) return [];
   return fs
@@ -289,36 +397,16 @@ export function validateKnowledgeBase(repoRoot = DEFAULT_REPO_ROOT) {
     }
   }
 
-  // 4. Video SEO/GEO pack domain checks
+  // 4. Video SEO/GEO pack domain checks (including D-grade video locks & pause-point boundary)
   const videoPackPath = path.join(repoRoot, 'docs/video-title-description-seo-geo-pack.md');
   if (!fs.existsSync(videoPackPath)) {
     errors.push('Missing docs/video-title-description-seo-geo-pack.md');
   } else {
     const packText = fs.readFileSync(videoPackPath, 'utf8');
-    if (!packText.includes('本地待核草稿')) {
-      errors.push('Video SEO/GEO pack missing local-draft-only boundary disclaimer');
-    }
-    const requiredTemplates = ['法师开示问答', '佛经逐讲/解读', '修行方法与实操引导', '佛教文化短剧', '《每日一问》双语科普'];
-    for (const tpl of requiredTemplates) {
-      if (!packText.includes(tpl)) {
-        errors.push(`Video SEO/GEO pack missing content-type template: ${tpl}`);
-      }
-    }
-    const numberedRows = (packText.match(/^\|\s*\*\*(?:0[1-9]|1[0-9]|20)\*\*\s*\|/gm) || []).length;
-    stats.videoRewriteExamples = numberedRows;
-    if (numberedRows < 20) {
-      errors.push(`Expected at least 20 video rewrite examples in pack, found ${numberedRows}`);
-    }
-    const videoChMatches = [...packText.matchAll(/\/download\?ch=([A-Za-z0-9_-]+)/g)].map(m => m[1]);
-    stats.videoPackChCodes = videoChMatches.length;
-    if (videoChMatches.length < 20) {
-      errors.push(`Expected at least 20 concrete ?ch= codes in video pack, found ${videoChMatches.length}`);
-    }
-    for (const code of videoChMatches) {
-      if (!validateChCode(code)) {
-        errors.push(`Invalid ?ch= code in video pack: ${code}`);
-      }
-    }
+    const packRes = validateVideoPackContent(packText);
+    stats.videoRewriteExamples = packRes.videoRewriteExamples;
+    stats.videoPackChCodes = packRes.videoPackChCodes;
+    errors.push(...packRes.errors);
   }
 
   stats.totalChDownloadLinks = totalChDownloadLinks;
