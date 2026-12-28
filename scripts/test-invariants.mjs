@@ -160,7 +160,10 @@ const pages = ['.', 'topics/zh', 'topics/en', 'qa-top50', 'guides', 'docs']
   .map(file => [path.relative(DEFAULT_REPO_ROOT, file), fs.readFileSync(file, 'utf8')]);
 
 test('INV-10: public pages omit staff instructions, local paths and private endpoints', () => {
-  const internal = /按[\p{Script=Han}]{1,4}要求|(?:~|\/Users|\/home|\/private\/tmp)\/|[a-z]:\\Users\\|localhost|\b(?:127|10|192\.168|172\.(?:1[6-9]|2\d|3[01]))\.\d+\.\d+|\.(?:internal|local)\b/iu;
+  const internal = /按(?:照)?(?![照你我他她])\p{Script=Han}{1,4}要求|(?:~|\/Users|\/home|\/private\/tmp)\/|[a-z]:\\Users\\|localhost|\b(?:(?:127|10)\.\d+|192\.168|172\.(?:1[6-9]|2\d|3[01])|100\.(?:6[4-9]|[7-9]\d|1[01]\d|12[0-7]))\.\d+\.\d+|\.(?:internal|local)\b/iu;
+  assert.ok(internal.test('按某要求暂停'));
+  assert.ok(internal.test('按照某某要求暂停'));
+  assert.ok(!internal.test('不要指望家人按照你要求的样子生活'));
   assert.deepEqual(pages.filter(([, text]) => internal.test(text)).map(([file]) => file), []);
 });
 
