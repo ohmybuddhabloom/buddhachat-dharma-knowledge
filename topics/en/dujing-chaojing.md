@@ -25,9 +25,11 @@ Careful copying slows mental activity, steadies breathing, and trains sustained 
 Treat confusion as part of learning rather than a reason to stop. Consult reliable dictionaries, commentaries, or qualified teachers, and write down questions as they arise. Read the surrounding passages and return to difficult ideas after building more context. Buddhist texts contain layers of meaning, so patient, honest study is more valuable than pretending to understand everything immediately.
 
 ## Related Master Dharma Talks (with Multilingual Subtitles)
-- [你屬於3類佛教徒中的哪一類？](https://www.buddhachat.online/videos/video/GqCdjJ0Q7H3) — 釋源慧
-- [佛音-光明真言](https://www.buddhachat.online/videos/video/Ri8jYz2aLQ2) — 正心正念
-- [诵经要净口](https://www.buddhachat.online/videos/video/pFACrA2t8y8) — 妙华法师
-- [要如何看待「以巴利文為神聖性」的問題？【精華】——法藏法师](https://www.buddhachat.online/videos/video/XtKnxxRT9cx) — 法藏法师
-- [file_example_MP4_480_1_5MG](https://www.buddhachat.online/videos/video/RC_DqrYFaOV) — XMHX8D
-- [弹古琴｜真严法师](https://www.buddhachat.online/videos/video/Lk4IkpIhkTm) — 真严法师
+
+These are video titles. They describe the speakers’ views and are not scripture quotations.
+
+- [你屬於3類佛教徒中的哪一類？](https://www.buddhachat.online/videos/video/GqCdjJ0Q7H3)
+- [佛音-光明真言](https://www.buddhachat.online/videos/video/Ri8jYz2aLQ2)
+- [诵经要净口](https://www.buddhachat.online/videos/video/pFACrA2t8y8)
+- [要如何看待「以巴利文為神聖性」的問題？【精華】——法藏法师](https://www.buddhachat.online/videos/video/XtKnxxRT9cx)
+- [弹古琴｜真严法师](https://www.buddhachat.online/videos/video/Lk4IkpIhkTm)

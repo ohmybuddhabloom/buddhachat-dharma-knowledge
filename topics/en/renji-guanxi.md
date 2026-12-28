@@ -25,9 +25,12 @@ A healthy boundary clearly communicates what you can and cannot accept while con
 Pause long enough to identify your emotions, then separate observable facts from assumptions or stories. State your needs and limits calmly and specifically. Mindful communication does not eliminate disagreement; it keeps the conversation focused on understanding and repair rather than blame or winning.
 
 ## Related Master Dharma Talks (with Multilingual Subtitles)
-- [把所遇的每一段緣分，都轉化為善因](https://www.buddhachat.online/videos/video/4Q7XcilZJl9) — 釋源慧
-- [如何面對“糟糕”的家庭關係？](https://www.buddhachat.online/videos/video/edS1vFb1h64) — 釋源慧
-- [對於脫口而出的話，說話以後又後悔怎麼辦？](https://www.buddhachat.online/videos/video/wSb_xpN3A1F) — 釋源慧
-- [在工作中，遇到与自己合不来的人怎么办？](https://www.buddhachat.online/videos/video/evzejQsAJm1) — 釋源慧
-- [不要總是把自己困在壞事裏，而忽視那些好事](https://www.buddhachat.online/videos/video/cVksx9eBHGo) — 釋源慧
-- [宗教有“門戶之見”嗎？](https://www.buddhachat.online/videos/video/k8Gvg6NhLZm) — 釋源慧
+
+These are video titles. They describe the speakers’ views and are not scripture quotations.
+
+- [把所遇的每一段緣分，都轉化為善因](https://www.buddhachat.online/videos/video/4Q7XcilZJl9)
+- [如何面對“糟糕”的家庭關係？](https://www.buddhachat.online/videos/video/edS1vFb1h64)
+- [對於脫口而出的話，說話以後又後悔怎麼辦？](https://www.buddhachat.online/videos/video/wSb_xpN3A1F)
+- [在工作中，遇到与自己合不来的人怎么办？](https://www.buddhachat.online/videos/video/evzejQsAJm1)
+- [不要總是把自己困在壞事裏，而忽視那些好事](https://www.buddhachat.online/videos/video/cVksx9eBHGo)
+- [宗教有“門戶之見”嗎？](https://www.buddhachat.online/videos/video/k8Gvg6NhLZm)

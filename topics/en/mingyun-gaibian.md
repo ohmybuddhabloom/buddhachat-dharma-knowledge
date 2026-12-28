@@ -25,9 +25,12 @@ No. Buddhist teaching does not reduce suffering to personal blame. Illness, pove
 Begin by observing how thoughts, emotions, and habits influence your actions. Notice patterns that create harm or repeatedly produce distress, then practice restraint, mindfulness, generosity, and compassion. Pair inner change with concrete action in relationships, work, and community. Buddhist wisdom favors transforming causes step by step rather than merely wishing for a different outcome.
 
 ## Related Master Dharma Talks (with Multilingual Subtitles)
-- [为什么要发愿？愿力真的可以大过业力吗？](https://www.buddhachat.online/videos/video/PhysAv9okH0) — 釋源慧
-- [我們究竟為什麼會輪回？ 如何才能不再輪回？](https://www.buddhachat.online/videos/video/5V7cFHdcKF0) — 釋源慧
-- [永远不要美化那条你未走过的路](https://www.buddhachat.online/videos/video/fJLyMhi8tmm) — 釋源慧
-- [不要把注意力放在結果上，你只管種下善因](https://www.buddhachat.online/videos/video/egPe9lREX62) — 釋源慧
-- [在重复中雕刻生命深度——源慧法师](https://www.buddhachat.online/videos/video/cro8QE4rJdF) — 釋源慧
-- [人与人的差距藏在重复之中——源慧法师](https://www.buddhachat.online/videos/video/J7IhBti4oAr) — 釋源慧
+
+These are video titles. They describe the speakers’ views and are not scripture quotations.
+
+- [为什么要发愿？愿力真的可以大过业力吗？](https://www.buddhachat.online/videos/video/PhysAv9okH0)
+- [我們究竟為什麼會輪回？ 如何才能不再輪回？](https://www.buddhachat.online/videos/video/5V7cFHdcKF0)
+- [永远不要美化那条你未走过的路](https://www.buddhachat.online/videos/video/fJLyMhi8tmm)
+- [不要把注意力放在結果上，你只管種下善因](https://www.buddhachat.online/videos/video/egPe9lREX62)
+- [在重复中雕刻生命深度——源慧法师](https://www.buddhachat.online/videos/video/cro8QE4rJdF)
+- [人与人的差距藏在重复之中——源慧法师](https://www.buddhachat.online/videos/video/J7IhBti4oAr)

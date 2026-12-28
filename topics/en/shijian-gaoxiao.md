@@ -25,9 +25,12 @@ Begin with a short daily practice. Choose the breath, body sensations, or sound 
 Treat wandering attention as part of practice rather than as failure. When you realize you have drifted, acknowledge the thought without criticizing yourself, then return to the breath, sound, or movement you were observing. The repeated return is the training itself, gradually strengthening awareness and reducing reactivity.
 
 ## Related Master Dharma Talks (with Multilingual Subtitles)
-- [身心不合一，则难以安住](https://www.buddhachat.online/videos/video/BPrChGFtfNy) — 釋源慧
-- [打坐仅仅只是坐着不动吗？](https://www.buddhachat.online/videos/video/_yM3ps8SflQ) — 釋源慧
-- [真正的修行，修的是这3种能力——源慧法师](https://www.buddhachat.online/videos/video/VjIoRaCfgbe) — 釋源慧
-- [为什么容易被外在的声音干扰？应该怎么办？](https://www.buddhachat.online/videos/video/ecMMjMgmiFg) — 釋源慧
-- [观想和妄想的区别是什么？](https://www.buddhachat.online/videos/video/FY4VYAKhJZb) — 釋源慧
-- [你所有的後悔，其實都是因為你的散亂](https://www.buddhachat.online/videos/video/pgCUAWdqQkm) — 釋源慧
+
+These are video titles. They describe the speakers’ views and are not scripture quotations.
+
+- [身心不合一，则难以安住](https://www.buddhachat.online/videos/video/BPrChGFtfNy)
+- [打坐仅仅只是坐着不动吗？](https://www.buddhachat.online/videos/video/_yM3ps8SflQ)
+- [真正的修行，修的是这3种能力——源慧法师](https://www.buddhachat.online/videos/video/VjIoRaCfgbe)
+- [为什么容易被外在的声音干扰？应该怎么办？](https://www.buddhachat.online/videos/video/ecMMjMgmiFg)
+- [观想和妄想的区别是什么？](https://www.buddhachat.online/videos/video/FY4VYAKhJZb)
+- [你所有的後悔，其實都是因為你的散亂](https://www.buddhachat.online/videos/video/pgCUAWdqQkm)

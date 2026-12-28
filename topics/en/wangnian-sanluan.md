@@ -25,9 +25,12 @@ Dullness often includes heavy eyelids, mental fog, and a relaxed but unmoving bo
 Usually, no. Frequent distraction can itself become another object of struggle. First stabilize your chosen object and keep the return simple and gentle. If agitation or dullness persists despite sensible adjustments, consult an experienced teacher rather than forcing yourself through repeated methods.
 
 ## Related Master Dharma Talks (with Multilingual Subtitles)
-- [日常生活中，如何做到觉照？](https://www.buddhachat.online/videos/video/2xca5iBPtCs) — 釋源慧
-- [让自己成为一个观察者](https://www.buddhachat.online/videos/video/DlGKGuuChQI) — 釋源慧
-- [向内观照，并不仅仅只是在心里自问自答](https://www.buddhachat.online/videos/video/N2qIp7wnUEJ) — 釋源慧
-- [不要讓自己活在無意識的慣性中](https://www.buddhachat.online/videos/video/FP6J2UQJygT) — 釋源慧
-- [不要給你的負面想法注入能量](https://www.buddhachat.online/videos/video/2LfcUyweNgH) — 釋源慧
-- [具備這3種能力，才算得上真正的實修](https://www.buddhachat.online/videos/video/_bocR21ajqH) — 釋源慧
+
+These are video titles. They describe the speakers’ views and are not scripture quotations.
+
+- [日常生活中，如何做到觉照？](https://www.buddhachat.online/videos/video/2xca5iBPtCs)
+- [让自己成为一个观察者](https://www.buddhachat.online/videos/video/DlGKGuuChQI)
+- [向内观照，并不仅仅只是在心里自问自答](https://www.buddhachat.online/videos/video/N2qIp7wnUEJ)
+- [不要讓自己活在無意識的慣性中](https://www.buddhachat.online/videos/video/FP6J2UQJygT)
+- [不要給你的負面想法注入能量](https://www.buddhachat.online/videos/video/2LfcUyweNgH)
+- [具備這3種能力，才算得上真正的實修](https://www.buddhachat.online/videos/video/_bocR21ajqH)

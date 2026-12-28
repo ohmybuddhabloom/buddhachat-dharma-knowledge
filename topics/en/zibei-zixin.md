@@ -25,9 +25,12 @@ No. Acceptance is not permission to avoid growth or tolerate harmful behavior. I
 Genuine confidence grows from valuing yourself, recognizing your capacity for wise action, and making choices that align with your values. It does not require feeling superior to everyone else. Regular meaningful action, reflection on your growth, and learning from failure create a steadier and more trustworthy sense of inner strength.
 
 ## Related Master Dharma Talks (with Multilingual Subtitles)
-- [不要让自己活在被人评价的感受里——源慧法师](https://www.buddhachat.online/videos/video/eELOQ769gxt) — 釋源慧
-- [禪修答疑：不要把你的情緒和念頭當做是你自己.](https://www.buddhachat.online/videos/video/HflP4e297nA) — 釋源慧
-- [禪修答疑：不要被煩惱「偷」走你的能量.](https://www.buddhachat.online/videos/video/tyl8oRa9DeL) — 釋源慧
-- [不要活在和别人的比较之中——源慧法师](https://www.buddhachat.online/videos/video/vjdgjU3H9I5) — 釋源慧
-- [活得像个孩子的人，其实是拥有更高灵性的人——源慧法师](https://www.buddhachat.online/videos/video/qyDK6914FVk) — 釋源慧
-- [去體驗人生的過程，而非執著某種結果](https://www.buddhachat.online/videos/video/McUFCuRVGp5) — 釋源慧
+
+These are video titles. They describe the speakers’ views and are not scripture quotations.
+
+- [不要让自己活在被人评价的感受里——源慧法师](https://www.buddhachat.online/videos/video/eELOQ769gxt)
+- [禪修答疑：不要把你的情緒和念頭當做是你自己.](https://www.buddhachat.online/videos/video/HflP4e297nA)
+- [禪修答疑：不要被煩惱「偷」走你的能量.](https://www.buddhachat.online/videos/video/tyl8oRa9DeL)
+- [不要活在和别人的比较之中——源慧法师](https://www.buddhachat.online/videos/video/vjdgjU3H9I5)
+- [活得像个孩子的人，其实是拥有更高灵性的人——源慧法师](https://www.buddhachat.online/videos/video/qyDK6914FVk)
+- [去體驗人生的過程，而非執著某種結果](https://www.buddhachat.online/videos/video/McUFCuRVGp5)

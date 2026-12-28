@@ -25,9 +25,11 @@ No. Buddhist practice does not require shutting down emotions. The aim is to rec
 Begin by creating a brief pause and honestly naming what is present in body and mind. Notice the trigger, the emotion, and the story that accompanies it. Practice applying cause-and-effect insight and compassion, especially during small daily situations. Consistent attention weakens automatic reactions and gradually replaces grasping, hostility, and confusion with more balanced choices.
 
 ## Related Master Dharma Talks (with Multilingual Subtitles)
-- [禪修答疑：對抗貪欲就是要捨棄一切美好嗎？](https://www.buddhachat.online/videos/video/xpjW9etcYzr) — 釋源慧
-- [把负面情绪当作“贼”](https://www.buddhachat.online/videos/video/UktHkg_G0va) — 釋源慧
-- [职场中什么会被小人算计被领导打压？——源慧法师](https://www.buddhachat.online/videos/video/gfuBvKMI39C) — 釋源慧
-- [禪修答疑：不要被煩惱「偷」走你的能量.](https://www.buddhachat.online/videos/video/tyl8oRa9DeL) — 釋源慧
-- [时刻当心你的起心动念——源慧法师](https://www.buddhachat.online/videos/video/Jc0AVhjfRi0) — 釋源慧
-- [如何才能从逆境或负面情绪中解脱出来？——源慧法师](https://www.buddhachat.online/videos/video/EZMkZ7hx11S) — 釋源慧
+
+These are video titles. They describe the speakers’ views and are not scripture quotations.
+
+- [把负面情绪当作“贼”](https://www.buddhachat.online/videos/video/UktHkg_G0va)
+- [职场中什么会被小人算计被领导打压？——源慧法师](https://www.buddhachat.online/videos/video/gfuBvKMI39C)
+- [禪修答疑：不要被煩惱「偷」走你的能量.](https://www.buddhachat.online/videos/video/tyl8oRa9DeL)
+- [时刻当心你的起心动念——源慧法师](https://www.buddhachat.online/videos/video/Jc0AVhjfRi0)
+- [如何才能从逆境或负面情绪中解脱出来？——源慧法师](https://www.buddhachat.online/videos/video/EZMkZ7hx11S)

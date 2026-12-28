@@ -25,9 +25,11 @@ Choose vegetable, tofu, mushroom, or fried tofu sushi without animal flesh, and 
 Not automatically. The central question is whether the work directly supports killing or cruelty toward animals. Some Buddhist business owners prioritize plant-based menus, humane sourcing, waste reduction, and responsible supply chains. Ethical discernment is more useful than assuming every restaurant role causes identical harm.
 
 ## Related Master Dharma Talks (with Multilingual Subtitles)
-- [小庙虽小，但也是温暖的家——普愿禅寺](https://www.buddhachat.online/videos/video/2kUs3cyoWT2) — 真严法师
-- [真严法师与流浪动物的缘分——普愿禅寺](https://www.buddhachat.online/videos/video/_r4ukmYaDjo) — 真严法师
-- [师傅烙饼子——真严法师](https://www.buddhachat.online/videos/video/ql_J4PVx708) — 真严法师
-- [鹦鹉小课堂-鹦鹉喜欢用头上白色的东西到处蹭怎么办——真严法师](https://www.buddhachat.online/videos/video/pifaFeOtn2q) — 真严法师
-- [供斋｜真严法师](https://www.buddhachat.online/videos/video/9Gqlxd_VVRp) — 真严法师
-- [生活方式-合理饮食｜真严法师](https://www.buddhachat.online/videos/video/1Wb5IHxMa6j) — 真严法师
+
+These are video titles. They describe the speakers’ views and are not scripture quotations.
+
+- [小庙虽小，但也是温暖的家——普愿禅寺](https://www.buddhachat.online/videos/video/2kUs3cyoWT2)
+- [真严法师与流浪动物的缘分——普愿禅寺](https://www.buddhachat.online/videos/video/_r4ukmYaDjo)
+- [师傅烙饼子——真严法师](https://www.buddhachat.online/videos/video/ql_J4PVx708)
+- [鹦鹉小课堂-鹦鹉喜欢用头上白色的东西到处蹭怎么办——真严法师](https://www.buddhachat.online/videos/video/pifaFeOtn2q)
+- [生活方式-合理饮食｜真严法师](https://www.buddhachat.online/videos/video/1Wb5IHxMa6j)

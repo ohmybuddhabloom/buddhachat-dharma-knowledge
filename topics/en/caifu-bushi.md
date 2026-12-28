@@ -25,9 +25,11 @@ No. A purer form of giving flows from compassion rather than transactional expec
 Offerings can support monks, teachers, or practitioners, but they do not purchase special status or guarantee liberation. Approach them with respect, clarity, and sincere motivation, while avoiding exaggerated claims, impulsive spending, or the belief that merit is a commodity to be traded.
 
 ## Related Master Dharma Talks (with Multilingual Subtitles)
-- [人最难修行的就是布施？——万行法师](https://www.buddhachat.online/videos/video/uhbkZS0t49q) — 萬行法師 Master WanXing
-- [跨越东西方弘法：照初长老的国际佛教之路｜第一期](https://www.buddhachat.online/videos/video/178253c2943) — 大鹏高僧传
-- [怎么找到自己发展的独特路线——万行法师](https://www.buddhachat.online/videos/video/EHwLxkYMMOX) — 萬行法師 Master WanXing
-- [修行人应该如何看待金钱？——源慧法师](https://www.buddhachat.online/videos/video/7zeh8jqe9tE) — 釋源慧
-- [面对负债如何应对——源慧法师](https://www.buddhachat.online/videos/video/ApWnTY_Y4QP) — 釋源慧
-- [关于精神与物质——源慧法师](https://www.buddhachat.online/videos/video/0_1MBWzmOGG) — 釋源慧
+
+These are video titles. They describe the speakers’ views and are not scripture quotations.
+
+- [人最难修行的就是布施？——万行法师](https://www.buddhachat.online/videos/video/uhbkZS0t49q)
+- [跨越东西方弘法：照初长老的国际佛教之路｜第一期](https://www.buddhachat.online/videos/video/178253c2943)
+- [怎么找到自己发展的独特路线——万行法师](https://www.buddhachat.online/videos/video/EHwLxkYMMOX)
+- [面对负债如何应对——源慧法师](https://www.buddhachat.online/videos/video/ApWnTY_Y4QP)
+- [关于精神与物质——源慧法师](https://www.buddhachat.online/videos/video/0_1MBWzmOGG)

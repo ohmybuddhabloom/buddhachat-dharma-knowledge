@@ -25,9 +25,12 @@ A busy mind is not a sign of failure. Notice that you have wandered, perhaps not
 Start with five or ten minutes at a regular time and gradually extend the practice as it becomes natural. Consistency matters more than long or impressive sessions. Brief practice during commutes, meals, or breaks can also reconnect you with the present and reinforce a mindful daily routine.
 
 ## Related Master Dharma Talks (with Multilingual Subtitles)
-- [【源慧法师】真正的佛法只有一句话](https://www.buddhachat.online/videos/video/3ZgQg9ex6xN) — 釋源慧
-- [心是什么？如何安住？](https://www.buddhachat.online/videos/video/0RrWeAeo8sI) — 釋源慧
-- [找到你兜裡本來就有的那“一千塊”](https://www.buddhachat.online/videos/video/Uk0ToV2yKPe) — 釋源慧
-- [身心不合一，则难以安住](https://www.buddhachat.online/videos/video/BPrChGFtfNy) — 釋源慧
-- [打坐仅仅只是坐着不动吗？](https://www.buddhachat.online/videos/video/_yM3ps8SflQ) — 釋源慧
-- [真正的修行，修的是这3种能力——源慧法师](https://www.buddhachat.online/videos/video/VjIoRaCfgbe) — 釋源慧
+
+These are video titles. They describe the speakers’ views and are not scripture quotations.
+
+- [【源慧法师】真正的佛法只有一句话](https://www.buddhachat.online/videos/video/3ZgQg9ex6xN)
+- [心是什么？如何安住？](https://www.buddhachat.online/videos/video/0RrWeAeo8sI)
+- [找到你兜裡本來就有的那“一千塊”](https://www.buddhachat.online/videos/video/Uk0ToV2yKPe)
+- [身心不合一，则难以安住](https://www.buddhachat.online/videos/video/BPrChGFtfNy)
+- [打坐仅仅只是坐着不动吗？](https://www.buddhachat.online/videos/video/_yM3ps8SflQ)
+- [真正的修行，修的是这3种能力——源慧法师](https://www.buddhachat.online/videos/video/VjIoRaCfgbe)

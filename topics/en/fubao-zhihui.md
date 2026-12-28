@@ -25,9 +25,12 @@ No. Good actions build merit and can purify the mind, but they do not automatica
 Begin with simple, consistent practices: keep basic ethical precepts, offer generosity, spend a few minutes in meditation, and observe thoughts without identification. Study teachings on cause and condition, impermanence, and compassion. Avoid treating spiritual practice as a means of gaining status or supernatural benefits; let every practice deepen responsibility, clarity, and care for others.
 
 ## Related Master Dharma Talks (with Multilingual Subtitles)
-- [人最难修行的就是布施？——万行法师](https://www.buddhachat.online/videos/video/uhbkZS0t49q) — 萬行法師 Master WanXing
-- [真正的贵人要靠自己感召——源慧法师](https://www.buddhachat.online/videos/video/lCiaqSBWx6w) — 釋源慧
-- [小小的寺庙，也是流浪毛孩子的温暖之家。-真严法师](https://www.buddhachat.online/videos/video/uxZ3hkJyu8E) — 真严法师
-- [快樂哪裡來](https://www.buddhachat.online/videos/video/Rp2qxeghiHC) — 星雲大師 (Venerable Master Hsing Yun)
-- [每个人都有千百亿化身——万行法师](https://www.buddhachat.online/videos/video/KCRSjMgjKhQ) — 萬行法師 Master WanXing
-- [化太岁｜真严法师](https://www.buddhachat.online/videos/video/Gzy5kQXIHN9) — 真严法师
+
+These are video titles. They describe the speakers’ views and are not scripture quotations.
+
+- [人最难修行的就是布施？——万行法师](https://www.buddhachat.online/videos/video/uhbkZS0t49q)
+- [真正的贵人要靠自己感召——源慧法师](https://www.buddhachat.online/videos/video/lCiaqSBWx6w)
+- [小小的寺庙，也是流浪毛孩子的温暖之家。-真严法师](https://www.buddhachat.online/videos/video/uxZ3hkJyu8E)
+- [快樂哪裡來](https://www.buddhachat.online/videos/video/Rp2qxeghiHC)
+- [每个人都有千百亿化身——万行法师](https://www.buddhachat.online/videos/video/KCRSjMgjKhQ)
+- [化太岁｜真严法师](https://www.buddhachat.online/videos/video/Gzy5kQXIHN9)
