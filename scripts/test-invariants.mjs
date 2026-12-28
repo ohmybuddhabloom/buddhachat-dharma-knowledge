@@ -190,6 +190,6 @@ test('INV-12: quoted passages use the cited editions and omit stale personal sol
   ];
   for (const [file, excerpt] of readings) assert.ok(corpus.get(file).includes(excerpt), file);
   for (const [file, text] of pages) {
-    assert.doesNotMatch(text, /私信联系|六耳圆通|《无量庄严经》|six perfections of hearing|Infinite Ornament Sutra/i, file);
+    assert.doesNotMatch(text, /私信联系|《断文经》|六耳圆通|《无量庄严经》|six perfections of hearing|Infinite Ornament Sutra/i, file);
   }
 });

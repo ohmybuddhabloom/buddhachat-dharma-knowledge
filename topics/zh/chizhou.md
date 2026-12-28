@@ -40,11 +40,11 @@
 ## 精选法师开示视频
 - [愣嚴咒](https://www.buddhachat.online/videos/video/UwWNDUfyxL9)（正心正念）— 现有字幕仅重复“咒语”编号，没有可辨识的经文或义理内容；只能确认主题标注为《楞严咒》，不能据此推断具体持咒方法、功效或修持要求。
 - [一念之转——东华禅](https://www.buddhachat.online/videos/video/aaii9OvBSuu)（萬行法師 Master WanXing）— 改变不必追求一步到位。先从整理内心、减少习气干扰等具体行动开始，以稳定持续的修持代替急躁求快；正如快就是慢、慢就是快，稳住脚步才能走得更远。
-- [佛音-光明真言](https://www.buddhachat.online/videos/video/Ri8jYz2aLQ2)（正心正念）— 这段视频呈现的是《光明真言》的重复持诵，内容包含“班扎咕噜”“玛哈穆德拉”“玛尼贝美”等音节，以及金刚上师莲花悉地、毗卢遮那等名称。字幕未展
+- [佛音-光明真言](https://www.buddhachat.online/videos/video/Ri8jYz2aLQ2)（正心正念）— 视频为持诵录音。题名沿用视频标题，未校定的音节不作经文引用。
 - [诵经要净口](https://www.buddhachat.online/videos/video/pFACrA2t8y8)（妙华法师）— 妙华法师提醒，在家诵经前应先念净口业真言，以净口业；若日常吃肉、饮酒、抽烟或嚼槟榔，更要先清净口业，再开始诵经，并逐渐熟读真言。
 - [宠物去世后如何安葬——真严法师](https://www.buddhachat.online/videos/video/SVd_dj1BqRR)（真严法师）— 真严法师介绍，寺院收养的流浪猫狗去世后，一般依佛教仪轨安葬，可土葬也可火葬。通常先念佛号与咒、撒金光沙，待身体柔软后择地安葬，并始终以慈悲心
 - [心诚则灵](https://www.buddhachat.online/videos/video/ztrYtC72mdq)（妙华法师）— 妙华法师以老和尚、佛牙迎请和大佛开光时的见闻，说明修行与感应难以用有限知识一概解释。面对暂时无法理解的现象，应允许悬置存疑，不必强行下结论。
 - [持咒 简单的修行办法](https://www.buddhachat.online/videos/video/ymhQRXBXHyv)（妙华法师）— 妙华法师指出，普通人难以遍读经论时，可借持咒作为方便的修行法门；他以《大自在陀罗尼神咒经》的三个故事说明神咒效用，并解释“咒”含秘密、真实、
 - [咒語的作用不可思議，會喚醒我們對覺性的相應【精華】——法藏法师](https://www.buddhachat.online/videos/video/yIFVSDfM8Mz)（法藏法师）— 法藏法师认为，一些咒语并非仅靠文字学习，而是在定中因缘获得并以特定传承流传；咒语的作用在于唤醒觉性相应。其修持涉及《心经》《大悲咒》《往生咒
 - [觀音來接去不去 假佛怎麼辦？-大安法師現場答疑](https://www.buddhachat.online/videos/video/xPAmeKWu8D9)（大安法师）— 大安法师认为，念佛者临终时与所修法门相应的佛菩萨现前，可理解为其来接引；观音、大势至现前也可随愿往生，西方三圣本质圆融不可分。
-- [瘟疫咒](https://www.buddhachat.online/videos/video/v43FqCQ1RRe)（妙华法师）— 法师介绍一套包含断瘟咒与《断文经》的传统修持方式，意在借诵念、皈依与祈愿获得心灵安定，并在宗教层面祈愿疾病消除、灾难化解。其定位不等同于医学
+- [瘟疫咒](https://www.buddhachat.online/videos/video/v43FqCQ1RRe)（妙华法师）— 法师介绍持咒、皈依与祈愿的传统做法。这是宗教修持的介绍，不能替代就医。

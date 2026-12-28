@@ -39,7 +39,7 @@
 
 ## 精选法师开示视频
 - [你屬於3類佛教徒中的哪一類？](https://www.buddhachat.online/videos/video/GqCdjJ0Q7H3)（釋源慧）— 信佛重在求佛加持护佑，佛学重在获得知识理论，学佛则强调以身心实践经典并验证真理。三者的核心差异，不只是知识多少，而是是否真正修行并以开悟为目
-- [佛音-光明真言](https://www.buddhachat.online/videos/video/Ri8jYz2aLQ2)（正心正念）— 这段视频呈现的是《光明真言》的重复持诵，内容包含“班扎咕噜”“玛哈穆德拉”“玛尼贝美”等音节，以及金刚上师莲花悉地、毗卢遮那等名称。字幕未展
+- [佛音-光明真言](https://www.buddhachat.online/videos/video/Ri8jYz2aLQ2)（正心正念）— 视频为持诵录音。题名沿用视频标题，未校定的音节不作经文引用。
 - [诵经要净口](https://www.buddhachat.online/videos/video/pFACrA2t8y8)（妙华法师）— 妙华法师提醒，在家诵经前应先念净口业真言，以净口业；若日常吃肉、饮酒、抽烟或嚼槟榔，更要先清净口业，再开始诵经，并逐渐熟读真言。
 - [要如何看待「以巴利文為神聖性」的問題？【精華】——法藏法师](https://www.buddhachat.online/videos/video/XtKnxxRT9cx)（法藏法师）— 佛陀主张随各地语言讲经说法，并未将巴利文神圣化。巴利文虽是重要经典载体，但汉传、藏传等资料同样可能保存早期且精粹的佛法内容，不能因语言差异而
 - [file_example_MP4_480_1_5MG](https://www.buddhachat.online/videos/video/RC_DqrYFaOV)（XMHX8D）— 现有内容仅显示文件名式标题，未提供可辨识的简介、字幕或主题信息，无法据此提炼出忠于原意的佛法要义。若补充字幕或有效标题后，才能生成准确的结构
