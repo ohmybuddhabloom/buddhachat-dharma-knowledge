@@ -25,9 +25,11 @@ They are right view, right intention, right speech, right action, right liveliho
 The Four Noble Truths present the core teaching, while the Eightfold Path fulfill the fourth truth by providing a concrete way to practice. The path addresses suffering through insight into its causes, ethical choices, mindful effort, and the development of concentration.
 
 ## Related Master Dharma Talks (with Multilingual Subtitles)
-- [修行可以帮你解决所有的烦恼和痛苦吗？——源慧法师](https://www.buddhachat.online/videos/video/yy58RQbOby1) — 釋源慧
-- [憂鬱症：心若生病了：《菩提心要》第一部分](https://www.buddhachat.online/videos/video/VRIdbwQb6pp) — 證嚴法師 (Dharma Master Cheng Yen)
-- [勤修戒定慧](https://www.buddhachat.online/videos/video/u2xbscxSykb) — 妙华法师
-- [阿修罗](https://www.buddhachat.online/videos/video/ktJ_s7Mm9IC) — 妙华法师
-- [你真的相信因果吗？](https://www.buddhachat.online/videos/video/hi9gXYvFgXY) — 妙华法师
-- [临终须知](https://www.buddhachat.online/videos/video/hZranPbPqJ6) — 妙华法师
+
+These are video titles. They describe the speakers’ views and are not scripture quotations.
+
+- [修行可以帮你解决所有的烦恼和痛苦吗？——源慧法师](https://www.buddhachat.online/videos/video/yy58RQbOby1)
+- [勤修戒定慧](https://www.buddhachat.online/videos/video/u2xbscxSykb)
+- [阿修罗](https://www.buddhachat.online/videos/video/ktJ_s7Mm9IC)
+- [你真的相信因果吗？](https://www.buddhachat.online/videos/video/hi9gXYvFgXY)
+- [临终须知](https://www.buddhachat.online/videos/video/hZranPbPqJ6)

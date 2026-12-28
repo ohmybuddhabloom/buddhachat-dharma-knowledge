@@ -25,9 +25,11 @@ Not necessarily. Light, sounds, inner bliss, or a sense that the body has disapp
 Examine the experience without immediately identifying it as sacred or miraculous. Ask whether it increases restraint, clarity, compassion, and insight or feeds pride, fear, craving, magical thinking, and control over others. Compare teachings with the Dharma, reflect on causes and consequences, and consult a qualified teacher. Stable ethical practice is an essential safeguard.
 
 ## Related Master Dharma Talks (with Multilingual Subtitles)
-- [為什麼到寺院會忍不住想要流淚？](https://www.buddhachat.online/videos/video/CJchaBlFvEI) — 釋源慧
-- [求佛求菩薩真的有用嗎？](https://www.buddhachat.online/videos/video/P55tQUh1H2d) — 釋源慧
-- [遇到危险，死死抓住这句佛号，就能转危为安！【大安法师开示】](https://www.buddhachat.online/videos/video/-bC1Ef8o7jP) — 大安法师
-- [医生说灵魂平时被“关在身体里”，极端情况下才显现；佛教里讲“定中突破身心的限制”。这种“突破“是真实的吗？——万行法师](https://www.buddhachat.online/videos/video/N9qLydxqkDr) — 萬行法師 Master WanXing
-- [老人的离去，会影响后辈吗？](https://www.buddhachat.online/videos/video/45_qyjcTLkS) — 釋源慧
-- [Place SALT in Your Room Like THIS for Rapid Financial Growth || Shi Heng Yi Motivation](https://www.buddhachat.online/videos/video/eB2_F7qw6Q4) — 释恒义
+
+These are video titles. They describe the speakers’ views and are not scripture quotations.
+
+- [為什麼到寺院會忍不住想要流淚？](https://www.buddhachat.online/videos/video/CJchaBlFvEI)
+- [求佛求菩薩真的有用嗎？](https://www.buddhachat.online/videos/video/P55tQUh1H2d)
+- [遇到危险，死死抓住这句佛号，就能转危为安！【大安法师开示】](https://www.buddhachat.online/videos/video/-bC1Ef8o7jP)
+- [医生说灵魂平时被“关在身体里”，极端情况下才显现；佛教里讲“定中突破身心的限制”。这种“突破“是真实的吗？——万行法师](https://www.buddhachat.online/videos/video/N9qLydxqkDr)
+- [老人的离去，会影响后辈吗？](https://www.buddhachat.online/videos/video/45_qyjcTLkS)

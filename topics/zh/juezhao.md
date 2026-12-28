@@ -25,26 +25,29 @@
 
 先感受情绪在身体何处出现，如胸口紧绷、呼吸加快或肩膀紧张，再观察它是否正在变化。像观察天气一样，不称好、不称坏，也不急着采取行动。
 
-## 精选法师问答文章（释源慧法师）
-- [怎样理解“善护念、清净心、成就无住”？](https://yuanhui.buddhachat.online/articles/yuanhui-013-q006) — 善护念、清净心、成就无住是东华禅的核心心法，与六祖坛经无念、无相、无住一脉相承。通过管理妄想、对治分别、超越执着，回归众生皆有的清净佛性。
-- [如何在梦中修行？](https://yuanhui.buddhachat.online/articles/yuanhui-012-q002) — 真正的梦中修行，需要先在现实中培养专注、定力与觉知。做梦时知道自己在做梦，观察场景变化而不参与剧情；这要先从日常不被手机、影视等内容牵引做起。
-- [不得三心得当下](https://yuanhui.buddhachat.online/articles/yuanhui-topic-q017) — 过去、现在、未来心皆不可得，因头脑活在幻相中且偏离当下。唯有安住在当下、保持了了分明的觉知，才能切断无明妄念并逐步出离生死轮回。
-- [谈玄说妙没必要](https://yuanhui.buddhachat.online/articles/yuanhui-032-q012) — 真正的修行应落实在起心动念和日常心性的觉照上，而不是流于嘴上高谈阔论的玄学攀比或形式化的外在仪式。
-- [修行会让觉知越来越敏感，越来越微细](https://yuanhui.buddhachat.online/articles/yuanhui-040-q016) — 修行到一定阶段时，感官会变得异常敏感微细，这是因为内心清净程度提高、觉性无限放大所致。内心的清净来源于定力与不受干扰的能力，当如如不动的觉性安住时，便不会被外界声光等现象所干扰。
-- [观、行、照、度、空、无](https://yuanhui.buddhachat.online/articles/yuanhui-topic-q049) — 修行需经历从停下、旁观到觉照的过程，通过观心破除幻相回归明心见性，最终达空度一切苦厄。
-- [拖延症怎么办？](https://yuanhui.buddhachat.online/articles/yuanhui-021-q001) — 拖延症本质上是因为对事情心生抗拒、缺乏真正的意愿。克服拖延可通过设定严格标准立即执行、从小事着手培养好习惯，以及通过发愿提升生命目标来转化抗拒心理。
-- [日常的习气也会带到梦中](https://yuanhui.buddhachat.online/articles/yuanhui-021-q009) — 梦中对护法与明师的不恭敬，折射出平时内在习气的未曾调伏。头脑虽未参与，但灵体与潜意识中的随意习惯在梦中显露。这并非坏事，而是提醒我们在日常生活中要时时保持敬畏与正念。
-- [要如何在“群体无意识”的时代保持独立清醒而又不引起不和谐呢？](https://yuanhui.buddhachat.online/articles/yuanhui-027-q003) — 面对集体无意识的社会潮流，佛弟子应明辨善恶对错，秉持慈悲与正见独立清醒，不盲目盲从，同时以善巧包容的方式为人处世。
-- [如何做到一心三观，三观不退？](https://yuanhui.buddhachat.online/articles/yuanhui-topic-q043) — 一心三观包含空观、假观与中观，通常需要循序渐进修习。先修空观破除妄想、内摄心念；再修假观破除对外在幻相的着相；最后达到中观，不执着两边，始终安住当下保持觉知。
+## 相关问答（讲者观点）
+- [怎样理解“善护念、清净心、成就无住”？](https://yuanhui.buddhachat.online/articles/yuanhui-013-q006)
+- [如何在梦中修行？](https://yuanhui.buddhachat.online/articles/yuanhui-012-q002)
+- [不得三心得当下](https://yuanhui.buddhachat.online/articles/yuanhui-topic-q017)
+- [谈玄说妙没必要](https://yuanhui.buddhachat.online/articles/yuanhui-032-q012)
+- [修行会让觉知越来越敏感，越来越微细](https://yuanhui.buddhachat.online/articles/yuanhui-040-q016)
+- [观、行、照、度、空、无](https://yuanhui.buddhachat.online/articles/yuanhui-topic-q049)
+- [拖延症怎么办？](https://yuanhui.buddhachat.online/articles/yuanhui-021-q001)
+- [日常的习气也会带到梦中](https://yuanhui.buddhachat.online/articles/yuanhui-021-q009)
+- [要如何在“群体无意识”的时代保持独立清醒而又不引起不和谐呢？](https://yuanhui.buddhachat.online/articles/yuanhui-027-q003)
+- [如何做到一心三观，三观不退？](https://yuanhui.buddhachat.online/articles/yuanhui-topic-q043)
 
 ## 精选法师开示视频
-- [不要让碎片信息占据你的头脑。——源慧法师](https://www.buddhachat.online/videos/video/NMMQ2jFoQC5)（釋源慧）— 面对焦虑、压力和内心纷扰，很多人不是主动休息，而是用手机和碎片信息填满时间。源慧法师认为不必一概拒绝手机，关键是为工作、责任、生活、放松与休
-- [日常生活中，如何做到觉照？](https://www.buddhachat.online/videos/video/2xca5iBPtCs)（釋源慧）— 源慧法师解释，觉照中的“觉”是觉察，“照”是照顾；觉察是当下知道自己正在说什么、做什么，照则像镜子一样无分别地显现当下。外在要觉察言行与起心
-- [心是什么？如何安住？](https://www.buddhachat.online/videos/video/0RrWeAeo8sI)（釋源慧）— 源慧法师认为，佛教所说的“心”是真如本性、佛性或如来藏，具有如镜如摄像头般如实观照当下的功能。头脑总在过去与未来之间运作，而安住于心就是回到
-- [找到你兜裡本來就有的那“一千塊”](https://www.buddhachat.online/videos/video/Uk0ToV2yKPe)（釋源慧）— 佛教所说的修心，不是寻找或制造一个“心”，而是觉察并回归本自具足、原本存在的自性。觉性不生不灭，不因修行增减；修行是在找回它，并将其用于生活
-- [身心不合一，则难以安住](https://www.buddhachat.online/videos/video/BPrChGFtfNy)（釋源慧）— 散乱的本质是身心没有安住当下，常在过去与未来之间徘徊，因而产生分别和执着。修行不是让念头消失，而是吃饭、做事时都能专注当下，物来则应，过后无
-- [让自己成为一个观察者](https://www.buddhachat.online/videos/video/DlGKGuuChQI)（釋源慧）— 真正的觉知，是以内在不随念头驰逐、外在不随环境攀缘的方式活在当下。所见色声香味触与思想情绪皆是显现，觉知应不选择、不反应，透见其本来性质。
-- [向内观照，并不仅仅只是在心里自问自答](https://www.buddhachat.online/videos/video/N2qIp7wnUEJ)（釋源慧）— 观照不是内心自我问答，也不是让意识完全停住，而是像镜子或摄像头一样如实显现当下，不选择、不批判、不干预；日常思考可以继续，但使用后必须能够回
-- [儿时的恐惧，应该如何面对？](https://www.buddhachat.online/videos/video/o-kCPlj4CS6)（釋源慧）— 面对童年创伤形成的恐惧，应当认真接触并逐步化解，而不是一直停留在恐惧中。可以借助玩具或安全接触，反复练习，并通过调换身份，把恐惧对象视为帮助
-- [如何才能做到见相而离相？](https://www.buddhachat.online/videos/video/H8ixCUSBA85)（釋源慧）— 见相而离相，是看见、听见、感受到外相，却不随之分别、执着或起烦恼反应。练习时可在看电视面对广告时练习不投入、不反应，逐渐回到稳定觉性。
-- [当心静下来，时间会如何变化？](https://www.buddhachat.online/videos/video/u3tPcSSNfOP)（釋源慧）— 时间本身并未改变，心静时对快慢的感受会随情绪与注意力变化。急于摆脱时觉得漫长，紧抓快乐时觉得飞快，觉察当下则能改变主观时间感。
+
+以下为视频题名，所述观点来自视频，不作经典原文引用。
+
+- [不要让碎片信息占据你的头脑。——源慧法师](https://www.buddhachat.online/videos/video/NMMQ2jFoQC5)（釋源慧）
+- [日常生活中，如何做到觉照？](https://www.buddhachat.online/videos/video/2xca5iBPtCs)（釋源慧）
+- [心是什么？如何安住？](https://www.buddhachat.online/videos/video/0RrWeAeo8sI)（釋源慧）
+- [找到你兜裡本來就有的那“一千塊”](https://www.buddhachat.online/videos/video/Uk0ToV2yKPe)（釋源慧）
+- [身心不合一，则难以安住](https://www.buddhachat.online/videos/video/BPrChGFtfNy)（釋源慧）
+- [让自己成为一个观察者](https://www.buddhachat.online/videos/video/DlGKGuuChQI)（釋源慧）
+- [向内观照，并不仅仅只是在心里自问自答](https://www.buddhachat.online/videos/video/N2qIp7wnUEJ)（釋源慧）
+- [儿时的恐惧，应该如何面对？](https://www.buddhachat.online/videos/video/o-kCPlj4CS6)（釋源慧）
+- [如何才能做到见相而离相？](https://www.buddhachat.online/videos/video/H8ixCUSBA85)（釋源慧）
+- [当心静下来，时间会如何变化？](https://www.buddhachat.online/videos/video/u3tPcSSNfOP)（釋源慧）

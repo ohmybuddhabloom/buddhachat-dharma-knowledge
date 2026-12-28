@@ -25,9 +25,12 @@ Such practices can express remembrance and sustain local customs, but their deep
 Practice sincerely: chant, recite a sutra, reflect on the deceased’s virtues, continue any unfinished wholesome work, and dedicate these efforts to all beings. Discussing family responsibilities, debts, and positive commitments with clarity can also benefit both the living and the dead. A modest, responsible memorial is often more meaningful than an elaborate display.
 
 ## Related Master Dharma Talks (with Multilingual Subtitles)
-- [求佛求菩薩真的有用嗎？](https://www.buddhachat.online/videos/video/P55tQUh1H2d) — 釋源慧
-- [問：如何將自己的功德回向給遇難眾生？-大安法師 (1)](https://www.buddhachat.online/videos/video/cOL4tHLI7BK) — 大安法师
-- [AI复生亲人：是慰藉还是执念的牢笼——万行法师？](https://www.buddhachat.online/videos/video/8vXUZH5FY6H) — 萬行法師 Master WanXing
-- [宠物去世后如何安葬——真严法师](https://www.buddhachat.online/videos/video/SVd_dj1BqRR) — 真严法师
-- [地藏經會「招陰」？](https://www.buddhachat.online/videos/video/DB6na8gBWx2) — 開見
-- [内容丰富，利益众生](https://www.buddhachat.online/videos/video/sTZ3tMeh3K4) — 妙华法师
+
+These are video titles. They describe the speakers’ views and are not scripture quotations.
+
+- [求佛求菩薩真的有用嗎？](https://www.buddhachat.online/videos/video/P55tQUh1H2d)
+- [問：如何將自己的功德回向給遇難眾生？-大安法師 (1)](https://www.buddhachat.online/videos/video/cOL4tHLI7BK)
+- [AI复生亲人：是慰藉还是执念的牢笼——万行法师？](https://www.buddhachat.online/videos/video/8vXUZH5FY6H)
+- [宠物去世后如何安葬——真严法师](https://www.buddhachat.online/videos/video/SVd_dj1BqRR)
+- [地藏經會「招陰」？](https://www.buddhachat.online/videos/video/DB6na8gBWx2)
+- [内容丰富，利益众生](https://www.buddhachat.online/videos/video/sTZ3tMeh3K4)

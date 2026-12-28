@@ -25,9 +25,12 @@ Mindfulness introduces a brief interval between feeling and acting. By attending
 Anger commonly responds to a perceived obstacle and may fade once the situation changes. Hatred is deeper: it often involves aversion, contempt, longing for revenge, or a wish to harm. Buddhist practice addresses hatred by exposing its roots in clinging and developing equanimity, forgiveness, and compassion.
 
 ## Related Master Dharma Talks (with Multilingual Subtitles)
-- [千万不要反复咀嚼别人对你的伤害](https://www.buddhachat.online/videos/video/GRA0bavb4uJ) — 釋源慧
-- [陷入情绪内耗后请看这段话——真严法师](https://www.buddhachat.online/videos/video/8W5R7K0rrqs) — 真严法师
-- [情绪稳定是练出来的——源慧法师](https://www.buddhachat.online/videos/video/ChVGCx-k9NV) — 釋源慧
-- [时刻当心你的起心动念——源慧法师](https://www.buddhachat.online/videos/video/Jc0AVhjfRi0) — 釋源慧
-- [修行是不是要变成一个“没有情绪”的人？——源慧法师](https://www.buddhachat.online/videos/video/MmujytPKM-q) — 釋源慧
-- [被人欺负忍气吞声就是修忍辱吗？——源慧法师](https://www.buddhachat.online/videos/video/LcSsbjMxYMj) — 釋源慧
+
+These are video titles. They describe the speakers’ views and are not scripture quotations.
+
+- [千万不要反复咀嚼别人对你的伤害](https://www.buddhachat.online/videos/video/GRA0bavb4uJ)
+- [陷入情绪内耗后请看这段话——真严法师](https://www.buddhachat.online/videos/video/8W5R7K0rrqs)
+- [情绪稳定是练出来的——源慧法师](https://www.buddhachat.online/videos/video/ChVGCx-k9NV)
+- [时刻当心你的起心动念——源慧法师](https://www.buddhachat.online/videos/video/Jc0AVhjfRi0)
+- [修行是不是要变成一个“没有情绪”的人？——源慧法师](https://www.buddhachat.online/videos/video/MmujytPKM-q)
+- [被人欺负忍气吞声就是修忍辱吗？——源慧法师](https://www.buddhachat.online/videos/video/LcSsbjMxYMj)

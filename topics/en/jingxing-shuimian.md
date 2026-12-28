@@ -25,9 +25,12 @@ Notice the sensation of your feet contacting the ground, the lifting and lowerin
 Five to ten minutes is a reasonable starting point for many beginners. Increase the duration gradually according to your stamina, schedule, weather, and overall commitments. Consistent short sessions are often more useful than occasional long ones. If you feel pain, dizziness, or marked physical strain, stop, rest, and seek advice from a qualified teacher or healthcare professional.
 
 ## Related Master Dharma Talks (with Multilingual Subtitles)
-- [真正的修行，修的是这3种能力——源慧法师](https://www.buddhachat.online/videos/video/VjIoRaCfgbe) — 釋源慧
-- [13 Minutes of Body Activation / Loosening Exercises for the Morning with Shi Heng Yi](https://www.buddhachat.online/videos/video/CLlScejSRAb) — 释恒义
-- [动功——万行法师](https://www.buddhachat.online/videos/video/Q28qEzC_Rtj) — 萬行法師 Master WanXing
-- [在重复中雕刻生命深度——源慧法师](https://www.buddhachat.online/videos/video/cro8QE4rJdF) — 釋源慧
-- [普愿禅寺的日常](https://www.buddhachat.online/videos/video/y1wWMWNasec) — 真严法师
-- [芒种时节](https://www.buddhachat.online/videos/video/ts9kXVTnlsL) — 东华禅寺
+
+These are video titles. They describe the speakers’ views and are not scripture quotations.
+
+- [真正的修行，修的是这3种能力——源慧法师](https://www.buddhachat.online/videos/video/VjIoRaCfgbe)
+- [13 Minutes of Body Activation / Loosening Exercises for the Morning with Shi Heng Yi](https://www.buddhachat.online/videos/video/CLlScejSRAb)
+- [动功——万行法师](https://www.buddhachat.online/videos/video/Q28qEzC_Rtj)
+- [在重复中雕刻生命深度——源慧法师](https://www.buddhachat.online/videos/video/cro8QE4rJdF)
+- [普愿禅寺的日常](https://www.buddhachat.online/videos/video/y1wWMWNasec)
+- [芒种时节](https://www.buddhachat.online/videos/video/ts9kXVTnlsL)

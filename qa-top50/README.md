@@ -1,11 +1,8 @@
-# BuddhaChat Top 50 站外 GEO 分发稿件包（公众号 / 知乎 / 头条百家号）
+# 佛学问答索引
 
-共生成 **50 篇 × 3 平台 = 150 份**可直接发布的成品 Markdown 稿件：
-- `wechat/`：微信公众号版（喂微信搜一搜 & 元宝）
-- `zhihu/`：知乎问答版（喂知乎、Kimi & DeepSeek）
-- `toutiao-baijiahao/`：头条号 / 百家号版（喂豆包 & 百度）
+视频条目记录讲者说法，文章条目为讲者释义。原始问答可从表中链接查阅。
 
-| # | 类型 | 法师 | SEO 标题 | 主题专题 | 规范回链 |
+| # | 类型 | 法师 | 题名 | 主题专题 | 来源 |
 |---|---|---|---|---|---|
 | 01 | video | 釋源慧 | 心经为何是佛法核心？观自在的修行次第 | `xinjing` | https://www.buddhachat.online/videos/video/3ZgQg9ex6xN |
 | 02 | video | 釋源慧 | 日常生活如何做到觉照？觉察与照顾的差别 | `juezhao` | https://www.buddhachat.online/videos/video/2xca5iBPtCs |
@@ -42,7 +39,7 @@
 | 33 | article | 释源慧法师 | 为什么说修行“进得去还要出得来”？ | `wangnian-sanluan` | https://yuanhui.buddhachat.online/articles/yuanhui-021-q003 |
 | 34 | article | 释源慧法师 | 修行中的保任是什么？保与任如何次第修学 | `zhizhuo-fangxia` | https://yuanhui.buddhachat.online/articles/yuanhui-011-q008 |
 | 35 | article | 释源慧法师 | 什么是火烧功德林？发脾气对修行功德有何影响 | `fennu-chenhen` | https://yuanhui.buddhachat.online/articles/yuanhui-014-q010 |
-| 36 | article | 释源慧法师 | 老人患老年痴呆的原因与应对方法 | `yinguo-yeli` | https://yuanhui.buddhachat.online/articles/yuanhui-020-q005 |
+| 36 | article | 释源慧法师 | 怎样陪伴出现认知变化的老人 | `shengbing-yangsheng` | https://yuanhui.buddhachat.online/articles/yuanhui-020-q005 |
 | 37 | article | 释源慧法师 | 佛教与现代科学如何看待外星人与飞碟现象 | `shengsi-wuchang` | https://yuanhui.buddhachat.online/articles/yuanhui-079-q008 |
 | 38 | article | 释源慧法师 | 考试时怎样才能减轻压力发挥得更好？ | `jiating-qinzi` | https://yuanhui.buddhachat.online/articles/yuanhui-013-q010 |
 | 39 | article | 释源慧法师 | 空降新部门做主管如何打开工作局面？职场管理智慧 | `zhichang-gongzuo` | https://yuanhui.buddhachat.online/articles/yuanhui-024-q001 |

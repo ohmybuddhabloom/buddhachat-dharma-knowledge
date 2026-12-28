@@ -25,9 +25,12 @@ The Middle Way avoids two extremes: the claim that things possess fixed, permane
 Conventional truth describes how things function through causes, conditions, and concepts. Ultimate truth reveals that these things have no independent self-nature. The truths do not contradict each other; together they prevent both crude realism and nihilism while opening the path to wisdom and liberation.
 
 ## Related Master Dharma Talks (with Multilingual Subtitles)
-- [Heart Sutra at Whittier College: Listening to Great Masters, Episode 1 (Part 1)](https://www.buddhachat.online/videos/video/AGi1aIEQtUU) — 星雲大師 (Venerable Master Hsing Yun)
-- [妙华法师 解悟华严16](https://www.buddhachat.online/videos/video/-0aX0Qf2XE4) — 妙华法师
-- [禪修答疑：你現有的認知，其實都是你的妄想](https://www.buddhachat.online/videos/video/OO9-NeCuc0q) — 釋源慧
-- [六根和修行的关系](https://www.buddhachat.online/videos/video/tRxgkQnl8S4) — 妙华法师
-- [大修行人，从哪里来到哪去？](https://www.buddhachat.online/videos/video/qzgc-iEZemC) — 妙华法师
-- [二元思维，不得解脱](https://www.buddhachat.online/videos/video/q4FpJ-nFw2h) — 妙华法师
+
+These are video titles. They describe the speakers’ views and are not scripture quotations.
+
+- [Heart Sutra at Whittier College: Listening to Great Masters, Episode 1 (Part 1)](https://www.buddhachat.online/videos/video/AGi1aIEQtUU)
+- [妙华法师 解悟华严16](https://www.buddhachat.online/videos/video/-0aX0Qf2XE4)
+- [禪修答疑：你現有的認知，其實都是你的妄想](https://www.buddhachat.online/videos/video/OO9-NeCuc0q)
+- [六根和修行的关系](https://www.buddhachat.online/videos/video/tRxgkQnl8S4)
+- [大修行人，从哪里来到哪去？](https://www.buddhachat.online/videos/video/qzgc-iEZemC)
+- [二元思维，不得解脱](https://www.buddhachat.online/videos/video/q4FpJ-nFw2h)

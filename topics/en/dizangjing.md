@@ -25,9 +25,11 @@ No. Recitation, offerings, memorial rites, and dedication of merit can provide b
 Offerings should express gratitude, humility, and compassion, not a belief that gifts purchase protection or forgiveness. Lamps, images, sutra recitation, generosity, and ethical conduct are most meaningful when their intent is to awaken wisdom and benefit all beings.
 
 ## Related Master Dharma Talks (with Multilingual Subtitles)
-- [問：如何將自己的功德回向給遇難眾生？-大安法師 (1)](https://www.buddhachat.online/videos/video/cOL4tHLI7BK) — 大安法师
-- [念地藏经招鬼吗？](https://www.buddhachat.online/videos/video/SdRXoGKKdKE) — 妙华法师
-- [地藏經會「招陰」？](https://www.buddhachat.online/videos/video/DB6na8gBWx2) — 開見
-- [念哪种佛号的功德最大？](https://www.buddhachat.online/videos/video/0PufT4rrg84) — 釋源慧
-- [卸下身心重负](https://www.buddhachat.online/videos/video/yJMAK-6ndY4) — 大鹏高僧传
-- [我信佛，为啥不能有求必应啊？](https://www.buddhachat.online/videos/video/szhCIb5BbD8) — 妙华法师
+
+These are video titles. They describe the speakers’ views and are not scripture quotations.
+
+- [問：如何將自己的功德回向給遇難眾生？-大安法師 (1)](https://www.buddhachat.online/videos/video/cOL4tHLI7BK)
+- [念地藏经招鬼吗？](https://www.buddhachat.online/videos/video/SdRXoGKKdKE)
+- [地藏經會「招陰」？](https://www.buddhachat.online/videos/video/DB6na8gBWx2)
+- [念哪种佛号的功德最大？](https://www.buddhachat.online/videos/video/0PufT4rrg84)
+- [卸下身心重负](https://www.buddhachat.online/videos/video/yJMAK-6ndY4)

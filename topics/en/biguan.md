@@ -25,9 +25,11 @@ A retreat often emphasizes sustained practice within a defined period and may be
 Beginners can often begin with a short residential course, introductory retreat, or regular group practice before attempting a prolonged solitary retreat. Familiarity with posture, daily routines, and retreat rules helps prevent avoidable strain. Anyone with health concerns should seek appropriate advice and ensure that accommodations, meals, rest, and a reliable emergency contact are available.
 
 ## Related Master Dharma Talks (with Multilingual Subtitles)
-- [因缘——万行法师](https://www.buddhachat.online/videos/video/uFizD5VVJe0) — 萬行法師 Master WanXing
-- [为什么选择闭关这种修行方式——万行法师](https://www.buddhachat.online/videos/video/pTpNiMXrf7X) — 萬行法師 Master WanXing
-- [13 Luohan Rou Quan @ 3rd Shaolin Cultural Festival UK](https://www.buddhachat.online/videos/video/WhS2adDKQ8c) — 释恒义
-- [Shaolin 13 Luohan Rou Quan Routine · 柔拳羅漢十三式](https://www.buddhachat.online/videos/video/VP1-ZPCqOxV) — 释恒义
-- [当闭关环境恶劣时，如何处理跟自然环境的关系？——万行法师](https://www.buddhachat.online/videos/video/uVjtMJI5kFZ) — 萬行法師 Master WanXing
-- [打禅七给我们带来的利益](https://www.buddhachat.online/videos/video/kg411nrL83G) — 妙华法师
+
+These are video titles. They describe the speakers’ views and are not scripture quotations.
+
+- [因缘——万行法师](https://www.buddhachat.online/videos/video/uFizD5VVJe0)
+- [为什么选择闭关这种修行方式——万行法师](https://www.buddhachat.online/videos/video/pTpNiMXrf7X)
+- [13 Luohan Rou Quan @ 3rd Shaolin Cultural Festival UK](https://www.buddhachat.online/videos/video/WhS2adDKQ8c)
+- [Shaolin 13 Luohan Rou Quan Routine · 柔拳羅漢十三式](https://www.buddhachat.online/videos/video/VP1-ZPCqOxV)
+- [打禅七给我们带来的利益](https://www.buddhachat.online/videos/video/kg411nrL83G)

@@ -25,9 +25,12 @@ Not exactly. In Yogācāra, alayavijñāna explains the continuity of karmic hab
 No. The statement usually indicates that awakening and Buddhahood are possible, not that ordinary beings currently possess the complete wisdom of a Buddha. Actual liberation still requires recognizing obscurations, cultivating virtue and wisdom, and transforming habitual patterns of body, speech, and mind.
 
 ## Related Master Dharma Talks (with Multilingual Subtitles)
-- [【源慧法师】真正的佛法只有一句话](https://www.buddhachat.online/videos/video/3ZgQg9ex6xN) — 釋源慧
-- [心是什么？如何安住？](https://www.buddhachat.online/videos/video/0RrWeAeo8sI) — 釋源慧
-- [為什麼到寺院會忍不住想要流淚？](https://www.buddhachat.online/videos/video/CJchaBlFvEI) — 釋源慧
-- [找到你兜裡本來就有的那“一千塊”](https://www.buddhachat.online/videos/video/Uk0ToV2yKPe) — 釋源慧
-- [修行不是在嘴巴上修，也不是在形式上修](https://www.buddhachat.online/videos/video/49TwCsp1RQO) — 釋源慧
-- [【源慧法师】众生皆有佛性，人人可以成佛](https://www.buddhachat.online/videos/video/pxWGWBXpZbI) — 釋源慧
+
+These are video titles. They describe the speakers’ views and are not scripture quotations.
+
+- [【源慧法师】真正的佛法只有一句话](https://www.buddhachat.online/videos/video/3ZgQg9ex6xN)
+- [心是什么？如何安住？](https://www.buddhachat.online/videos/video/0RrWeAeo8sI)
+- [為什麼到寺院會忍不住想要流淚？](https://www.buddhachat.online/videos/video/CJchaBlFvEI)
+- [找到你兜裡本來就有的那“一千塊”](https://www.buddhachat.online/videos/video/Uk0ToV2yKPe)
+- [修行不是在嘴巴上修，也不是在形式上修](https://www.buddhachat.online/videos/video/49TwCsp1RQO)
+- [【源慧法师】众生皆有佛性，人人可以成佛](https://www.buddhachat.online/videos/video/pxWGWBXpZbI)

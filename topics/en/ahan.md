@@ -25,9 +25,12 @@ The Four Noble Truths offer a practical method for examining life. Identify expe
 The Agamas present the cessation of suffering as the ultimate aim of the Buddhist path and describe this liberation through the purification of greed, hatred, and delusion. Nirvana is not presented only as a distant belief; it is linked to disciplined ethical conduct, meditative cultivation, and insight that directly dismantles the causes of compulsive suffering.
 
 ## Related Master Dharma Talks (with Multilingual Subtitles)
-- [Heart Sutra at Whittier College: Listening to Great Masters, Episode 1 (Part 1)](https://www.buddhachat.online/videos/video/AGi1aIEQtUU) — 星雲大師 (Venerable Master Hsing Yun)
-- [要如何看待「以巴利文為神聖性」的問題？【精華】——法藏法师](https://www.buddhachat.online/videos/video/XtKnxxRT9cx) — 法藏法师
-- [人死如灯灭，谁能证明？](https://www.buddhachat.online/videos/video/ys7xrWIey5J) — 妙华法师
-- [三分钟佛法](https://www.buddhachat.online/videos/video/waNk8V6Ufz6) — 妙华法师
-- [我来度你](https://www.buddhachat.online/videos/video/v8o4yiGSqbC) — 妙华法师
-- [我不能印证你开悟](https://www.buddhachat.online/videos/video/tR8ZGUkin2g) — 妙华法师
+
+These are video titles. They describe the speakers’ views and are not scripture quotations.
+
+- [Heart Sutra at Whittier College: Listening to Great Masters, Episode 1 (Part 1)](https://www.buddhachat.online/videos/video/AGi1aIEQtUU)
+- [要如何看待「以巴利文為神聖性」的問題？【精華】——法藏法师](https://www.buddhachat.online/videos/video/XtKnxxRT9cx)
+- [人死如灯灭，谁能证明？](https://www.buddhachat.online/videos/video/ys7xrWIey5J)
+- [三分钟佛法](https://www.buddhachat.online/videos/video/waNk8V6Ufz6)
+- [我来度你](https://www.buddhachat.online/videos/video/v8o4yiGSqbC)
+- [我不能印证你开悟](https://www.buddhachat.online/videos/video/tR8ZGUkin2g)

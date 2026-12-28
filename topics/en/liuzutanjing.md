@@ -25,9 +25,10 @@ Not necessarily. The text emphasizes that certain people understand the Dharma i
 Begin by noticing thoughts without automatically believing them, acknowledge emotions without acting impulsively, and keep basic ethical commitments. Read the sutra alongside the Diamond Sutra and reflect on where pride or self-protection shapes your choices. Let insight gradually become greater humility, steadiness, and care for others.
 
 ## Related Master Dharma Talks (with Multilingual Subtitles)
-- [《六祖法宝坛经》第10讲](https://www.buddhachat.online/videos/video/qHyiVNkaL_F) — 妙华法师
-- [《六祖法宝坛经》-妙华法师主讲-第10讲](https://www.buddhachat.online/videos/video/z15iRV-o-PO) — 妙华法师
-- [有求？无求？](https://www.buddhachat.online/videos/video/yKMuqb_9-78) — 妙华法师
-- [请六祖去当国师，他为什么不去？](https://www.buddhachat.online/videos/video/xIo5BPSKJCz) — 妙华法师
-- [《六祖法宝坛经》-妙华法师主讲-第8讲](https://www.buddhachat.online/videos/video/vX0hHlF_HU6) — 妙华法师
-- [《永嘉大师证道歌》第1讲（妙华法师）](https://www.buddhachat.online/videos/video/u7QWw2MP2Uj) — 妙华法师
+
+These are video titles. They describe the speakers’ views and are not scripture quotations.
+
+- [《六祖法宝坛经》第10讲](https://www.buddhachat.online/videos/video/qHyiVNkaL_F)
+- [有求？无求？](https://www.buddhachat.online/videos/video/yKMuqb_9-78)
+- [请六祖去当国师，他为什么不去？](https://www.buddhachat.online/videos/video/xIo5BPSKJCz)
+- [《永嘉大师证道歌》第1讲（妙华法师）](https://www.buddhachat.online/videos/video/u7QWw2MP2Uj)
