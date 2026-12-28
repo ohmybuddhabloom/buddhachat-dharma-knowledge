@@ -154,3 +154,22 @@ test('INV-9: Blocked D-grade videos (UwWNDUfyxL9, 9Gqlxd_VVRp) stay locked and n
   const mutatedPause = raw.replaceAll('负责人批准前不', '稍后');
   assert.equal(validateVideoPackContent(mutatedPause).ok, false);
 });
+
+const pages = ['.', 'topics/zh', 'topics/en', 'qa-top50', 'guides', 'docs']
+  .flatMap(dir => listMarkdownFiles(path.join(DEFAULT_REPO_ROOT, dir)))
+  .map(file => [path.relative(DEFAULT_REPO_ROOT, file), fs.readFileSync(file, 'utf8')]);
+
+test('INV-10: public pages omit staff instructions, local paths and private endpoints', () => {
+  const internal = /按[\p{Script=Han}]{1,4}要求|(?:~|\/Users|\/home|\/private\/tmp)\/|[a-z]:\\Users\\|localhost|\b(?:127|10|192\.168|172\.(?:1[6-9]|2\d|3[01]))\.\d+\.\d+|\.(?:internal|local)\b/iu;
+  assert.deepEqual(pages.filter(([, text]) => internal.test(text)).map(([file]) => file), []);
+});
+
+test('INV-11: direct Heart Sutra quotations preserve the translation of Xuanzang', () => {
+  const opening = '观自在菩萨，行深般若波罗蜜多时，照见五蕴皆空，度一切苦厄';
+  const quotations = pages.flatMap(([, text]) =>
+    [...text.matchAll(/“(观自在菩萨[^”\n]*)”/gu)].map(match => match[1]));
+  assert.ok(quotations.length >= 6);
+  for (const passage of quotations) assert.equal(passage, opening);
+  const wrong = /行深波若|观照五蕴皆空|无苦无慧|无明尽[，、]无老死/;
+  assert.deepEqual(pages.filter(([, text]) => wrong.test(text)).map(([file]) => file), []);
+});
