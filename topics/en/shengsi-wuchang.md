@@ -25,9 +25,12 @@ Buddhist practice does not ask you to deny grief or pretend that nothing happene
 Mindfulness helps the dying person remain aware of the present moment and connect with familiar people, music, or spiritual practices. Compassion guides caregivers to listen patiently, reduce distress, and offer presence without imposing expectations. Together, these qualities support dignity and make room for both comfort and meaningful goodbyes.
 
 ## Related Master Dharma Talks (with Multilingual Subtitles)
-- [成住坏空，无时不在](https://www.buddhachat.online/videos/video/eYA2CjrFNPU) — 釋源慧
-- [作為動物比做人幸福嗎？](https://www.buddhachat.online/videos/video/8OWTEy48p-0) — 釋源慧
-- [遇到危险，死死抓住这句佛号，就能转危为安！【大安法师开示】](https://www.buddhachat.online/videos/video/-bC1Ef8o7jP) — 大安法师
-- [真严法师开示-珍惜经历](https://www.buddhachat.online/videos/video/duujjS0Uxl1) — 真严法师
-- [向死而生向死而爱——源慧法师](https://www.buddhachat.online/videos/video/JDr2yTucOhf) — 釋源慧
-- [小孙去世——真严法师](https://www.buddhachat.online/videos/video/3zQTWomiGNi) — 真严法师
+
+These are video titles. They describe the speakers’ views and are not scripture quotations.
+
+- [成住坏空，无时不在](https://www.buddhachat.online/videos/video/eYA2CjrFNPU)
+- [作為動物比做人幸福嗎？](https://www.buddhachat.online/videos/video/8OWTEy48p-0)
+- [遇到危险，死死抓住这句佛号，就能转危为安！【大安法师开示】](https://www.buddhachat.online/videos/video/-bC1Ef8o7jP)
+- [真严法师开示-珍惜经历](https://www.buddhachat.online/videos/video/duujjS0Uxl1)
+- [向死而生向死而爱——源慧法师](https://www.buddhachat.online/videos/video/JDr2yTucOhf)
+- [小孙去世——真严法师](https://www.buddhachat.online/videos/video/3zQTWomiGNi)

@@ -25,9 +25,12 @@ Traditional formulations discourage intoxicants and sexual conduct outside an ap
 No. A monastery may provide a formal ordination ceremony, but lay practitioners can also take the precepts under qualified guidance and renew them regularly. Their essential work is practical: noticing motives, considering consequences, honestly reviewing failures, and gradually strengthening ethical conduct in daily life.
 
 ## Related Master Dharma Talks (with Multilingual Subtitles)
-- [修行不是在嘴巴上修，也不是在形式上修](https://www.buddhachat.online/videos/video/49TwCsp1RQO) — 釋源慧
-- [培养对你有益的习惯，才不会被坏习气染污——源慧法师](https://www.buddhachat.online/videos/video/kSfs8Yf4zzG) — 釋源慧
-- [自律是什么？——万行法师](https://www.buddhachat.online/videos/video/VaAXwqCErg1) — 萬行法師 Master WanXing
-- [没有参加仪式算不算皈依？](https://www.buddhachat.online/videos/video/050a8ZIwZCm) — 釋源慧
-- [诵经要净口](https://www.buddhachat.online/videos/video/pFACrA2t8y8) — 妙华法师
-- [佛教如何看待同性婚姻 (上)【精華】法藏法师](https://www.buddhachat.online/videos/video/nlXzQ6jMJBD) — 法藏法师
+
+These are video titles. They describe the speakers’ views and are not scripture quotations.
+
+- [修行不是在嘴巴上修，也不是在形式上修](https://www.buddhachat.online/videos/video/49TwCsp1RQO)
+- [培养对你有益的习惯，才不会被坏习气染污——源慧法师](https://www.buddhachat.online/videos/video/kSfs8Yf4zzG)
+- [自律是什么？——万行法师](https://www.buddhachat.online/videos/video/VaAXwqCErg1)
+- [没有参加仪式算不算皈依？](https://www.buddhachat.online/videos/video/050a8ZIwZCm)
+- [诵经要净口](https://www.buddhachat.online/videos/video/pFACrA2t8y8)
+- [佛教如何看待同性婚姻 (上)【精華】法藏法师](https://www.buddhachat.online/videos/video/nlXzQ6jMJBD)

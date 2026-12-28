@@ -25,9 +25,12 @@ Not necessarily. Clear, mild, and temporary sensations may simply reflect relaxa
 Stop if you experience severe or increasing pain, numbness that does not fade, one-sided weakness, significant dizziness, chest tightness, breathing difficulty, abnormal palpitations, confusion, or any altered state of consciousness. These symptoms may require medical evaluation, especially if they persist after the meditation session has ended.
 
 ## Related Master Dharma Talks (with Multilingual Subtitles)
-- [为什么容易被外在的声音干扰？应该怎么办？](https://www.buddhachat.online/videos/video/ecMMjMgmiFg) — 釋源慧
-- [13 Minutes of Body Activation / Loosening Exercises for the Morning with Shi Heng Yi](https://www.buddhachat.online/videos/video/CLlScejSRAb) — 释恒义
-- [动功——万行法师](https://www.buddhachat.online/videos/video/Q28qEzC_Rtj) — 萬行法師 Master WanXing
-- [Shaolin Mind (Docu) - Returning to the Roots 🇩🇪🇨🇳🇺🇸🇫🇷🇪🇸🇮🇹🇵🇹🇷🇺](https://www.buddhachat.online/videos/video/hrAHd7UzfA1) — 释恒义
-- [打坐时腿痛怎么办？——源慧法师](https://www.buddhachat.online/videos/video/jWAu9r2hAM7) — 釋源慧
-- [打坐有杂念怎么办——万行法师](https://www.buddhachat.online/videos/video/CL_Uuy4WVYL) — 萬行法師 Master WanXing
+
+These are video titles. They describe the speakers’ views and are not scripture quotations.
+
+- [为什么容易被外在的声音干扰？应该怎么办？](https://www.buddhachat.online/videos/video/ecMMjMgmiFg)
+- [13 Minutes of Body Activation / Loosening Exercises for the Morning with Shi Heng Yi](https://www.buddhachat.online/videos/video/CLlScejSRAb)
+- [动功——万行法师](https://www.buddhachat.online/videos/video/Q28qEzC_Rtj)
+- [Shaolin Mind (Docu) - Returning to the Roots 🇩🇪🇨🇳🇺🇸🇫🇷🇪🇸🇮🇹🇵🇹🇷🇺](https://www.buddhachat.online/videos/video/hrAHd7UzfA1)
+- [打坐时腿痛怎么办？——源慧法师](https://www.buddhachat.online/videos/video/jWAu9r2hAM7)
+- [打坐有杂念怎么办——万行法师](https://www.buddhachat.online/videos/video/CL_Uuy4WVYL)

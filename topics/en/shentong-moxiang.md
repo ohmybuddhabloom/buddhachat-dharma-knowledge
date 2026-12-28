@@ -25,9 +25,12 @@ Observe them without fear and without claiming they are sacred. Note the circums
 Concerning signs include obsessive attention to unusual experiences, inflated claims of attainment, fear, confusion, loss of ordinary responsibilities, or stronger craving and anger. Pause intensive practice, return to stable daily routines, and seek competent spiritual and medical support when necessary.
 
 ## Related Master Dharma Talks (with Multilingual Subtitles)
-- [医生说灵魂平时被“关在身体里”，极端情况下才显现；佛教里讲“定中突破身心的限制”。这种“突破“是真实的吗？——万行法师](https://www.buddhachat.online/videos/video/N9qLydxqkDr) — 萬行法師 Master WanXing
-- [您觉得这些外星生物是否存在？——万行法师](https://www.buddhachat.online/videos/video/Q57R23Ce344) — 萬行法師 Master WanXing
-- [老人的离去，会影响后辈吗？](https://www.buddhachat.online/videos/video/45_qyjcTLkS) — 釋源慧
-- [千万要当心说自己已经“开悟”的人——源慧法师](https://www.buddhachat.online/videos/video/JfFWrxNwMqc) — 釋源慧
-- [念念不忘](https://www.buddhachat.online/videos/video/bkOT7lvpQK7) — 妙华法师
-- [九天玄女的秘密——法藏和尚](https://www.buddhachat.online/videos/video/ZDU8k64jaL_) — 法藏法师
+
+These are video titles. They describe the speakers’ views and are not scripture quotations.
+
+- [医生说灵魂平时被“关在身体里”，极端情况下才显现；佛教里讲“定中突破身心的限制”。这种“突破“是真实的吗？——万行法师](https://www.buddhachat.online/videos/video/N9qLydxqkDr)
+- [您觉得这些外星生物是否存在？——万行法师](https://www.buddhachat.online/videos/video/Q57R23Ce344)
+- [老人的离去，会影响后辈吗？](https://www.buddhachat.online/videos/video/45_qyjcTLkS)
+- [千万要当心说自己已经“开悟”的人——源慧法师](https://www.buddhachat.online/videos/video/JfFWrxNwMqc)
+- [念念不忘](https://www.buddhachat.online/videos/video/bkOT7lvpQK7)
+- [九天玄女的秘密——法藏和尚](https://www.buddhachat.online/videos/video/ZDU8k64jaL_)

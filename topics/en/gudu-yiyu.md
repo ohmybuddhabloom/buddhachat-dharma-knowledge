@@ -10,6 +10,7 @@
 - Use the breath to return attention to the present
 - Respond to loneliness with compassion, not shame
 - Seek professional care when low mood persists
+- Seek prompt medical care for mental illness or persistent distress. Spiritual practice cannot replace professional care.
 
 ## Frequently Asked Questions
 ### How does Buddhism help people cope with loneliness?
@@ -22,12 +23,13 @@ No. Trying to suppress emotions can make them feel more overwhelming. Instead, n
 
 ### Can meditation alone treat long-term depression?
 
-Meditation may provide valuable support, but it is not a substitute for clinical assessment or treatment. If low mood lasts more than two weeks, causes severe distress, or affects sleep, appetite, work, and relationships, consult a qualified mental health professional promptly.
+Seek prompt medical care for mental illness or persistent distress. Spiritual practice cannot replace professional care.
 
 ## Related Master Dharma Talks (with Multilingual Subtitles)
-- [当处于人生低谷时该如何应对——源慧法师](https://www.buddhachat.online/videos/video/ibr0NmkZ425) — 釋源慧
-- [笑看风雨——真严法师](https://www.buddhachat.online/videos/video/clJbYqbj-k9) — 真严法师
-- [如何透過佛法來幫助患有憂鬱症、躁鬱症、恐慌症的人【精華】——法藏法师](https://www.buddhachat.online/videos/video/PdUsiCj46E9) — 法藏法师
-- [探访养老院（二）——真严法师](https://www.buddhachat.online/videos/video/ubEa3si6arh) — 真严法师
-- [终有一日你会释怀——真严法师](https://www.buddhachat.online/videos/video/pMacCunGdK6) — 真严法师
-- [花花走丢——真严法师](https://www.buddhachat.online/videos/video/n2LcyeJwTuV) — 真严法师
+
+These are video titles. They describe the speakers’ views and are not scripture quotations.
+
+- [当处于人生低谷时该如何应对——源慧法师](https://www.buddhachat.online/videos/video/ibr0NmkZ425)
+- [笑看风雨——真严法师](https://www.buddhachat.online/videos/video/clJbYqbj-k9)
+- [探访养老院（二）——真严法师](https://www.buddhachat.online/videos/video/ubEa3si6arh)
+- [花花走丢——真严法师](https://www.buddhachat.online/videos/video/n2LcyeJwTuV)

@@ -25,9 +25,11 @@ The chapter portrays Avalokiteshvara as perceiving the suffering and needs of be
 Begin by reading or chanting the sutra and reflecting on its teaching about reality. Cultivate confidence in your own capacity for awakening, then express Avalokiteshvara’s compassion through ethical conduct, restraint, attentive listening, and concrete actions that benefit others.
 
 ## Related Master Dharma Talks (with Multilingual Subtitles)
-- [修缮｜真严法师](https://www.buddhachat.online/videos/video/qriAxFk7kKY) — 真严法师
-- [父親每日誦心經，為求平順，可否加念觀音菩薩或藥師經？【精華】](https://www.buddhachat.online/videos/video/xn0lojBXYxx) — 法藏法师
-- [为什么观音菩萨可以做到千处祈求、千处应对？——万行法师](https://www.buddhachat.online/videos/video/xldb_b4v0D7) — 萬行法師 Master WanXing
-- [觀音來接去不去 假佛怎麼辦？-大安法師現場答疑](https://www.buddhachat.online/videos/video/xPAmeKWu8D9) — 大安法师
-- [观世音菩萨怎么有三个生日？](https://www.buddhachat.online/videos/video/wf7hm_ADiat) — 妙华法师
-- [平安祈护](https://www.buddhachat.online/videos/video/tqNz3-fGF1V) — 大鹏高僧传
+
+These are video titles. They describe the speakers’ views and are not scripture quotations.
+
+- [修缮｜真严法师](https://www.buddhachat.online/videos/video/qriAxFk7kKY)
+- [为什么观音菩萨可以做到千处祈求、千处应对？——万行法师](https://www.buddhachat.online/videos/video/xldb_b4v0D7)
+- [觀音來接去不去 假佛怎麼辦？-大安法師現場答疑](https://www.buddhachat.online/videos/video/xPAmeKWu8D9)
+- [观世音菩萨怎么有三个生日？](https://www.buddhachat.online/videos/video/wf7hm_ADiat)
+- [平安祈护](https://www.buddhachat.online/videos/video/tqNz3-fGF1V)

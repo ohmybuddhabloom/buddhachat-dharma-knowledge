@@ -25,9 +25,10 @@ A wish generally asks for a desirable outcome, while a Buddhist vow establishes 
 Good actions may ripen into blessings through causal processes, but treating merit as a purchasable commodity introduces attachment and distorted motives. Buddhist teachings encourage using merits as a basis for generosity, ethical conduct, and dedication for universal awakening. The value of merit therefore lies in wholesome transformation, not in the amount one can use to bargain with the universe.
 
 ## Related Master Dharma Talks (with Multilingual Subtitles)
-- [点灯｜真严法师](https://www.buddhachat.online/videos/video/htl5Qpg_D0g) — 真严法师
-- [孩子学业差？](https://www.buddhachat.online/videos/video/uqq4ehV6BW6) — 大鹏高僧传
-- [百年高僧一生掠影與真實圖片紀實](https://www.buddhachat.online/videos/video/0jTvMe4SAuO) — 虛雲老和尚 (Venerable Master Hsu Yun)
-- [問：如何將自己的功德回向給遇難眾生？-大安法師 (1)](https://www.buddhachat.online/videos/video/cOL4tHLI7BK) — 大安法师
-- [高考顺利](https://www.buddhachat.online/videos/video/aET56daKJue) — 东华禅寺
-- [供斋｜真严法师](https://www.buddhachat.online/videos/video/9Gqlxd_VVRp) — 真严法师
+
+These are video titles. They describe the speakers’ views and are not scripture quotations.
+
+- [孩子学业差？](https://www.buddhachat.online/videos/video/uqq4ehV6BW6)
+- [百年高僧一生掠影與真實圖片紀實](https://www.buddhachat.online/videos/video/0jTvMe4SAuO)
+- [問：如何將自己的功德回向給遇難眾生？-大安法師 (1)](https://www.buddhachat.online/videos/video/cOL4tHLI7BK)
+- [高考顺利](https://www.buddhachat.online/videos/video/aET56daKJue)

@@ -25,9 +25,11 @@ Lay practitioners remain within families, workplaces, and social relationships, 
 Yes. Stress itself is not the obstacle; avoidance, denial, and identification with anxious thoughts often intensify suffering. During work, notice what is happening, fulfill duties carefully, and avoid unnecessary reactions. During breaks, observe emotions and the breath. These simple practices can gradually turn a busy schedule into a setting for mindful living.
 
 ## Related Master Dharma Talks (with Multilingual Subtitles)
-- [专访源慧法师：他放弃了别人眼中的成功，在禅定中找到了“富足”](https://www.buddhachat.online/videos/video/vsBLrA_n6fO) — 釋源慧
-- [修行不是在嘴巴上修，也不是在形式上修](https://www.buddhachat.online/videos/video/49TwCsp1RQO) — 釋源慧
-- [善業與惡業，究竟是如何顯現出來的？](https://www.buddhachat.online/videos/video/Wtb6UJCy7SA) — 釋源慧
-- [不要讓自己活在無意識的慣性中](https://www.buddhachat.online/videos/video/FP6J2UQJygT) — 釋源慧
-- [選擇住房時怎麼看風水](https://www.buddhachat.online/videos/video/6MYLnTo3xjn) — 萬行法師 Master WanXing
-- [孩子的脾氣倔强，其實是你逼出來的](https://www.buddhachat.online/videos/video/DmdKJJzP7I3) — 釋源慧
+
+These are video titles. They describe the speakers’ views and are not scripture quotations.
+
+- [专访源慧法师：他放弃了别人眼中的成功，在禅定中找到了“富足”](https://www.buddhachat.online/videos/video/vsBLrA_n6fO)
+- [修行不是在嘴巴上修，也不是在形式上修](https://www.buddhachat.online/videos/video/49TwCsp1RQO)
+- [善業與惡業，究竟是如何顯現出來的？](https://www.buddhachat.online/videos/video/Wtb6UJCy7SA)
+- [不要讓自己活在無意識的慣性中](https://www.buddhachat.online/videos/video/FP6J2UQJygT)
+- [孩子的脾氣倔强，其實是你逼出來的](https://www.buddhachat.online/videos/video/DmdKJJzP7I3)

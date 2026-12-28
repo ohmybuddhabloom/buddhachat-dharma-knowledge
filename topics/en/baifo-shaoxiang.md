@@ -17,9 +17,11 @@
 Dress neatly, enter quietly, and observe signs or staff instructions. Avoid loud conversation, intrusive photography, and walking through restricted areas. During services, arrive on time, maintain respectful behavior, and avoid disrupting monks, practitioners, ritual procedures, or the movement of other visitors.
 
 ## Related Master Dharma Talks (with Multilingual Subtitles)
-- [為什麼到寺院會忍不住想要流淚？](https://www.buddhachat.online/videos/video/CJchaBlFvEI) — 釋源慧
-- [师傅烙饼子——真严法师](https://www.buddhachat.online/videos/video/ql_J4PVx708) — 真严法师
-- [傳統佛教如何看待慈濟浴佛事件？ 【精華】——法藏法师](https://www.buddhachat.online/videos/video/GfCacZWnuUU) — 法藏法师
-- [稱讚如來](https://www.buddhachat.online/videos/video/DfErEmFAHxx) — 正心正念
-- [供斋｜真严法师](https://www.buddhachat.online/videos/video/9Gqlxd_VVRp) — 真严法师
-- [可以申请去寺庙修行一段时间吗？——真严法师](https://www.buddhachat.online/videos/video/19JkGj_f-b_) — 真严法师
+
+These are video titles. They describe the speakers’ views and are not scripture quotations.
+
+- [為什麼到寺院會忍不住想要流淚？](https://www.buddhachat.online/videos/video/CJchaBlFvEI)
+- [师傅烙饼子——真严法师](https://www.buddhachat.online/videos/video/ql_J4PVx708)
+- [傳統佛教如何看待慈濟浴佛事件？ 【精華】——法藏法师](https://www.buddhachat.online/videos/video/GfCacZWnuUU)
+- [稱讚如來](https://www.buddhachat.online/videos/video/DfErEmFAHxx)
+- [可以申请去寺庙修行一段时间吗？——真严法师](https://www.buddhachat.online/videos/video/19JkGj_f-b_)

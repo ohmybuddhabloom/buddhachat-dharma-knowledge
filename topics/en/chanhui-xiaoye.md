@@ -25,9 +25,12 @@ Not necessarily. Buddhist teaching does not claim that a simple apology instantl
 A genuine beginning follows acknowledgment with changed conduct. Repair the harm as far as reasonably possible, then cultivate the opposite tendency through precepts, generosity, compassion, and meditation. Rather than denying the past or remaining trapped in shame, practitioners acknowledge consequences, learn from them, and meet present circumstances with greater wisdom and care.
 
 ## Related Master Dharma Talks (with Multilingual Subtitles)
-- [拜懺有用嗎？ 真的能消業嗎](https://www.buddhachat.online/videos/video/_pv0rHlq1NA) — 釋源慧
-- [不要让自己活在过去——源慧法师](https://www.buddhachat.online/videos/video/aGtxbKrTcqI) — 釋源慧
-- [你人生的改变，在你当下每一件小事的累积中——源慧法师](https://www.buddhachat.online/videos/video/3PDURGOL7zn) — 釋源慧
-- [真严法师开示-勇敢翻篇](https://www.buddhachat.online/videos/video/EwRNG66oOab) — 真严法师
-- [过去的事情无法改变，忏悔的意义在哪里？——源慧法师](https://www.buddhachat.online/videos/video/AVpUgP5k6sS) — 釋源慧
-- [非典时期救助弃婴：一个决定如何坚定出家之心｜第二次访谈第二期](https://www.buddhachat.online/videos/video/5f708d91ec3) — 大鹏高僧传
+
+These are video titles. They describe the speakers’ views and are not scripture quotations.
+
+- [拜懺有用嗎？ 真的能消業嗎](https://www.buddhachat.online/videos/video/_pv0rHlq1NA)
+- [不要让自己活在过去——源慧法师](https://www.buddhachat.online/videos/video/aGtxbKrTcqI)
+- [你人生的改变，在你当下每一件小事的累积中——源慧法师](https://www.buddhachat.online/videos/video/3PDURGOL7zn)
+- [真严法师开示-勇敢翻篇](https://www.buddhachat.online/videos/video/EwRNG66oOab)
+- [过去的事情无法改变，忏悔的意义在哪里？——源慧法师](https://www.buddhachat.online/videos/video/AVpUgP5k6sS)
+- [非典时期救助弃婴：一个决定如何坚定出家之心｜第二次访谈第二期](https://www.buddhachat.online/videos/video/5f708d91ec3)

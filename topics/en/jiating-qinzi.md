@@ -25,9 +25,11 @@ Not necessarily. Buddhist filial piety emphasizes gratitude and making amends wh
 Combine reliable affection with clear rules and proportionate consequences. Avoid humiliation, threats, and comparisons, and explain the purpose of limits. As children mature, gradually transfer responsibility so they can develop self-discipline, empathy, resilience, and an understanding of their choices.
 
 ## Related Master Dharma Talks (with Multilingual Subtitles)
-- [如何面對“糟糕”的家庭關係？](https://www.buddhachat.online/videos/video/edS1vFb1h64) — 釋源慧
-- [孩子的脾氣倔强，其實是你逼出來的](https://www.buddhachat.online/videos/video/DmdKJJzP7I3) — 釋源慧
-- [萬行法師聊日常生活中需要注意的風水佈局](https://www.buddhachat.online/videos/video/b8Yb59PtaxN) — 萬行法師 Master WanXing
-- [不要總是只記得家裡發生的那一兩件不好的事](https://www.buddhachat.online/videos/video/QsHTdMmH9An) — 釋源慧
-- [宠物领养回访来了，真严法师](https://www.buddhachat.online/videos/video/qKhm-6c85BC) — 真严法师
-- [向死而生向死而爱——源慧法师](https://www.buddhachat.online/videos/video/JDr2yTucOhf) — 釋源慧
+
+These are video titles. They describe the speakers’ views and are not scripture quotations.
+
+- [如何面對“糟糕”的家庭關係？](https://www.buddhachat.online/videos/video/edS1vFb1h64)
+- [孩子的脾氣倔强，其實是你逼出來的](https://www.buddhachat.online/videos/video/DmdKJJzP7I3)
+- [不要總是只記得家裡發生的那一兩件不好的事](https://www.buddhachat.online/videos/video/QsHTdMmH9An)
+- [宠物领养回访来了，真严法师](https://www.buddhachat.online/videos/video/qKhm-6c85BC)
+- [向死而生向死而爱——源慧法师](https://www.buddhachat.online/videos/video/JDr2yTucOhf)

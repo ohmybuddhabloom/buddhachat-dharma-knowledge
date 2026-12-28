@@ -25,9 +25,12 @@ No. Emptiness does not mean that nothing exists or that experience should be ign
 Begin by reading the complete text rather than collecting isolated quotations. Then compare a clear translation with teachings from different Buddhist traditions and apply one insight at a time, such as noticing a thought without immediately calling it “me.” The aim is not to master technical vocabulary, but to understand how insight can reduce suffering and strengthen compassion.
 
 ## Related Master Dharma Talks (with Multilingual Subtitles)
-- [【源慧法师】真正的佛法只有一句话](https://www.buddhachat.online/videos/video/3ZgQg9ex6xN) — 釋源慧
-- [為什麼到寺院會忍不住想要流淚？](https://www.buddhachat.online/videos/video/CJchaBlFvEI) — 釋源慧
-- [禪修答疑：真正的修行，只有這個唯一方法](https://www.buddhachat.online/videos/video/ovs6slYTzXR) — 釋源慧
-- [Heart Sutra at Whittier College: Listening to Great Masters, Episode 1 (Part 1)](https://www.buddhachat.online/videos/video/AGi1aIEQtUU) — 星雲大師 (Venerable Master Hsing Yun)
-- [如何消除焦慮和恐懼：大法鼓](https://www.buddhachat.online/videos/video/sBYBZHrkroA) — 聖嚴法師 (Master Sheng Yen)
-- [怎么看待“宇宙年龄”这个概念？——万行法师](https://www.buddhachat.online/videos/video/cRYehssMvEC) — 萬行法師 Master WanXing
+
+These are video titles. They describe the speakers’ views and are not scripture quotations.
+
+- [【源慧法师】真正的佛法只有一句话](https://www.buddhachat.online/videos/video/3ZgQg9ex6xN)
+- [為什麼到寺院會忍不住想要流淚？](https://www.buddhachat.online/videos/video/CJchaBlFvEI)
+- [禪修答疑：真正的修行，只有這個唯一方法](https://www.buddhachat.online/videos/video/ovs6slYTzXR)
+- [Heart Sutra at Whittier College: Listening to Great Masters, Episode 1 (Part 1)](https://www.buddhachat.online/videos/video/AGi1aIEQtUU)
+- [如何消除焦慮和恐懼：大法鼓](https://www.buddhachat.online/videos/video/sBYBZHrkroA)
+- [怎么看待“宇宙年龄”这个概念？——万行法师](https://www.buddhachat.online/videos/video/cRYehssMvEC)

@@ -25,9 +25,11 @@ Begin by allowing the pain to be present without judging yourself for feeling it
 Letting go is a practice, not a permanent state achieved in one moment. Anxiety may signal fear of uncertainty, while regret may point to a value worth repairing. Notice the thought, investigate its truth, and respond with a manageable corrective action rather than expecting the feeling to disappear immediately.
 
 ## Related Master Dharma Talks (with Multilingual Subtitles)
-- [把所遇的每一段緣分，都轉化為善因](https://www.buddhachat.online/videos/video/4Q7XcilZJl9) — 釋源慧
-- [千万不要反复咀嚼别人对你的伤害](https://www.buddhachat.online/videos/video/GRA0bavb4uJ) — 釋源慧
-- [固執已見](https://www.buddhachat.online/videos/video/WdgKnxbakGs) — 開見
-- [接受一切，就是佛法中的修行嗎？](https://www.buddhachat.online/videos/video/F4u4dIuhTZe) — 釋源慧
-- [不要總是把自己困在壞事裏，而忽視那些好事](https://www.buddhachat.online/videos/video/cVksx9eBHGo) — 釋源慧
-- [禪修答疑：對抗貪欲就是要捨棄一切美好嗎？](https://www.buddhachat.online/videos/video/xpjW9etcYzr) — 釋源慧
+
+These are video titles. They describe the speakers’ views and are not scripture quotations.
+
+- [把所遇的每一段緣分，都轉化為善因](https://www.buddhachat.online/videos/video/4Q7XcilZJl9)
+- [千万不要反复咀嚼别人对你的伤害](https://www.buddhachat.online/videos/video/GRA0bavb4uJ)
+- [固執已見](https://www.buddhachat.online/videos/video/WdgKnxbakGs)
+- [接受一切，就是佛法中的修行嗎？](https://www.buddhachat.online/videos/video/F4u4dIuhTZe)
+- [不要總是把自己困在壞事裏，而忽視那些好事](https://www.buddhachat.online/videos/video/cVksx9eBHGo)

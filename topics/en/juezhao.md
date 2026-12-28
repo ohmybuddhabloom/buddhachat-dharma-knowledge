@@ -25,9 +25,12 @@ Begin by locating the emotion in your body, such as tightness in the chest, quic
 Usually not. Recognition can arise before conceptual reflection or verbal labeling. The key is to distinguish the knowing of an experience from the story built around it. Even if you later analyze what happened, you can notice that process and return to direct awareness.
 
 ## Related Master Dharma Talks (with Multilingual Subtitles)
-- [不要让碎片信息占据你的头脑。——源慧法师](https://www.buddhachat.online/videos/video/NMMQ2jFoQC5) — 釋源慧
-- [日常生活中，如何做到觉照？](https://www.buddhachat.online/videos/video/2xca5iBPtCs) — 釋源慧
-- [心是什么？如何安住？](https://www.buddhachat.online/videos/video/0RrWeAeo8sI) — 釋源慧
-- [找到你兜裡本來就有的那“一千塊”](https://www.buddhachat.online/videos/video/Uk0ToV2yKPe) — 釋源慧
-- [身心不合一，则难以安住](https://www.buddhachat.online/videos/video/BPrChGFtfNy) — 釋源慧
-- [让自己成为一个观察者](https://www.buddhachat.online/videos/video/DlGKGuuChQI) — 釋源慧
+
+These are video titles. They describe the speakers’ views and are not scripture quotations.
+
+- [不要让碎片信息占据你的头脑。——源慧法师](https://www.buddhachat.online/videos/video/NMMQ2jFoQC5)
+- [日常生活中，如何做到觉照？](https://www.buddhachat.online/videos/video/2xca5iBPtCs)
+- [心是什么？如何安住？](https://www.buddhachat.online/videos/video/0RrWeAeo8sI)
+- [找到你兜裡本來就有的那“一千塊”](https://www.buddhachat.online/videos/video/Uk0ToV2yKPe)
+- [身心不合一，则难以安住](https://www.buddhachat.online/videos/video/BPrChGFtfNy)
+- [让自己成为一个观察者](https://www.buddhachat.online/videos/video/DlGKGuuChQI)

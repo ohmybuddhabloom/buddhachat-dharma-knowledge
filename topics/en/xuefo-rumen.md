@@ -25,9 +25,12 @@ No. Taking refuge and joining a monastery are meaningful but not universal start
 Try noticing thoughts, emotions, and reactions without automatically reacting to them. Offer goodwill to yourself and others, maintain a simple gratitude practice, and avoid harming living beings, stealing, or speaking falsely. These modest practices develop mindfulness, ethics, and compassion together.
 
 ## Related Master Dharma Talks (with Multilingual Subtitles)
-- [心是什么？如何安住？](https://www.buddhachat.online/videos/video/0RrWeAeo8sI) — 釋源慧
-- [【源慧法师】众生皆有佛性，人人可以成佛](https://www.buddhachat.online/videos/video/pxWGWBXpZbI) — 釋源慧
-- [“道理”不是學來的，而是通過解决問題總結出來的](https://www.buddhachat.online/videos/video/GwK4jL4yYN3) — 釋源慧
-- [宗教有“門戶之見”嗎？](https://www.buddhachat.online/videos/video/k8Gvg6NhLZm) — 釋源慧
-- [通过头脑的思考能不能获得确定的答案？](https://www.buddhachat.online/videos/video/h6qlQYVEYwB) — 釋源慧
-- [你屬於3類佛教徒中的哪一類？](https://www.buddhachat.online/videos/video/GqCdjJ0Q7H3) — 釋源慧
+
+These are video titles. They describe the speakers’ views and are not scripture quotations.
+
+- [心是什么？如何安住？](https://www.buddhachat.online/videos/video/0RrWeAeo8sI)
+- [【源慧法师】众生皆有佛性，人人可以成佛](https://www.buddhachat.online/videos/video/pxWGWBXpZbI)
+- [“道理”不是學來的，而是通過解决問題總結出來的](https://www.buddhachat.online/videos/video/GwK4jL4yYN3)
+- [宗教有“門戶之見”嗎？](https://www.buddhachat.online/videos/video/k8Gvg6NhLZm)
+- [通过头脑的思考能不能获得确定的答案？](https://www.buddhachat.online/videos/video/h6qlQYVEYwB)
+- [你屬於3類佛教徒中的哪一類？](https://www.buddhachat.online/videos/video/GqCdjJ0Q7H3)
