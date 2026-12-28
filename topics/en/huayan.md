@@ -25,9 +25,12 @@ The vows put the Avatamsaka’s vision of interpenetrating reality into ethical 
 Begin with accessible actions rather than treating the vows as an impossible ideal. Recite or contemplate the text, pay respects to the Buddha and bodhisattvas, celebrate others’ good deeds, give when appropriate, and dedicate the merit. Consistent practice helps turn philosophical insight into compassion and steadiness of mind.
 
 ## Related Master Dharma Talks (with Multilingual Subtitles)
-- [妙华法师 解悟华严16](https://www.buddhachat.online/videos/video/-0aX0Qf2XE4) — 妙华法师
-- [行與願](https://www.buddhachat.online/videos/video/7Q9Nvb9R4hD) — 正心正念
-- [妙华法师 解悟华严10](https://www.buddhachat.online/videos/video/zg8UMhXggwc) — 妙华法师
-- [如何悟透体相用三者的关系](https://www.buddhachat.online/videos/video/yZiZQCaDyJu) — 妙华法师
-- [六相圆融](https://www.buddhachat.online/videos/video/xsXcll8d1tf) — 妙华法师
-- [心不累，靠悟空](https://www.buddhachat.online/videos/video/xXZoy9aJA2i) — 妙华法师
+
+These are video titles. They describe the speakers’ views and are not scripture quotations.
+
+- [妙华法师 解悟华严16](https://www.buddhachat.online/videos/video/-0aX0Qf2XE4)
+- [行與願](https://www.buddhachat.online/videos/video/7Q9Nvb9R4hD)
+- [妙华法师 解悟华严10](https://www.buddhachat.online/videos/video/zg8UMhXggwc)
+- [如何悟透体相用三者的关系](https://www.buddhachat.online/videos/video/yZiZQCaDyJu)
+- [六相圆融](https://www.buddhachat.online/videos/video/xsXcll8d1tf)
+- [心不累，靠悟空](https://www.buddhachat.online/videos/video/xXZoy9aJA2i)

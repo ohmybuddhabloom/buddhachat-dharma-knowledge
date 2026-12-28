@@ -25,9 +25,12 @@ The verse presents two aspects of the same reality. Form refers to tangible and 
 No. Emptiness is understood through dependent origination, so causes and conditions remain operative. Insight into emptiness can deepen ethical responsibility because it reveals that harmful actions have causes and consequences while reducing the belief that people or objects possess fixed, indestructible identities.
 
 ## Related Master Dharma Talks (with Multilingual Subtitles)
-- [《永嘉大师证道歌》第2讲（妙华法师）](https://www.buddhachat.online/videos/video/eO6XqgsTIvZ) — 妙华法师
-- [禪修答疑：真正的修行，只有這個唯一方法](https://www.buddhachat.online/videos/video/ovs6slYTzXR) — 釋源慧
-- [從自我覺察到自覺](https://www.buddhachat.online/videos/video/mFgDleC9aCm) — 開見
-- [Heart Sutra at Whittier College: Listening to Great Masters, Episode 1 (Part 1)](https://www.buddhachat.online/videos/video/AGi1aIEQtUU) — 星雲大師 (Venerable Master Hsing Yun)
-- [Bardo and Nature of Mind](https://www.buddhachat.online/videos/video/sN62iGdXf5P) — 咏给·明就·多杰仁波切Yongey Mingyur Rinpoche
-- [如何消除焦慮和恐懼：大法鼓](https://www.buddhachat.online/videos/video/sBYBZHrkroA) — 聖嚴法師 (Master Sheng Yen)
+
+These are video titles. They describe the speakers’ views and are not scripture quotations.
+
+- [《永嘉大师证道歌》第2讲（妙华法师）](https://www.buddhachat.online/videos/video/eO6XqgsTIvZ)
+- [禪修答疑：真正的修行，只有這個唯一方法](https://www.buddhachat.online/videos/video/ovs6slYTzXR)
+- [從自我覺察到自覺](https://www.buddhachat.online/videos/video/mFgDleC9aCm)
+- [Heart Sutra at Whittier College: Listening to Great Masters, Episode 1 (Part 1)](https://www.buddhachat.online/videos/video/AGi1aIEQtUU)
+- [Bardo and Nature of Mind](https://www.buddhachat.online/videos/video/sN62iGdXf5P)
+- [如何消除焦慮和恐懼：大法鼓](https://www.buddhachat.online/videos/video/sBYBZHrkroA)

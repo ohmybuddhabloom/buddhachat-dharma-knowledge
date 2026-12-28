@@ -25,9 +25,12 @@ Confucian ethics widened Chan’s focus on personal realization to include chara
 No. Their goals, scriptures, vocabularies, and methods remain distinct. Their convergence is a process of mutual interpretation and practical enrichment: realizing one’s humanity can guide ethical action, while everyday responsibility can test and deepen inner awakening.
 
 ## Related Master Dharma Talks (with Multilingual Subtitles)
-- [禪者--妙華法師](https://www.buddhachat.online/videos/video/EEmxUUyaZJH) — 妙华法师
-- [婚姻是必需品吗？——万行法师](https://www.buddhachat.online/videos/video/uF6CnAtFLjV) — 萬行法師 Master WanXing
-- [每个寺庙应该找出自己的DNA——万行法师](https://www.buddhachat.online/videos/video/Uh8iegrL7EJ) — 萬行法師 Master WanXing
-- [学习优秀传统文化甭贴标签](https://www.buddhachat.online/videos/video/hnmKhQCxjR0) — 妙华法师
-- [老子去哪里了？](https://www.buddhachat.online/videos/video/znJD2cYNXyv) — 妙华法师
-- [和尚可以读论语吗？](https://www.buddhachat.online/videos/video/ym16vnG8HGC) — 妙华法师
+
+These are video titles. They describe the speakers’ views and are not scripture quotations.
+
+- [禪者--妙華法師](https://www.buddhachat.online/videos/video/EEmxUUyaZJH)
+- [婚姻是必需品吗？——万行法师](https://www.buddhachat.online/videos/video/uF6CnAtFLjV)
+- [每个寺庙应该找出自己的DNA——万行法师](https://www.buddhachat.online/videos/video/Uh8iegrL7EJ)
+- [学习优秀传统文化甭贴标签](https://www.buddhachat.online/videos/video/hnmKhQCxjR0)
+- [老子去哪里了？](https://www.buddhachat.online/videos/video/znJD2cYNXyv)
+- [和尚可以读论语吗？](https://www.buddhachat.online/videos/video/ym16vnG8HGC)

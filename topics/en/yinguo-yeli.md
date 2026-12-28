@@ -25,9 +25,12 @@ No. Karma is the formative influence of intentional conduct, especially its moti
 Transforming karma begins by noticing intentions before acting and accepting responsibility for the conditions one creates. Practicing restraint, generosity, compassion, and meditation helps replace harmful habits with wholesome ones. Supporting positive relationships and environments further supports this change. The goal is not denial of consequences, but meeting them wisely while cultivating new causes of freedom.
 
 ## Related Master Dharma Talks (with Multilingual Subtitles)
-- [为什么要发愿？愿力真的可以大过业力吗？](https://www.buddhachat.online/videos/video/PhysAv9okH0) — 釋源慧
-- [把所遇的每一段緣分，都轉化為善因](https://www.buddhachat.online/videos/video/4Q7XcilZJl9) — 釋源慧
-- [我們究竟為什麼會輪回？ 如何才能不再輪回？](https://www.buddhachat.online/videos/video/5V7cFHdcKF0) — 釋源慧
-- [不要把注意力放在結果上，你只管種下善因](https://www.buddhachat.online/videos/video/egPe9lREX62) — 釋源慧
-- [善業與惡業，究竟是如何顯現出來的？](https://www.buddhachat.online/videos/video/Wtb6UJCy7SA) — 釋源慧
-- [求佛求菩薩真的有用嗎？](https://www.buddhachat.online/videos/video/P55tQUh1H2d) — 釋源慧
+
+These are video titles. They describe the speakers’ views and are not scripture quotations.
+
+- [为什么要发愿？愿力真的可以大过业力吗？](https://www.buddhachat.online/videos/video/PhysAv9okH0)
+- [把所遇的每一段緣分，都轉化為善因](https://www.buddhachat.online/videos/video/4Q7XcilZJl9)
+- [我們究竟為什麼會輪回？ 如何才能不再輪回？](https://www.buddhachat.online/videos/video/5V7cFHdcKF0)
+- [不要把注意力放在結果上，你只管種下善因](https://www.buddhachat.online/videos/video/egPe9lREX62)
+- [善業與惡業，究竟是如何顯現出來的？](https://www.buddhachat.online/videos/video/Wtb6UJCy7SA)
+- [求佛求菩薩真的有用嗎？](https://www.buddhachat.online/videos/video/P55tQUh1H2d)

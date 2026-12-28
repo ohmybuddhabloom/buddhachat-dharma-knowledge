@@ -25,9 +25,12 @@ No. Non-attachment means doing the work carefully and taking responsibility for 
 Begin by observing your skills, needs, fears, values, and actual constraints. Identify which thoughts are grounded judgments and which are merely attachment or avoidance. Meditation, reflective writing, and advice from a wise counselor can clarify the situation before you make a responsible decision.
 
 ## Related Master Dharma Talks (with Multilingual Subtitles)
-- [日常生活中，如何做到觉照？](https://www.buddhachat.online/videos/video/2xca5iBPtCs) — 釋源慧
-- [打坐仅仅只是坐着不动吗？](https://www.buddhachat.online/videos/video/_yM3ps8SflQ) — 釋源慧
-- [不断解决问题就是人生——源慧法师](https://www.buddhachat.online/videos/video/C2-kMqG3FLb) — 釋源慧
-- [“道理”不是學來的，而是通過解决問題總結出來的](https://www.buddhachat.online/videos/video/GwK4jL4yYN3) — 釋源慧
-- [在工作中，遇到与自己合不来的人怎么办？](https://www.buddhachat.online/videos/video/evzejQsAJm1) — 釋源慧
-- [慈悲心就是不能和人竞争吗？](https://www.buddhachat.online/videos/video/eOulQHswJrX) — 釋源慧
+
+These are video titles. They describe the speakers’ views and are not scripture quotations.
+
+- [日常生活中，如何做到觉照？](https://www.buddhachat.online/videos/video/2xca5iBPtCs)
+- [打坐仅仅只是坐着不动吗？](https://www.buddhachat.online/videos/video/_yM3ps8SflQ)
+- [不断解决问题就是人生——源慧法师](https://www.buddhachat.online/videos/video/C2-kMqG3FLb)
+- [“道理”不是學來的，而是通過解决問題總結出來的](https://www.buddhachat.online/videos/video/GwK4jL4yYN3)
+- [在工作中，遇到与自己合不来的人怎么办？](https://www.buddhachat.online/videos/video/evzejQsAJm1)
+- [慈悲心就是不能和人竞争吗？](https://www.buddhachat.online/videos/video/eOulQHswJrX)

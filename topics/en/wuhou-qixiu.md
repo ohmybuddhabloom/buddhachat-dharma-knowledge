@@ -25,9 +25,12 @@ No. Awakening does not permanently remove thoughts or mental habits. It makes th
 Observe how you respond to gain, loss, conflict, desire, and disappointment. If clarity remains only during meditation but collapses under pressure, the realization is not yet integrated. Signs of progress include less impulsive reaction, greater restraint, clearer communication, and a more reliable capacity for compassion.
 
 ## Related Master Dharma Talks (with Multilingual Subtitles)
-- [找到你兜裡本來就有的那“一千塊”](https://www.buddhachat.online/videos/video/Uk0ToV2yKPe) — 釋源慧
-- [如何才能做到见相而离相？](https://www.buddhachat.online/videos/video/H8ixCUSBA85) — 釋源慧
-- [万行法师9月访谈完整版](https://www.buddhachat.online/videos/video/RqsSiSRuBZY) — 萬行法師 Master WanXing
-- [《永嘉大师证道歌》第2讲（妙华法师）](https://www.buddhachat.online/videos/video/eO6XqgsTIvZ) — 妙华法师
-- [学会放下手中的杯子——源慧法师](https://www.buddhachat.online/videos/video/uCgcvfLYZz-) — 釋源慧
-- [为什么有的人很专注但始终入不了道？——万行法师](https://www.buddhachat.online/videos/video/vZsEoQhTnI7) — 萬行法師 Master WanXing
+
+These are video titles. They describe the speakers’ views and are not scripture quotations.
+
+- [找到你兜裡本來就有的那“一千塊”](https://www.buddhachat.online/videos/video/Uk0ToV2yKPe)
+- [如何才能做到见相而离相？](https://www.buddhachat.online/videos/video/H8ixCUSBA85)
+- [万行法师9月访谈完整版](https://www.buddhachat.online/videos/video/RqsSiSRuBZY)
+- [《永嘉大师证道歌》第2讲（妙华法师）](https://www.buddhachat.online/videos/video/eO6XqgsTIvZ)
+- [学会放下手中的杯子——源慧法师](https://www.buddhachat.online/videos/video/uCgcvfLYZz-)
+- [为什么有的人很专注但始终入不了道？——万行法师](https://www.buddhachat.online/videos/video/vZsEoQhTnI7)

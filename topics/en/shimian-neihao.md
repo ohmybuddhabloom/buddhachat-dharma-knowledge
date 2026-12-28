@@ -10,6 +10,7 @@
 - Use breathing and body scans to settle the body rather than demand sleep
 - Create screen-free periods and delay notifications to reduce digital overload
 - Seek professional support when sleep difficulties persist or cause major distress
+- Seek prompt medical care for mental illness or persistent distress. Spiritual practice cannot replace professional care.
 
 ## Frequently Asked Questions
 ### Can mindfulness actually improve insomnia?
@@ -25,9 +26,11 @@ You do not need to suppress dreams or interpret their meaning. Notice your emoti
 Turn off unnecessary notifications, schedule screen-free periods, and check information in small, deliberate batches rather than constantly. Keep the phone out of sight before bed and replace unconscious scrolling with a brief breathing or body-scan practice. These boundaries can gradually protect attention and sleep.
 
 ## Related Master Dharma Talks (with Multilingual Subtitles)
-- [不要让碎片信息占据你的头脑。——源慧法师](https://www.buddhachat.online/videos/video/NMMQ2jFoQC5) — 釋源慧
-- [手机能否成为人身体的一部分？](https://www.buddhachat.online/videos/video/mXYrfTA89Ze) — 萬行法師 Master WanXing
-- [信息爆炸时代，如何练就一双“火眼金睛”？———万行法师](https://www.buddhachat.online/videos/video/HXHSxGM38ud) — 萬行法師 Master WanXing
-- [AI對於我們以後發展的幫助有哪些](https://www.buddhachat.online/videos/video/mHltNJCpkMV) — 萬行法師 Master WanXing
-- [陷入情绪内耗后请看这段话——真严法师](https://www.buddhachat.online/videos/video/8W5R7K0rrqs) — 真严法师
-- [“人生真正的恐懼”｜释恒義](https://www.buddhachat.online/videos/video/_E74Q6geb6o) — 释恒义
+
+These are video titles. They describe the speakers’ views and are not scripture quotations.
+
+- [不要让碎片信息占据你的头脑。——源慧法师](https://www.buddhachat.online/videos/video/NMMQ2jFoQC5)
+- [手机能否成为人身体的一部分？](https://www.buddhachat.online/videos/video/mXYrfTA89Ze)
+- [AI對於我們以後發展的幫助有哪些](https://www.buddhachat.online/videos/video/mHltNJCpkMV)
+- [陷入情绪内耗后请看这段话——真严法师](https://www.buddhachat.online/videos/video/8W5R7K0rrqs)
+- [“人生真正的恐懼”｜释恒義](https://www.buddhachat.online/videos/video/_E74Q6geb6o)

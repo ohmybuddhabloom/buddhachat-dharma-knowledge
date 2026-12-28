@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * Implicit Invariant Verification Suite (--check invariant)
- * Verifies 8 implicit structural, attribution, privacy, and non-destructive invariants
+ * Verifies implicit structural, attribution, privacy, and non-destructive invariants
  * across buddhachat-dharma-knowledge.
  */
 import assert from 'node:assert/strict';
@@ -15,7 +15,7 @@ import {
   listMarkdownFiles,
   parseMarkdownLinks,
   validateKnowledgeBase,
-  validateVideoPackContent,
+  publicPageErrors,
 } from './validate-knowledge-base.mjs';
 
 test('INV-1: Bilingual topic bijection (64 topics/zh === 64 topics/en)', () => {
@@ -89,7 +89,12 @@ test('INV-5: Zero orphan hub docs — every guides/*.md and docs/*.md is indexed
     ...listMarkdownFiles(path.join(DEFAULT_REPO_ROOT, 'guides')),
     ...listMarkdownFiles(path.join(DEFAULT_REPO_ROOT, 'docs')),
   ];
-  assert.ok(hubs.length >= 5);
+  assert.deepEqual(hubs.map(file => path.basename(file)), [
+    'buddhist-practice-modes-deep-dive-zh.md',
+    'complete-buddhist-content-and-practice-modes-en.md',
+    'complete-buddhist-content-and-practice-modes-zh.md',
+    ...listMarkdownFiles(path.join(DEFAULT_REPO_ROOT, 'docs')).map(file => path.basename(file)),
+  ]);
   for (const filePath of hubs) {
     const rel = `./${path.relative(DEFAULT_REPO_ROOT, filePath)}`;
     assert.ok(readme.includes(rel), `Orphan document not linked from README.md: ${rel}`);
@@ -119,40 +124,15 @@ test('INV-7: All 50 qa-top50 files remain intact and non-empty', () => {
   }
 });
 
-test('INV-8: Full knowledge base validator passes including video SEO/GEO local-draft boundary', () => {
-  const res = validateKnowledgeBase(DEFAULT_REPO_ROOT);
-  assert.equal(res.ok, true, `Validation errors: ${JSON.stringify(res.errors)}`);
-  assert.ok(res.stats.videoRewriteExamples >= 20);
+test('INV-8: all published pages pass structure, links and content checks', () => {
+  const res = validateKnowledgeBase();
+  assert.equal(res.ok, true, JSON.stringify(res.errors));
 });
 
-test('INV-9: Blocked D-grade videos (UwWNDUfyxL9, 9Gqlxd_VVRp) stay locked and negative mutations fail', () => {
-  const packPath = path.join(DEFAULT_REPO_ROOT, 'docs/video-title-description-seo-geo-pack.md');
-  const raw = fs.readFileSync(packPath, 'utf8');
-
-  // 1. Live file passes
-  assert.equal(validateVideoPackContent(raw).ok, true);
-
-  // 2. Negative mutation: UwWNDUfyxL9 D 级 -> A 级 MUST fail
-  const mutatedUw = raw.replace(/(\[`UwWNDUfyxL9`\][^\n]*?)\*\*D 级\*\*/, '$1**A 级**');
-  assert.notEqual(mutatedUw, raw, 'Mutation setup failed for UwWNDUfyxL9');
-  const resUw = validateVideoPackContent(mutatedUw);
-  assert.equal(resUw.ok, false, 'Mutating UwWNDUfyxL9 from D 级 to A 级 must fail validation');
-  assert.ok(resUw.errors.some(e => e.includes('UwWNDUfyxL9') && e.includes('rating-not-d-grade')));
-
-  // 3. Negative mutation: 9Gqlxd_VVRp D 级 -> B 级 MUST fail
-  const mutated9G = raw.replace(/(\[`9Gqlxd_VVRp`\][^\n]*?)\*\*D 级\*\*/, '$1**B 级**');
-  assert.notEqual(mutated9G, raw, 'Mutation setup failed for 9Gqlxd_VVRp');
-  const res9G = validateVideoPackContent(mutated9G);
-  assert.equal(res9G.ok, false, 'Mutating 9Gqlxd_VVRp from D 级 to B 级 must fail validation');
-  assert.ok(res9G.errors.some(e => e.includes('9Gqlxd_VVRp') && e.includes('rating-not-d-grade')));
-
-  // 4. Negative mutation: removing local-draft-only boundary MUST fail
-  const mutatedDraft = raw.replaceAll('本地待核草稿', '草稿');
-  assert.equal(validateVideoPackContent(mutatedDraft).ok, false);
-
-  // 5. Negative mutation: removing drama pause-point boundary MUST fail
-  const mutatedPause = raw.replaceAll('负责人批准前不', '稍后');
-  assert.equal(validateVideoPackContent(mutatedPause).ok, false);
+test('INV-9: reject excluded videos, internal drafts, harmful claims and unsupported stores', () => {
+  for (const example of ['UwWNDUfyxL9', '9Gqlxd_VVRp', 'vY1VDK8U-kM', '待核草稿', '治愈', 'https://appgallery.huawei.com/app/C1']) {
+    assert.equal(publicPageErrors(example).length, 1);
+  }
 });
 
 const pages = ['.', 'topics/zh', 'topics/en', 'qa-top50', 'guides', 'docs']
@@ -180,6 +160,10 @@ test('INV-11: direct Heart Sutra quotations preserve the translation of Xuanzang
 test('INV-12: quoted passages use the cited editions and omit stale personal solicitations', () => {
   const corpus = new Map(pages);
   const readings = [
+    ['README.md', '“空生大觉中”'],
+    ['topics/zh/jingangjing.md', '《金刚经》说“应无所住而生其心”'],
+    ['topics/zh/chizhou.md', '“诵持大悲章句”'],
+    ['topics/zh/donghuachan.md', '广东韶关翁源东华山'],
     ['qa-top50/26-article-yuanhui-129-q001.md', '无无明亦无无明尽，乃至无老死亦无老死尽'],
     ['qa-top50/27-article-yuanhui-037-q007.md', '若以色见我，以音声求我，是人行邪道，不能见如来'],
     ['qa-top50/30-article-yuanhui-016-q013.md', '归元性无二，方便有多门'],

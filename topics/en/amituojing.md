@@ -25,9 +25,10 @@ The Pure Land teachings generally emphasize faith, aspiration, and practice in h
 The Amitabha Sutra is often recommended first because its narrative is direct and relatively concise. It introduces Sukhavati and the practice of holding the Buddha’s name. Readers can later study the Infinite Life Sutra and Contemplation Sutra for fuller accounts of Amitabha’s vows and merits.
 
 ## Related Master Dharma Talks (with Multilingual Subtitles)
-- [臨命終跟白光走就對了嗎？-大安法師現場答疑](https://www.buddhachat.online/videos/video/zomlWVYCod8) — 大安法师
-- [父親每日誦心經，為求平順，可否加念觀音菩薩或藥師經？【精華】](https://www.buddhachat.online/videos/video/xn0lojBXYxx) — 法藏法师
-- [觀音來接去不去 假佛怎麼辦？-大安法師現場答疑](https://www.buddhachat.online/videos/video/xPAmeKWu8D9) — 大安法师
-- [【放下念佛】法藏法師敬誦](https://www.buddhachat.online/videos/video/xKkNdYriATl) — 法藏法师
-- [《佛说观无量寿经》-妙华法师主讲-第2讲](https://www.buddhachat.online/videos/video/vY1VDK8U-kM) — 妙华法师
-- [《佛说观无量寿经》第2讲](https://www.buddhachat.online/videos/video/rMTjfjAI0t8) — 妙华法师
+
+These are video titles. They describe the speakers’ views and are not scripture quotations.
+
+- [臨命終跟白光走就對了嗎？-大安法師現場答疑](https://www.buddhachat.online/videos/video/zomlWVYCod8)
+- [觀音來接去不去 假佛怎麼辦？-大安法師現場答疑](https://www.buddhachat.online/videos/video/xPAmeKWu8D9)
+- [【放下念佛】法藏法師敬誦](https://www.buddhachat.online/videos/video/xKkNdYriATl)
+- [《佛说观无量寿经》第2讲](https://www.buddhachat.online/videos/video/rMTjfjAI0t8)

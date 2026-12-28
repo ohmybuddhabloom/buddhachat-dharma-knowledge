@@ -25,9 +25,11 @@ Yes. Ten consistent minutes are often more beneficial than an ambitious routine 
 A regular time supports habit formation, but perfect rigidity is unnecessary. Choose relatively quiet periods after waking and before sleeping, then adjust them to work and family responsibilities. The important point is not the exact clock time but making the practice a dependable part of daily life.
 
 ## Related Master Dharma Talks (with Multilingual Subtitles)
-- [不要让碎片信息占据你的头脑。——源慧法师](https://www.buddhachat.online/videos/video/NMMQ2jFoQC5) — 釋源慧
-- [修行不是在嘴巴上修，也不是在形式上修](https://www.buddhachat.online/videos/video/49TwCsp1RQO) — 釋源慧
-- [点灯｜真严法师](https://www.buddhachat.online/videos/video/htl5Qpg_D0g) — 真严法师
-- [学会给自己的大脑清空缓存——源慧法师](https://www.buddhachat.online/videos/video/y_YPF-3gKXT) — 釋源慧
-- [师傅日常——真严法师](https://www.buddhachat.online/videos/video/z0Bl0W_kzVw) — 真严法师
-- [劳动如何滋养我们的身心灵？——万行法师](https://www.buddhachat.online/videos/video/VFo859M9ckR) — 萬行法師 Master WanXing
+
+These are video titles. They describe the speakers’ views and are not scripture quotations.
+
+- [不要让碎片信息占据你的头脑。——源慧法师](https://www.buddhachat.online/videos/video/NMMQ2jFoQC5)
+- [修行不是在嘴巴上修，也不是在形式上修](https://www.buddhachat.online/videos/video/49TwCsp1RQO)
+- [学会给自己的大脑清空缓存——源慧法师](https://www.buddhachat.online/videos/video/y_YPF-3gKXT)
+- [师傅日常——真严法师](https://www.buddhachat.online/videos/video/z0Bl0W_kzVw)
+- [劳动如何滋养我们的身心灵？——万行法师](https://www.buddhachat.online/videos/video/VFo859M9ckR)

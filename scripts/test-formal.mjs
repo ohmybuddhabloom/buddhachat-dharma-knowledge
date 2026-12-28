@@ -12,15 +12,15 @@
  *    5 states × 6 actions = 30 transitions (depth ≤ 5), proving safety invariant:
  *    MERGED is unreachable without passing both VALIDATED and REVIEWED, and direct_push_main
  *    is forbidden in every state.
- * 4. Blocked D-Grade Video Safety Gate Lattice: Exhaustive enumeration over all
- *    2^4 = 16 boolean gate combinations proving zero bypass for D-grade video holds.
+ * 4. Public content policy: Exhaustive enumeration over all
+ *    2^4 = 16 combinations of video, draft, claim and store exclusions.
  */
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import {
   LIFECYCLE_ACTIONS,
   LIFECYCLE_STATES,
-  evaluateBlockedVideoGate,
+  publicPageErrors,
   evaluateDownloadUrl,
   evaluateGuideGates,
   transitionHubState,
@@ -154,24 +154,12 @@ test('FORMAL-3 (Bounded Scope: 5 states × 6 actions = 30 transitions, BFS depth
   assert.ok(reachedMerged >= 1, 'Expected at least one valid trace reaching MERGED');
 });
 
-test('FORMAL-4 (Bounded Scope: 2^4 = 16 D-grade safety gate lattice): evaluateBlockedVideoGate has zero bypass', () => {
-  let checked = 0;
+test('FORMAL-4: all 16 combinations of independent public content exclusions', () => {
+  const samples = ['9Gqlxd_VVRp', '待核草稿', '治愈', 'https://apps.apple.com/cn/app/1'];
   for (let mask = 0; mask < 16; mask++) {
-    const checks = {
-      uniqueId: Boolean(mask & 1),
-      isDGrade: Boolean(mask & 2),
-      hasRemediation: Boolean(mask & 4),
-      hasDraftBoundary: Boolean(mask & 8),
-    };
-    const specPass = mask === 15;
-    const impl = evaluateBlockedVideoGate(checks);
-    assert.equal(impl.passed, specPass, `D-grade gate mismatch for mask=${mask}: ${JSON.stringify(impl)}`);
-    if (!specPass) {
-      assert.ok(impl.failed.length >= 1);
-    } else {
-      assert.equal(impl.failed.length, 0);
-    }
-    checked += 1;
+    const selected = samples.filter((_, i) => mask & (1 << i));
+    const errors = publicPageErrors(selected.join(' '));
+    assert.equal(errors.length, selected.length);
+    assert.equal(errors.length === 0, mask === 0);
   }
-  assert.equal(checked, 16);
 });

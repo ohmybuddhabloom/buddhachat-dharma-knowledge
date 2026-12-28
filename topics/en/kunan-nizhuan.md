@@ -25,9 +25,12 @@ No. Patience means refusing to let anger, revenge, or despair govern our actions
 A painful experience alone may deepen bitterness, fear, or despair. Transformation requires recognizing impermanence, examining the causes of harm, changing harmful conduct, and cultivating the mind through ethical discipline and meditation. A hardship becomes a teacher only when its lessons are integrated into wisdom and compassionate action.
 
 ## Related Master Dharma Talks (with Multilingual Subtitles)
-- [永远不要美化那条你未走过的路](https://www.buddhachat.online/videos/video/fJLyMhi8tmm) — 釋源慧
-- [万行法师9月访谈完整版](https://www.buddhachat.online/videos/video/RqsSiSRuBZY) — 萬行法師 Master WanXing
-- [永远不要担心当下的任何处境——源慧法师](https://www.buddhachat.online/videos/video/XLMMOCvCV1i) — 釋源慧
-- [当处于人生低谷时该如何应对——源慧法师](https://www.buddhachat.online/videos/video/ibr0NmkZ425) — 釋源慧
-- [你以为的低谷其实就是最佳转机——源慧法师](https://www.buddhachat.online/videos/video/h5KNSKwU52C) — 釋源慧
-- [忍辱是为了负重——万行法师](https://www.buddhachat.online/videos/video/8OX5NF9aH1Q) — 萬行法師 Master WanXing
+
+These are video titles. They describe the speakers’ views and are not scripture quotations.
+
+- [永远不要美化那条你未走过的路](https://www.buddhachat.online/videos/video/fJLyMhi8tmm)
+- [万行法师9月访谈完整版](https://www.buddhachat.online/videos/video/RqsSiSRuBZY)
+- [永远不要担心当下的任何处境——源慧法师](https://www.buddhachat.online/videos/video/XLMMOCvCV1i)
+- [当处于人生低谷时该如何应对——源慧法师](https://www.buddhachat.online/videos/video/ibr0NmkZ425)
+- [你以为的低谷其实就是最佳转机——源慧法师](https://www.buddhachat.online/videos/video/h5KNSKwU52C)
+- [忍辱是为了负重——万行法师](https://www.buddhachat.online/videos/video/8OX5NF9aH1Q)

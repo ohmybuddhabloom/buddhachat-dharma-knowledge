@@ -76,5 +76,4 @@ BuddhaChat 的公开视频与问答库源自海内外公认正信法脉与佛教
 ## 延伸阅读与专题索引
 - [佛教全模式日常修行实操指南（八大修持场景详解）](./buddhist-practice-modes-deep-dive-zh.md)
 - [Complete Buddhist Content & All-in-One Practice Modes Guide (English)](./complete-buddhist-content-and-practice-modes-en.md)
-- [全域佛教搜索与 AI 提问意图 × 资产映射矩阵](../docs/seo-geo-intent-asset-matrix.md)
 - [返回开源知识库总目录](../README.md)

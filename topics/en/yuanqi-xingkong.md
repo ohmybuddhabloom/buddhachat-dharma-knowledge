@@ -25,9 +25,12 @@ Dependent origination explains how things arise through conditions; emptiness sh
 No. Non-self does not deny conventional existence or the practical continuity of a person. It rejects the belief in a permanent, independent self that stands outside changing causes and conditions. Within Mahayana Buddhism, this insight opens the way to greater freedom and compassion.
 
 ## Related Master Dharma Talks (with Multilingual Subtitles)
-- [【源慧法师】真正的佛法只有一句话](https://www.buddhachat.online/videos/video/3ZgQg9ex6xN) — 釋源慧
-- [让自己成为一个观察者](https://www.buddhachat.online/videos/video/DlGKGuuChQI) — 釋源慧
-- [当心静下来，时间会如何变化？](https://www.buddhachat.online/videos/video/u3tPcSSNfOP) — 釋源慧
-- [固執已見](https://www.buddhachat.online/videos/video/WdgKnxbakGs) — 開見
-- [【源慧法师】众生皆有佛性，人人可以成佛](https://www.buddhachat.online/videos/video/pxWGWBXpZbI) — 釋源慧
-- [通过头脑的思考能不能获得确定的答案？](https://www.buddhachat.online/videos/video/h6qlQYVEYwB) — 釋源慧
+
+These are video titles. They describe the speakers’ views and are not scripture quotations.
+
+- [【源慧法师】真正的佛法只有一句话](https://www.buddhachat.online/videos/video/3ZgQg9ex6xN)
+- [让自己成为一个观察者](https://www.buddhachat.online/videos/video/DlGKGuuChQI)
+- [当心静下来，时间会如何变化？](https://www.buddhachat.online/videos/video/u3tPcSSNfOP)
+- [固執已見](https://www.buddhachat.online/videos/video/WdgKnxbakGs)
+- [【源慧法师】众生皆有佛性，人人可以成佛](https://www.buddhachat.online/videos/video/pxWGWBXpZbI)
+- [通过头脑的思考能不能获得确定的答案？](https://www.buddhachat.online/videos/video/h6qlQYVEYwB)

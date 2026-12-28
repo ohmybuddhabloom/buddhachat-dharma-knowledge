@@ -1,11 +1,8 @@
-# BuddhaChat Top 50 站外 GEO 分发稿件包（公众号 / 知乎 / 头条百家号）
+# 佛学问答索引
 
-共生成 **50 篇 × 3 平台 = 150 份**可直接发布的成品 Markdown 稿件：
-- `wechat/`：微信公众号版（喂微信搜一搜 & 元宝）
-- `zhihu/`：知乎问答版（喂知乎、Kimi & DeepSeek）
-- `toutiao-baijiahao/`：头条号 / 百家号版（喂豆包 & 百度）
+视频条目记录讲者说法，文章条目为讲者释义。原始问答可从表中链接查阅。
 
-| # | 类型 | 法师 | SEO 标题 | 主题专题 | 规范回链 |
+| # | 类型 | 法师 | 题名 | 主题专题 | 来源 |
 |---|---|---|---|---|---|
 | 01 | video | 釋源慧 | 心经为何是佛法核心？观自在的修行次第 | `xinjing` | https://www.buddhachat.online/videos/video/3ZgQg9ex6xN |
 | 02 | video | 釋源慧 | 日常生活如何做到觉照？觉察与照顾的差别 | `juezhao` | https://www.buddhachat.online/videos/video/2xca5iBPtCs |

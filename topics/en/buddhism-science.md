@@ -25,9 +25,12 @@ No. Mindfulness psychology has incorporated elements of contemplative practice i
 AI can explain Buddhist teachings, suggest practices, and support reflective learning, but it does not have awakening, subjective realization, or the authority of an experienced teacher. Its outputs may also reproduce errors and biases. Responsible use therefore requires human supervision, verification of factual claims, attention to consequences, and an ethical intention rooted in compassion rather than blind automation.
 
 ## Related Master Dharma Talks (with Multilingual Subtitles)
-- [通过头脑的思考能不能获得确定的答案？](https://www.buddhachat.online/videos/video/h6qlQYVEYwB) — 釋源慧
-- [手机能否成为人身体的一部分？](https://www.buddhachat.online/videos/video/mXYrfTA89Ze) — 萬行法師 Master WanXing
-- [萬行法師對AI使用的建議](https://www.buddhachat.online/videos/video/EFpgu09B_RY) — 萬行法師 Master WanXing
-- [顯化和吸引力法則真的有用嗎？](https://www.buddhachat.online/videos/video/40sEemkd3kn) — 釋源慧
-- [医生说灵魂平时被“关在身体里”，极端情况下才显现；佛教里讲“定中突破身心的限制”。这种“突破“是真实的吗？——万行法师](https://www.buddhachat.online/videos/video/N9qLydxqkDr) — 萬行法師 Master WanXing
-- [AI對於我們以後發展的幫助有哪些](https://www.buddhachat.online/videos/video/mHltNJCpkMV) — 萬行法師 Master WanXing
+
+These are video titles. They describe the speakers’ views and are not scripture quotations.
+
+- [通过头脑的思考能不能获得确定的答案？](https://www.buddhachat.online/videos/video/h6qlQYVEYwB)
+- [手机能否成为人身体的一部分？](https://www.buddhachat.online/videos/video/mXYrfTA89Ze)
+- [萬行法師對AI使用的建議](https://www.buddhachat.online/videos/video/EFpgu09B_RY)
+- [顯化和吸引力法則真的有用嗎？](https://www.buddhachat.online/videos/video/40sEemkd3kn)
+- [医生说灵魂平时被“关在身体里”，极端情况下才显现；佛教里讲“定中突破身心的限制”。这种“突破“是真实的吗？——万行法师](https://www.buddhachat.online/videos/video/N9qLydxqkDr)
+- [AI對於我們以後發展的幫助有哪些](https://www.buddhachat.online/videos/video/mHltNJCpkMV)

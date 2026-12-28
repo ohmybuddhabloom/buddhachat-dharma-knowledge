@@ -25,9 +25,12 @@ Begin by distinguishing facts from emotions and resisting immediate retaliation.
 No. Letting go means releasing the demand to control outcomes while remaining responsible for your words and actions. It can involve dialogue, forgiveness, practical help, firm boundaries, or leaving an unsafe situation. The aim is not passive acceptance, but a response that does not perpetuate harm.
 
 ## Related Master Dharma Talks (with Multilingual Subtitles)
-- [把所遇的每一段緣分，都轉化為善因](https://www.buddhachat.online/videos/video/4Q7XcilZJl9) — 釋源慧
-- [永远不要美化那条你未走过的路](https://www.buddhachat.online/videos/video/fJLyMhi8tmm) — 釋源慧
-- [千万不要反复咀嚼别人对你的伤害](https://www.buddhachat.online/videos/video/GRA0bavb4uJ) — 釋源慧
-- [佛教是怎樣看待婚外情的？【精華】——法藏法师](https://www.buddhachat.online/videos/video/psmmj1bviWJ) — 法藏法师
-- [向死而生向死而爱——源慧法师](https://www.buddhachat.online/videos/video/JDr2yTucOhf) — 釋源慧
-- [如何经营一段关系——真严法师](https://www.buddhachat.online/videos/video/rBe1XvGciIi) — 真严法师
+
+These are video titles. They describe the speakers’ views and are not scripture quotations.
+
+- [把所遇的每一段緣分，都轉化為善因](https://www.buddhachat.online/videos/video/4Q7XcilZJl9)
+- [永远不要美化那条你未走过的路](https://www.buddhachat.online/videos/video/fJLyMhi8tmm)
+- [千万不要反复咀嚼别人对你的伤害](https://www.buddhachat.online/videos/video/GRA0bavb4uJ)
+- [佛教是怎樣看待婚外情的？【精華】——法藏法师](https://www.buddhachat.online/videos/video/psmmj1bviWJ)
+- [向死而生向死而爱——源慧法师](https://www.buddhachat.online/videos/video/JDr2yTucOhf)
+- [如何经营一段关系——真严法师](https://www.buddhachat.online/videos/video/rBe1XvGciIi)

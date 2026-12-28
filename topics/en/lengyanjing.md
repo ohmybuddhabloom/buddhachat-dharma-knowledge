@@ -25,9 +25,11 @@ It presents detailed contemplations on bodily awareness, breath, sensory restrai
 Traditionally, the mantra is recited as a protective and purifying practice, often with bows, refuge, repentance, and ethical commitments. It may support concentration and composure for some practitioners, but the scripture itself places mantra alongside discipline and insight. Its meaning is therefore understood through responsible practice, not solely through hoped-for supernatural effects.
 
 ## Related Master Dharma Talks (with Multilingual Subtitles)
-- [愣嚴咒](https://www.buddhachat.online/videos/video/UwWNDUfyxL9) — 正心正念
-- [观世音菩萨怎么有三个生日？](https://www.buddhachat.online/videos/video/wf7hm_ADiat) — 妙华法师
-- [禅宗允许怀疑](https://www.buddhachat.online/videos/video/v1Sv7FB1gqY) — 妙华法师
-- [人从哪里来？世界怎么生成？](https://www.buddhachat.online/videos/video/twM4hhzeiNN) — 妙华法师
-- [六根和修行的关系](https://www.buddhachat.online/videos/video/tRxgkQnl8S4) — 妙华法师
-- [内容丰富，利益众生](https://www.buddhachat.online/videos/video/sTZ3tMeh3K4) — 妙华法师
+
+These are video titles. They describe the speakers’ views and are not scripture quotations.
+
+- [观世音菩萨怎么有三个生日？](https://www.buddhachat.online/videos/video/wf7hm_ADiat)
+- [禅宗允许怀疑](https://www.buddhachat.online/videos/video/v1Sv7FB1gqY)
+- [人从哪里来？世界怎么生成？](https://www.buddhachat.online/videos/video/twM4hhzeiNN)
+- [六根和修行的关系](https://www.buddhachat.online/videos/video/tRxgkQnl8S4)
+- [内容丰富，利益众生](https://www.buddhachat.online/videos/video/sTZ3tMeh3K4)

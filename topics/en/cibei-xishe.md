@@ -25,9 +25,11 @@ No. Equanimity, or upekkhā, means meeting experience with balanced, nonreactive
 Begin with short periods of reflective practice: offer goodwill to someone you meet, recognize the causes of another person’s distress, rejoice in their genuine well-being, and notice judgments of preference or rejection. Then translate this inner cultivation into listening, ethical speech, practical assistance, and respect for others’ autonomy. Repeat these steps consistently so compassion becomes a lived habit.
 
 ## Related Master Dharma Talks (with Multilingual Subtitles)
-- [人最难修行的就是布施？——万行法师](https://www.buddhachat.online/videos/video/uhbkZS0t49q) — 萬行法師 Master WanXing
-- [慈悲心就是不能和人竞争吗？](https://www.buddhachat.online/videos/video/eOulQHswJrX) — 釋源慧
-- [点灯｜真严法师](https://www.buddhachat.online/videos/video/htl5Qpg_D0g) — 真严法师
-- [宠物领养回访来了，真严法师](https://www.buddhachat.online/videos/video/qKhm-6c85BC) — 真严法师
-- [普通人能不能修菩萨道？应该如何修？](https://www.buddhachat.online/videos/video/9JL7i_yUkU7) — 釋源慧
-- [小庙虽小，但也是温暖的家——普愿禅寺](https://www.buddhachat.online/videos/video/2kUs3cyoWT2) — 真严法师
+
+These are video titles. They describe the speakers’ views and are not scripture quotations.
+
+- [人最难修行的就是布施？——万行法师](https://www.buddhachat.online/videos/video/uhbkZS0t49q)
+- [慈悲心就是不能和人竞争吗？](https://www.buddhachat.online/videos/video/eOulQHswJrX)
+- [宠物领养回访来了，真严法师](https://www.buddhachat.online/videos/video/qKhm-6c85BC)
+- [普通人能不能修菩萨道？应该如何修？](https://www.buddhachat.online/videos/video/9JL7i_yUkU7)
+- [小庙虽小，但也是温暖的家——普愿禅寺](https://www.buddhachat.online/videos/video/2kUs3cyoWT2)

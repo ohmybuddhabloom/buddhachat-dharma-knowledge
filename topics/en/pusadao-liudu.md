@@ -25,9 +25,12 @@ The six perfections are generosity, ethical conduct, patience, diligence, medita
 Begin with modest, concrete commitments, such as sharing time or resources, acting ethically, listening patiently, and observing thoughts without judgment. Repeat these actions consistently, study Buddhist teachings, and cultivate mindfulness. The goal is not merely good deeds but growing wisdom, compassion, and freedom.
 
 ## Related Master Dharma Talks (with Multilingual Subtitles)
-- [我們究竟為什麼會輪回？ 如何才能不再輪回？](https://www.buddhachat.online/videos/video/5V7cFHdcKF0) — 釋源慧
-- [人最难修行的就是布施？——万行法师](https://www.buddhachat.online/videos/video/uhbkZS0t49q) — 萬行法師 Master WanXing
-- [慈悲心就是不能和人竞争吗？](https://www.buddhachat.online/videos/video/eOulQHswJrX) — 釋源慧
-- [万行法师韩国行——万行法师](https://www.buddhachat.online/videos/video/EXS09yyHZ7b) — 萬行法師 Master WanXing
-- [怎么找到自己发展的独特路线——万行法师](https://www.buddhachat.online/videos/video/EHwLxkYMMOX) — 萬行法師 Master WanXing
-- [释迦摩尼佛和雷锋开悟了吗？——万行法师](https://www.buddhachat.online/videos/video/OcgSkQRLmFe) — 萬行法師 Master WanXing
+
+These are video titles. They describe the speakers’ views and are not scripture quotations.
+
+- [我們究竟為什麼會輪回？ 如何才能不再輪回？](https://www.buddhachat.online/videos/video/5V7cFHdcKF0)
+- [人最难修行的就是布施？——万行法师](https://www.buddhachat.online/videos/video/uhbkZS0t49q)
+- [慈悲心就是不能和人竞争吗？](https://www.buddhachat.online/videos/video/eOulQHswJrX)
+- [万行法师韩国行——万行法师](https://www.buddhachat.online/videos/video/EXS09yyHZ7b)
+- [怎么找到自己发展的独特路线——万行法师](https://www.buddhachat.online/videos/video/EHwLxkYMMOX)
+- [释迦摩尼佛和雷锋开悟了吗？——万行法师](https://www.buddhachat.online/videos/video/OcgSkQRLmFe)

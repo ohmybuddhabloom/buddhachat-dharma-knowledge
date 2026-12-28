@@ -6,7 +6,7 @@
 
 ## 引文与释义
 
-中文经句按 [CBETA 汉文大藏经](https://cbetaonline.dila.edu.tw/) 校对，简体页面转换字形并按现代阅读习惯断句。引号也用于术语和提问。专题直答、问答摘要、视频简介和讲者的修行解释均为释义。链接中的题名沿用来源标题，不能据此认定为经文。英语表述为解释性翻译。
+下表所列中文经句按 [CBETA 汉文大藏经](https://cbetaonline.dila.edu.tw/) 校对，简体页面转换字形并按现代阅读习惯断句。引号也用于术语和提问。专题直答、问答摘要、视频简介和讲者的修行解释均为释义。链接中的题名沿用来源标题，不能据此认定为经文。英语表述为解释性翻译。
 
 English summaries and translations convey the sense of the text. For a verbatim citation, consult the Chinese edition linked below.
 
@@ -22,14 +22,12 @@ English summaries and translations convey the sense of the text. For a verbatim 
 | [《法句经》卷下](https://cbetaonline.dila.edu.tw/zh/T0210_002)、[《长阿含经》卷八](https://cbetaonline.dila.edu.tw/zh/T0001_008) | 《法句经》作“诸恶莫作，诸善奉行”。“如龟藏六”在《长阿含经》中是故事中的比喻 |
 | [《信心铭》](https://cbetaonline.dila.edu.tw/zh/T2010_001)、[《永嘉证道歌》](https://cbetaonline.dila.edu.tw/zh/T2014_001) | “至道无难，唯嫌拣择”“一即一切，一切即一”出自前者，“六般神用空不空”出自后者 |
 
-## Core Hubs & SEO/GEO Strategy Docs（核心总指南与策略文档）
+## Study Guides（学习与修行指南）
 | Document | Language | What It Covers | Direct Link |
 |---|---|---|---|
 | **全品类佛教内容与全模式修行总指南** | 简体中文 | 一站式拆解 BuddhaChat 全链路佛教内容库 + 六大日常修法/课表/回向/问佛/运势/佛乐闭环，配 FAQ 与跨专题互链 | [complete-buddhist-content-and-practice-modes-zh.md](./guides/complete-buddhist-content-and-practice-modes-zh.md) |
 | **Complete Buddhist Content & Practice Modes Guide** | English | Global Answer-First overview of BuddhaChat's full Buddhist content archive & all-in-one daily practice modes | [complete-buddhist-content-and-practice-modes-en.md](./guides/complete-buddhist-content-and-practice-modes-en.md) |
 | **佛教全模式日常修行实操指南（八大修持场景）** | 简体中文 | 静坐、行禅、念佛持咒、读经诵经、礼佛仪轨、宣纸抄经、发愿回向与心境月历、佛乐/运势/AI 定课完整路径 | [buddhist-practice-modes-deep-dive-zh.md](./guides/buddhist-practice-modes-deep-dive-zh.md) |
-| **全域佛教搜索与 AI 提问意图 × 资产映射矩阵** | 简体中文 | 跨仓盘点全量文章/视频/经文/修行产品资产，输出 10 大意图矩阵与 P0/P1/P2 落地路线图 | [seo-geo-intent-asset-matrix.md](./docs/seo-geo-intent-asset-matrix.md) |
-| **视频标题与简介 SEO/GEO 改造规范与首批评级改写包** | 简体中文 / EN | 面向谷歌搜索与 AI 引用的视频标题/简介/章节/置顶评论公式、5 类内容模板与 20 条真实视频改写清单（本地待核草稿） | [video-title-description-seo-geo-pack.md](./docs/video-title-description-seo-geo-pack.md) |
 
 ## Official BuddhaChat Web, App & Practice Ecosystem（官方全域产品与入口）
 | Property | Category | Description | Canonical URL |
@@ -70,7 +68,7 @@ Browse all 50 curated high-intent Q&A guides in [qa-top50/README.md](./qa-top50/
 - [Ksitigarbha Sutra: Filial Piety & Merit](./topics/en/dizangjing.md) · [Online Hub](https://www.buddhachat.online/dharma/en/dizangjing/)
 - [Amitabha Sutra & Pure Land Scriptures](./topics/en/amituojing.md) · [Online Hub](https://www.buddhachat.online/dharma/en/amituojing/)
 - [Agama Sutras & Early Buddhist Teachings](./topics/en/ahan.md) · [Online Hub](https://www.buddhachat.online/dharma/en/ahan/)
-- [Yogacara & Eight Consciousnesses Explained](./topics/en/weishi.md) · [Online Hub](https://www.buddhachat.online/dharma/en/weishi/)
+- [Yogacara and the eight consciousnesses](./topics/en/weishi.md)
 - [Madhyamaka, Middle Way & Emptiness](./topics/en/zhongguan.md) · [Online Hub](https://www.buddhachat.online/dharma/en/zhongguan/)
 - [Chan Buddhism, Daoism & Confucian Dialogue](./topics/en/daodejing-chan.md) · [Online Hub](https://www.buddhachat.online/dharma/en/daodejing-chan/)
 - [Beginner's Guide to Chan Meditation](./topics/en/chanxiu-rumen.md) · [Online Hub](https://www.buddhachat.online/dharma/en/chanxiu-rumen/)
@@ -79,9 +77,9 @@ Browse all 50 curated high-intent Q&A guides in [qa-top50/README.md](./qa-top50/
 - [Breath Meditation & Anapanasati Practice](./topics/en/huxi-guanxi.md) · [Online Hub](https://www.buddhachat.online/dharma/en/huxi-guanxi/)
 - [Seeing One's True Nature & Post-Awakening Practice](./topics/en/wuhou-qixiu.md) · [Online Hub](https://www.buddhachat.online/dharma/en/wuhou-qixiu/)
 - [Working with Distraction, Thoughts & Dullness in Meditation](./topics/en/wangnian-sanluan.md) · [Online Hub](https://www.buddhachat.online/dharma/en/wangnian-sanluan/)
-- [Donghua Chan: Practicing Through Daily Work](./topics/en/donghuachan.md) · [Online Hub](https://www.buddhachat.online/dharma/en/donghuachan/)
+- [Donghua Chan in daily life](./topics/en/donghuachan.md)
 - [Buddha-Recitation & Pure Land Practice](./topics/en/nianfo.md) · [Online Hub](https://www.buddhachat.online/dharma/en/nianfo/)
-- [Mantra Practice, Great Compassion Mantra & Meaning](./topics/en/chizhou.md) · [Online Hub](https://www.buddhachat.online/dharma/en/chizhou/)
+- [Mantra recitation and the Great Compassion Dhāraṇī](./topics/en/chizhou.md)
 - [Retreats, Intensive Chan Practice & Solitude](./topics/en/biguan.md) · [Online Hub](https://www.buddhachat.online/dharma/en/biguan/)
 - [Walking Meditation & Mindful Daily Rhythm](./topics/en/jingxing-shuimian.md) · [Online Hub](https://www.buddhachat.online/dharma/en/jingxing-shuimian/)
 - [Daily Morning & Evening Buddhist Practice at Home](./topics/en/gongke-richang.md) · [Online Hub](https://www.buddhachat.online/dharma/en/gongke-richang/)
@@ -136,7 +134,7 @@ Browse all 50 curated high-intent Q&A guides in [qa-top50/README.md](./qa-top50/
 - [地藏经、孝道与消业祈福](./topics/zh/dizangjing.md) · [在线专题](https://www.buddhachat.online/dharma/dizangjing/)
 - [阿弥陀经与净土三经导读](./topics/zh/amituojing.md) · [在线专题](https://www.buddhachat.online/dharma/amituojing/)
 - [阿含经与原始佛教根本教义](./topics/zh/ahan.md) · [在线专题](https://www.buddhachat.online/dharma/ahan/)
-- [唯识学、八识与转识成智](./topics/zh/weishi.md) · [在线专题](https://www.buddhachat.online/dharma/weishi/)
+- [唯识学与八识的分类](./topics/zh/weishi.md)
 - [中观思想、中道与般若空性](./topics/zh/zhongguan.md) · [在线专题](https://www.buddhachat.online/dharma/zhongguan/)
 - [禅与儒道思想会通](./topics/zh/daodejing-chan.md) · [在线专题](https://www.buddhachat.online/dharma/daodejing-chan/)
 - [禅修打坐入门与基础方法](./topics/zh/chanxiu-rumen.md) · [在线专题](https://www.buddhachat.online/dharma/chanxiu-rumen/)
@@ -145,9 +143,9 @@ Browse all 50 curated high-intent Q&A guides in [qa-top50/README.md](./qa-top50/
 - [观呼吸、数息法与安般念](./topics/zh/huxi-guanxi.md) · [在线专题](https://www.buddhachat.online/dharma/huxi-guanxi/)
 - [明心见性、开悟与悟后起修](./topics/zh/wuhou-qixiu.md) · [在线专题](https://www.buddhachat.online/dharma/wuhou-qixiu/)
 - [禅修杂念、妄想与昏沉散乱对治](./topics/zh/wangnian-sanluan.md) · [在线专题](https://www.buddhachat.online/dharma/wangnian-sanluan/)
-- [东华禅体系与借事炼心](./topics/zh/donghuachan.md) · [在线专题](https://www.buddhachat.online/dharma/donghuachan/)
+- [东华禅与借事炼心](./topics/zh/donghuachan.md)
 - [念佛法门、净土修持与一心不乱](./topics/zh/nianfo.md) · [在线专题](https://www.buddhachat.online/dharma/nianfo/)
-- [持咒修持、大悲咒与咒语原理](./topics/zh/chizhou.md) · [在线专题](https://www.buddhachat.online/dharma/chizhou/)
+- [持咒与诵持大悲章句](./topics/zh/chizhou.md)
 - [闭关修行、禅七与精进共修](./topics/zh/biguan.md) · [在线专题](https://www.buddhachat.online/dharma/biguan/)
 - [经行、行禅与禅修作息调养](./topics/zh/jingxing-shuimian.md) · [在线专题](https://www.buddhachat.online/dharma/jingxing-shuimian/)
 - [在家早晚课与日常定课安排](./topics/zh/gongke-richang.md) · [在线专题](https://www.buddhachat.online/dharma/gongke-richang/)

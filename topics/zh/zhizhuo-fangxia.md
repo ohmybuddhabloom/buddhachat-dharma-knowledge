@@ -25,26 +25,27 @@
 
 放下是持续练习，并非一次性的永久状态。焦虑出现时，可观察它是对失控的恐惧，还是对责任的提醒。觉察念头，修正可以改的行为，比强迫自己立刻不烦恼更有效。
 
-## 精选法师问答文章（释源慧法师）
-- [修行中的“保任”是什么，是否就是改习气？](https://yuanhui.buddhachat.online/articles/yuanhui-011-q008) — “保任”包含“保”与“任”两个阶段，前提是已经明心见性。“保”是反复训练并维持觉性连接，“任”是在日常生活和烦恼习气中检验这种连接是否稳定。
-- [关于內视的注意事项](https://yuanhui.buddhachat.online/articles/yuanhui-060-q013) — 第三只眼是本自具足的灵魂视觉，开启需具备充足的先天元气与定力。盲目追求或滥用极易损耗元气并引发身心障碍，应当妥善藏起。
-- [学习了很多理论却越来越混乱，怎样走出来？](https://yuanhui.buddhachat.online/articles/yuanhui-017-q001) — 学习过多理论感到混乱时，应停止盲目追究与胡思乱想，让头脑和身心彻底“歇”下来，从生活和实修中去亲自感悟。
-- [看破与放下](https://yuanhui.buddhachat.online/articles/yuanhui-topic-q013) — 真正的看破放下往往需要经历过、得到过并深刻体验，在经历现实考验、看清本质后内心不再执着，达到可有可无的超越状态。
-- [先培养正念，再超越正念](https://yuanhui.buddhachat.online/articles/yuanhui-039-q001) — 修行前期的基础阶段需要固守正见、因果与善恶概念，以此规范身心、止恶行善。待修行到了究竟圆满的高级阶段，才需要连善念概念一并超越，最终契入究竟解脱。闭关中的境界突破则需具足功夫与正确见地。
-- [现实并不苦，是我们要求太高](https://yuanhui.buddhachat.online/articles/yuanhui-096-q012) — 现实之苦多源于对物质和未来的要求太高及恐惧。真正的富有在于剩余的钱多于花费，应安住当下，知足常乐，减少盲目攀比。
-- [广结善缘与攀缘有什么区别？](https://yuanhui.buddhachat.online/articles/yuanhui-020-q012) — 广结善缘是随顺面对的人事物，用善心善念无私利他；而攀缘则是出于自身各种欲望主动拉关系、索取或强行推销自己认为好的东西。真正的善行应给予他人真正需要的帮助。
-- [如何断舍离](https://yuanhui.buddhachat.online/articles/yuanhui-024-q009) — 搬家适应需要时间，顺其自然即可。断舍离则需定期清理闲置物品，清爽居住环境的同时也清理内心的烦恼与执着。
-- [请问师父，您有烦恼吗](https://yuanhui.buddhachat.online/articles/yuanhui-097-q008) — 出家人亦有烦恼与压力，但应对心态不同。放下对结果的执着，不把成败视为生命全部，尽心尽力做好当下该做的事，便能坦然面对。
-- [领导不认可自己怎么办](https://yuanhui.buddhachat.online/articles/yuanhui-040-q015) — 在职场中领导不认可自己并不等同于工作不够努力，更与情商、忠诚度及是否能换位思考有关。建议放低我执，多一些尊重与关怀，学会恒顺众生、服务奉献。同时，心胸狭隘往往源于缺乏委屈的历练，应当主动承担与忍辱负重，历练并扩大自己的格局。
+## 相关问答（讲者观点）
+- [修行中的“保任”是什么，是否就是改习气？](https://yuanhui.buddhachat.online/articles/yuanhui-011-q008)
+- [关于內视的注意事项](https://yuanhui.buddhachat.online/articles/yuanhui-060-q013)
+- [学习了很多理论却越来越混乱，怎样走出来？](https://yuanhui.buddhachat.online/articles/yuanhui-017-q001)
+- [看破与放下](https://yuanhui.buddhachat.online/articles/yuanhui-topic-q013)
+- [先培养正念，再超越正念](https://yuanhui.buddhachat.online/articles/yuanhui-039-q001)
+- [现实并不苦，是我们要求太高](https://yuanhui.buddhachat.online/articles/yuanhui-096-q012)
+- [广结善缘与攀缘有什么区别？](https://yuanhui.buddhachat.online/articles/yuanhui-020-q012)
+- [如何断舍离](https://yuanhui.buddhachat.online/articles/yuanhui-024-q009)
+- [请问师父，您有烦恼吗](https://yuanhui.buddhachat.online/articles/yuanhui-097-q008)
+- [领导不认可自己怎么办](https://yuanhui.buddhachat.online/articles/yuanhui-040-q015)
 
 ## 精选法师开示视频
-- [把所遇的每一段緣分，都轉化為善因](https://www.buddhachat.online/videos/video/4Q7XcilZJl9)（釋源慧）— 面对善缘、逆缘或伪缘，应先接纳并让它善始善终，不起冲突、不种恶因；因果既已如此，能把握的只有当下，此刻的选择与行为才是关键。
-- [千万不要反复咀嚼别人对你的伤害](https://www.buddhachat.online/videos/video/GRA0bavb4uJ)（釋源慧）— 别人造成的伤害往往只发生在当时，反复回想却会延长痛苦。记住值得记住的事，放下无法接受之事，接纳已经发生的事实，才能松开执着。
-- [固執已見](https://www.buddhachat.online/videos/video/WdgKnxbakGs)（開見）— 固执己见不只是脾气问题，更深层是把观点、立场和感受等同于自我。当意见被否定时便感到自我受损，人便困在自我中心；放下我执、开放心量，才能体悟空
-- [接受一切，就是佛法中的修行嗎？](https://www.buddhachat.online/videos/video/F4u4dIuhTZe)（釋源慧）— 接受一切并不等于佛法修行。出世间法的关键不是接纳或不接纳现实，而是不再执着和分别，以观察者、镜子的状态如实映照；物来则应、物去不留，才接近自
-- [不要總是把自己困在壞事裏，而忽視那些好事](https://www.buddhachat.online/videos/video/cVksx9eBHGo)（釋源慧）— 人可以选择把哪些事情留在心里，而不是只能被坏事牵引。快乐的事接纳后自然过去，不接受、想不通的事情却不断累积，形成牵制身口意的系统。
-- [禪修答疑：對抗貪欲就是要捨棄一切美好嗎？](https://www.buddhachat.online/videos/video/xpjW9etcYzr)（釋源慧）— 不贪不是把所有美好事物舍弃，也不是拒绝金钱、美食和感情，而是清醒地使用它们，不以占有为目的。明白财富、事业和关系都会变化、不能永远拥有，执着
-- [不要給你的負面想法注入能量](https://www.buddhachat.online/videos/video/2LfcUyweNgH)（釋源慧）— 面对突然冒出的负面想法，不必强行覆盖，也不必认定它代表“我”。更稳妥的做法是不追随、不评判，把它当作闯入的念头，任其自然经过，避免因抗拒而赋
-- [顯化和吸引力法則真的有用嗎？](https://www.buddhachat.online/videos/video/40sEemkd3kn)（釋源慧）— 显化与吸引力法则只能增强信心，不能代替行动。法师认为，实现目标仍需尽最大努力，并配合天时、地利、人和与充分准备。
-- [修行人应该如何看待金钱？——源慧法师](https://www.buddhachat.online/videos/video/7zeh8jqe9tE)（釋源慧）— 学佛并不要求修行人失去所有金钱、抛家舍业或捐出全部财物。佛弟子应把金钱视为价值交换的工具，既不把财富当作身份与生命价值的唯一基础，也不因得失
-- [不要把你的時間和精力放在感受上](https://www.buddhachat.online/videos/video/PTzvYIzI7-D)（釋源慧）— 不要把大量时间和精力用于追逐感受，应把注意力投入具体事情与现实目标。当人有事情可做、目标清晰时，更能控制情绪与行为，也会自然减少内耗。
+
+以下为视频题名，所述观点来自视频，不作经典原文引用。
+
+- [把所遇的每一段緣分，都轉化為善因](https://www.buddhachat.online/videos/video/4Q7XcilZJl9)（釋源慧）
+- [千万不要反复咀嚼别人对你的伤害](https://www.buddhachat.online/videos/video/GRA0bavb4uJ)（釋源慧）
+- [固執已見](https://www.buddhachat.online/videos/video/WdgKnxbakGs)（開見）
+- [接受一切，就是佛法中的修行嗎？](https://www.buddhachat.online/videos/video/F4u4dIuhTZe)（釋源慧）
+- [不要總是把自己困在壞事裏，而忽視那些好事](https://www.buddhachat.online/videos/video/cVksx9eBHGo)（釋源慧）
+- [不要給你的負面想法注入能量](https://www.buddhachat.online/videos/video/2LfcUyweNgH)（釋源慧）
+- [顯化和吸引力法則真的有用嗎？](https://www.buddhachat.online/videos/video/40sEemkd3kn)（釋源慧）
+- [不要把你的時間和精力放在感受上](https://www.buddhachat.online/videos/video/PTzvYIzI7-D)（釋源慧）
