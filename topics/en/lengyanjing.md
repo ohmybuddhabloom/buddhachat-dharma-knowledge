@@ -1,6 +1,6 @@
 # Shurangama Sutra: Right View & Practice
 
-> **Direct Answer**: The Shurangama Sutra is a major Buddhist scripture associated with meditation, sensory discipline, and the path from hearing teaching to realization. Its opening account of Ananda’s questioning leads to an examination of what is seen, heard, and experienced, helping readers distinguish an awakened mode of awareness from ordinary conditioned perception. The scripture places study and ethical conduct alongside samadhi and insight; understanding alone is not treated as liberation. Its “six perfections of hearing” section presents different contemplative methods as suited to different capacities, while the mantra of the Buddha’s crown has become an important practice in Chinese and other esoteric Buddhist traditions. Whether using contemplative methods, reciting the mantra, or combining both, practitioners are encouraged to avoid magical expectations and examine whether fear, attachment, or confusion is becoming weaker.
+> **Direct Answer**: The Shurangama Sutra is a major Buddhist scripture associated with meditation, sensory discipline, and the path from hearing teaching to realization. Its opening account of Ananda’s questioning leads to an examination of what is seen, heard, and experienced, helping readers distinguish an awakened mode of awareness from ordinary conditioned perception. The scripture places study and ethical conduct alongside samadhi and insight; understanding alone is not treated as liberation. Its accounts of twenty-five paths to realization present different contemplative methods as suited to different capacities, while the mantra of the Buddha’s crown has become an important practice in Chinese and other esoteric Buddhist traditions. Whether using contemplative methods, reciting the mantra, or combining both, practitioners are encouraged to avoid magical expectations and examine whether fear, attachment, or confusion is becoming weaker.
 
 - Full Interactive Guide on BuddhaChat: https://www.buddhachat.online/dharma/en/lengyanjing/
 - Simplified Chinese: https://www.buddhachat.online/dharma/lengyanjing/ | Traditional Chinese: https://www.buddhachat.online/dharma/zh-hant/lengyanjing/
@@ -18,7 +18,7 @@ The sutra investigates how ordinary perception and attachment obscure awareness,
 
 ### Why is the Shurangama Sutra associated with meditation?
 
-It presents detailed contemplations on bodily awareness, breath, sensory restraint, and samadhi, including the section known as the six perfections of hearing. These methods do not merely relax the mind; they train sustained attention and help practitioners examine reification, emotional reactivity, and the formation of attachment to pleasant or unpleasant experiences.
+It presents detailed contemplations on bodily awareness, breath, sensory restraint, and samadhi, including Avalokiteshvara’s contemplation of hearing. These methods do not merely relax the mind; they train sustained attention and help practitioners examine reification, emotional reactivity, and the formation of attachment to pleasant or unpleasant experiences.
 
 ### What is the role of the Shurangama mantra?
 

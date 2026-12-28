@@ -1,6 +1,6 @@
 # Diamond Sutra: Core Wisdom & Dharma Talks
 
-> **Direct Answer**: The Diamond Sutra repeatedly emphasizes “give rise to a mind that does not dwell anywhere.” This does not call for passivity or withdrawal from life. It asks us to act without hardening identities, moral judgments, achievements, or failures into permanent possessions. The sutra’s many chapters, dialogue, and vivid images help readers understand this instruction without reducing it to a single slogan. Teachings by Buddhist masters offer different ways of approaching its wisdom, but the central point remains practical: recognize arising conditions, respond with clarity and compassion, and avoid allowing attachment to govern every choice.
+> **Direct Answer**: One teaching of the Diamond Sutra can be paraphrased as “give rise to a mind that does not dwell anywhere.” This does not call for passivity or withdrawal from life. It asks us to act without hardening identities, moral judgments, achievements, or failures into permanent possessions. The sutra’s many chapters, dialogue, and vivid images help readers understand this instruction without reducing it to a single slogan. Teachings by Buddhist masters offer different ways of approaching its wisdom, but the central point remains practical: recognize arising conditions, respond with clarity and compassion, and avoid allowing attachment to govern every choice.
 
 - Full Interactive Guide on BuddhaChat: https://www.buddhachat.online/dharma/en/jingangjing/
 - Simplified Chinese: https://www.buddhachat.online/dharma/jingangjing/ | Traditional Chinese: https://www.buddhachat.online/dharma/zh-hant/jingangjing/
@@ -14,7 +14,7 @@
 ## Frequently Asked Questions
 ### What is the central message of the Diamond Sutra?
 
-Its central message is that a liberated mind does not cling to fixed concepts, identities, possessions, praise, or failure. The phrase “give rise to a mind that does not dwell anywhere” describes freedom within action, not withdrawal from it. We can meet situations as they arise, make ethical choices, and respond compassionately without treating any temporary role or result as an unchanging self.
+Its central message is that a liberated mind does not cling to fixed concepts, identities, possessions, praise, or failure. The paraphrase “give rise to a mind that does not dwell anywhere” describes freedom within action, not withdrawal from it. We can meet situations as they arise, make ethical choices, and respond compassionately without treating any temporary role or result as an unchanging self.
 
 ### Does non-attachment mean doing nothing?
 

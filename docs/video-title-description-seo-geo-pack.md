@@ -69,24 +69,24 @@
 | **S 级（标杆可直发）** | 问句/意图标题清晰 + 含权威实体 + 完整直答简介 + 章节时间戳 + 准确字幕 + 专题互链 + `?ch=` | 保持并作为站外分发与 AI 监测样本 |
 | **A 级（良好可微调）** | 标题含核心意图且字幕准确，仅缺章节时间戳、置顶评论或 `?ch=` 归因入口 | 补齐简介后两段与 `?ch=` 即可分发 |
 | **B 级（标题偏弱/信息不全）** | 标题漏法师名、漏本讲主题或混杂无效符号（如`【精華】`占前位、仅写`第2讲`），或 OG 分享描述被硬编码覆盖 | 按模板补全标题实体/主题，替换硬编码分享描述 |
-| **C 级（高优急救）** | 标题过短（≤10 字裸词）或纯口语/双关（如`三分钟佛法`、`超度`、`听我胡说八道`），搜索几乎无法匹配 | **P0 优先改写**：结合 `videos-geo.json.gz` 真实内容重构搜索标题与五段简介 |
+| **C 级（高优急救）** | 标题过短（≤10 字裸词）或纯口语/双关（如`三分钟佛法`、`超度`、`听我胡说八道`），搜索几乎无法匹配 | **P0 优先改写**：结合 视频字幕与摘要重构搜索标题与五段简介 |
 | **D 级（阻断整改）** | 存在错别字（如`愣嚴咒`）、字幕损坏/重复乱码、或时效性私人联络信息混入常青页面 | **先修质量再推流**：纠错字、重跑人工/ASR 校对字幕、剥离过期私信引流文案 |
 
 ---
 
 ## 四、首批评级改写包（20 条真实视频与剧集实操清单）
 
-> 以下 20 条全部取自本机仓库真实资产（13 条 `h5-zentube` 真实视频 ID + 4 条《每日一问》已完片剧集 + 3 条《师父行脚100天》待批分镜示例），所有结论严格核对原文/GEO 摘要，不编造任何未出现在原文中的说法。
+> 20 条示例包括 13 条开示视频、4 条《每日一问》剧集和 3 条未制作的《师父行脚100天》分镜。标题和简介均为编辑草稿，引用前须与相应经本、字幕及开示核对。
 
 ### 组 A：ZenTube 真实短标题 / 模糊标题 / 质量异常急救（8 条）
 
 | # | 视频 ID / 链接 | 原标题 | 评级 | 核心诊断 | 改写后中文 SEO/GEO 标题 | 英文/海外参考标题 | 简介直答摘要与行动备注（含 `?ch=`） |
 |---|---|---|---|---|---|---|---|
 | **01** | [`waNk8V6Ufz6`](https://www.buddhachat.online/videos/video/waNk8V6Ufz6) | `三分钟佛法` | **C 级** | 仅 5 字且时长与实际“十分钟入门”不符，零入门关键词 | `十分钟佛法入门：零基础学佛从哪里开始修？戒定慧与入门经书` | `Buddhism for Beginners in 10 Minutes: Where to Start & Core Sutras` | **直答**：十分钟把握佛法核心——以戒定慧对治贪嗔痴，出家在家皆可修，推荐从《心经》《金刚经》入手，以烦恼减少、智慧增长检验进展。**互链**：`xuefo-rumen` + `/download?ch=vid-qa-wank8v6ufz6` |
-| **02** | [`_fU1kYQsuGR`](https://www.buddhachat.online/videos/video/_fU1kYQsuGR) | `超度` | **C 级** | 2 字裸词，既无搜索问句也无出处，极易被误判为低质短片 | `佛教超度的真正含义是什么？《阿含经》中佛陀以戒定慧度众生的故事` | `What Does Buddhist Liberation (Chaodu) Really Mean? An Agama Sutra Story` | **直答**：借《阿含经》佛陀以三皈五戒、八正道与四无量心救度众生的因缘，说明真正超度是以正法助众生离苦，而非迷信仪式。**互链**：`chaodu-jisi` + `/download?ch=vid-qa-fu1kyqsugr` |
+| **02** | [`_fU1kYQsuGR`](https://www.buddhachat.online/videos/video/_fU1kYQsuGR) | `超度` | **C 级** | 2 字裸词，既无搜索问句也无出处，极易被误判为低质短片 | `佛教超度的真正含义是什么？从戒定慧谈如何帮助众生离苦` | `What Does Buddhist Liberation (Chaodu) Really Mean? A Teacher’s Explanation` | **直答**：讲者以三皈五戒、八正道与四无量心为例，说明真正超度是以正法助众生离苦，而非迷信仪式。**互链**：`chaodu-jisi` + `/download?ch=vid-qa-fu1kyqsugr` |
 | **03** | [`UwWNDUfyxL9`](https://www.buddhachat.online/videos/video/UwWNDUfyxL9) | `愣嚴咒` | **D 级** | ① 错别字（“愣”应为“楞”）；② 实查字幕仅重复“咒语+编号”，无法支撑有效摘要 | **【先校对字幕再改】** `《楞严咒》念诵与持咒入门指引（待核实主讲与字幕）` | `[Hold for Caption Fix] Shurangama Mantra Recitation Guide` | **整改动作**：严禁直接推流。先核查原音频并修复字幕，同步将标题错字由“愣”改为“楞”，补齐正见持咒要点后再挂载 `chizhou` 与 `/download?ch=vid-sutra-lengyanzhou` |
 | **04** | [`rMTjfjAI0t8`](https://www.buddhachat.online/videos/video/rMTjfjAI0t8) | `《佛说观无量寿经》第2讲` | **B 级** | 缺主讲法师与本讲核心议题，且与同库另一条“第2讲”极易产生重复页竞争 | `《佛说观无量寿经》第2讲：如何以净业三福与信愿念佛安顿生死？` | `Contemplation Sutra Lecture 2: Facing Impermanence Through Pure Land Practice` | **直答**：续述阿阇世王因缘，说明临终坦然面对生死仰赖平日信愿念佛、净业三福与发菩提心，看破生死并非轻生而是珍惜修学人身。**互链**：`amituojing` + `/download?ch=vid-sutra-guanwuliangshou-02` |
-| **05** | [`9Gqlxd_VVRp`](https://www.buddhachat.online/videos/video/9Gqlxd_VVRp) | `供斋｜真严法师` | **D 级** | ① 标题过短无搜索意图；② 实查摘要含“私信联系通义居士”时效活动引流，不适合常青 SEO | `寺院素食供斋的意义与积福方式｜真严法师分享（历史活动记录）` | `The Meaning of Vegetarian Food Offerings (Gongzhai) in Buddhism | Master Zhenyan` | **整改动作**：简介前置“以清净素食供佛、培养虔诚与布施福德”的常青科普直答，**剥离或标注过期私信联络信息**；互链 `baifo-shaoxiang` + `/download?ch=vid-qa-9gqlxdvvrp` |
+| **05** | [`9Gqlxd_VVRp`](https://www.buddhachat.online/videos/video/9Gqlxd_VVRp) | `供斋｜真严法师` | **D 级** | ① 标题过短无搜索意图；② 摘要含过期活动的私信联络提示，不适合常青 SEO | `寺院素食供斋的意义与积福方式｜真严法师分享（历史活动记录）` | `The Meaning of Vegetarian Food Offerings (Gongzhai) in Buddhism | Master Zhenyan` | **整改动作**：简介前置“以清净素食供佛、培养虔诚与布施福德”的常青科普直答，**剥离或标注过期私信联络信息**；互链 `baifo-shaoxiang` + `/download?ch=vid-qa-9gqlxdvvrp` |
 | **06** | [`er_UCW17SzX`](https://www.buddhachat.online/videos/video/er_UCW17SzX) | `腊八节，听我“胡说八道”` | **C 级** | 纯口语调侃，完全埋没了“腊八节佛陀成道 + 四圣谛 + 八正道”超高价值搜索词 | `腊八节为何纪念佛陀成道？妙华法师讲苦集灭道与八正道实践` | `Why Laba Festival Celebrates the Buddha's Awakening: Four Noble Truths & Eightfold Path` | **直答**：妙华法师从腊八节佛陀菩提树下悟道讲起，直解初转法轮的苦集灭道四圣谛与八正道，强调佛法贵在真心实行以断除烦恼。**互链**：`sanyin-sidi` + `/download?ch=vid-qa-erucw17szx` |
 | **07** | [`ql_J4PVx708`](https://www.buddhachat.online/videos/video/ql_J4PVx708) | `师傅烙饼子——真严法师` | **C 级** | 缺“寺院素食/斋饭”核心搜索词，易被归类为普通美食短视频 | `寺院素食斋饭怎么做？真严法师示范少油少盐传统烙饼做法` | `Simple Buddhist Temple Vegetarian Flatbread: Mindful Cooking with Master Zhenyan` | **直答**：以最简食材展示寺院素食日常——揉面、醒面、压卷与勤翻面缺一不可，少油少盐保留原味，呈现惜福清净的寺院饮食文化。**互链**：`sushi-husheng` + `/download?ch=vid-qa-qlj4pvx708` |
 | **08** | [`DB6na8gBWx2`](https://www.buddhachat.online/videos/video/DB6na8gBWx2) | `地藏經會「招陰」？` | **B 级** | 仅繁体短问句，缺“在家/晚上念地藏经”高频搜索词与明确安心结论 | `在家晚上念《地藏经》会招阴吗？正信佛法破除诵经恐惧与禁忌` | `Is It Safe to Recite the Ksitigarbha Sutra at Home at Night? Dispelling Myths` | **直答**：在家或晚上诵读《地藏经》绝不会“招阴”。经中提及地狱与鬼王属于因果教化，诵经核心是以清净光明与慈悲善念利益生者与亡者。**互链**：`dizangjing` + `/download?ch=vid-qa-db6na8gbwx2` |
@@ -95,7 +95,7 @@
 
 | # | 视频 ID / 链接 | 原标题 | 评级 | 改写后中文 SEO/GEO 标题 | 英文/海外发布标题 | 结构化简介要点 + 置顶评论要点 + `?ch=` |
 |---|---|---|---|---|---|---|
-| **09** | [`3ZgQg9ex6xN`](https://www.buddhachat.online/videos/video/3ZgQg9ex6xN) | `心经为何是佛法核心`（原分享描述硬编码9字） | **B 级** | `《心经》为什么是佛法核心？观自在菩萨的修行方法、过程与结果｜源慧法师` | `Why the Heart Sutra Summarizes All Buddhism: Method, Process & Awakening | Ven. Yuanhui` | **直答**：首句“观自在菩萨，行深般若波罗蜜多时，照见五蕴皆空，度一切苦厄”完整涵盖方法（观自在）、过程（行深般若）与结果（照见空性离苦）。**实修衔接**：App 每日诵读/抄写《心经》；`/download?ch=vid-qa-3zgqg9ex6xn` |
+| **09** | [`3ZgQg9ex6xN`](https://www.buddhachat.online/videos/video/3ZgQg9ex6xN) | `心经为何是佛法核心`（原分享描述硬编码9字） | **B 级** | `《心经》为什么是佛法核心？观自在菩萨的修行方法、过程与结果｜源慧法师` | `Why the Heart Sutra Summarizes All Buddhism: Method, Process & Awakening | Ven. Yuanhui` | **直答**：玄奘译本首句为“观自在菩萨，行深般若波罗蜜多时，照见五蕴皆空，度一切苦厄”。**讲者释义**：这句话涵盖方法（观自在）、过程（行深般若）与结果（照见空性离苦）。**实修衔接**：App 每日诵读/抄写《心经》；`/download?ch=vid-qa-3zgqg9ex6xn` |
 | **10** | [`2xca5iBPtCs`](https://www.buddhachat.online/videos/video/2xca5iBPtCs) | `日常生活如何做到觉照`（原分享描述硬编码9字） | **B 级** | `日常生活中如何做到觉照？一分钟分清“觉察”与“照顾”｜源慧法师` | `How to Practice Everyday Mindfulness (Juezhao): Awareness vs. Caring | Ven. Yuanhui` | **直答**：觉是当下知道自己的言行与起心动念，照是如镜子般无分别地显现并照顾念头，而非事后自责评判。**实修衔接**：App 心境月历每日回观；`/download?ch=vid-qa-2xca5ibptcs` |
 | **11** | [`0RrWeAeo8sI`](https://www.buddhachat.online/videos/video/0RrWeAeo8sI) | `心是什么？如何安住？` | **B 级** | `佛教说的“心”是什么？总在焦虑过去未来如何安住当下｜源慧法师` | `What Is Mind in Buddhism? Returning from Overthinking to Present Awareness | Ven. Yuanhui` | **直答**：头脑只在过去与未来打转，而真如本心如镜般只显现当下；安住于心即从头脑思虑回到当下觉知。**实修衔接**：每日 5 分钟静坐引导课；`/download?ch=vid-qa-0rrweaeo8si` |
 | **12** | [`ecMMjMgmiFg`](https://www.buddhachat.online/videos/video/ecMMjMgmiFg) | `打坐被声音吓到怎么办？` | **A 级** | `打坐被声音吓到、静不下来怎么办？法师教你借声音练抗干扰定力｜源慧法师` | `Startled by Noise During Meditation? How to Train Steadiness Without Fighting Sound` | **直答**：放下“打坐必须绝对安静”的预设，听见声音时不抗拒也不跟随，外界声响反而能成为锻炼专注与定力的助缘。**实修衔接**：197 门师父静坐引导课 + 数字禅房佛乐；`/download?ch=vid-practice-ecmmjmgmifg` |
@@ -112,7 +112,7 @@
 
 ### 组 D：《师父行脚100天》待批短剧双锚定示范模板（3 条，仅作规范示例，严守停顿点）
 
-> **停顿点提示**：以下 3 条取自 `百集分镜.json` 真实剧情线，**仅用于在负责人批准立项开拍后统一上线标题与简介规范**，当前不做画图、配音、制片或任何发布动作。
+> **停顿点提示**：以下 3 条仅展示标题和简介的写法，项目处于暂停状态，尚未制作或发布。
 
 | # | 分镜编号与原集名 | 评级（按搜索潜力） | 双锚定示范标题（悬念钩子 + 佛教/人生搜索词） | 英文示范标题 | 简介直答结构示范 + `?ch=` |
 |---|---|---|---|---|---|
@@ -123,9 +123,9 @@
 ---
 
 ## 五、下一步落地衔接清单（待审核后分阶段执行）
-1. **视频站前端/SSR 改造（`h5-zentube` 后续独立 PR）**：当原 `video.title` 长度 ≤12 字或命中裸词规则且 `videoGeo.seoSubtitle` 可用时，页面 `<title>` 与 `VideoObject.name` 自动采用 `seoSubtitle`；解除 `buildVideoShareDescription` 对源慧视频 9 字硬编码限制；补齐 `Clip` 章节与带 `?ch=zentube-video` 的修行模式入口。
+1. **视频详情页**：用核准的摘要补充含义不明的标题，按内容编写分享简介，并列出章节和相关修行练习。
 2. **数据质量清零（2 条 D 级视频先修再推）**：优先核查 `UwWNDUfyxL9`（错字+字幕损坏）与 `9Gqlxd_VVRp`（历史私信引流文案清理），并批量扫描全库 1,857 条视频是否存在同类型错字或异常字幕。
-3. **《每日一问》已完片 76+ 集批处理草稿**：按组 C 模板一键生成中英双语发布包草稿，待负责人抽检后分批分发至 YouTube / 视频号 / B站 / 小红书，全程用 `?ch=vid-dailyq-epXXX` 归因追踪下载转化。
+3. **《每日一问》双语草稿**：按组 C 模板整理标题与简介，经审核后再分批发布。
 
 ---
 

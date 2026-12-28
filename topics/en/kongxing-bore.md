@@ -1,6 +1,6 @@
 # Emptiness (Sunyata) & Prajna Wisdom Explained Clearly
 
-> **Direct Answer**: In Buddhism, emptiness does not mean that nothing exists or that reality is blank. It means that all phenomena arise through causes, conditions, and perceptions, and therefore possess no independent, permanent self-nature. “Form is emptiness; emptiness is form” expresses this relationship: things are intelligible through dependent origination, yet empty of inherent existence. Prajñā wisdom uses this insight to dismantle attachment and conceptual extremes without rejecting the conventional world. Practicing this view brings us closer to seeing reality as it is.
+> **Direct Answer**: In Buddhism, emptiness does not mean that nothing exists or that reality is blank. It means that all phenomena arise through causes, conditions, and perceptions, and therefore possess no independent, permanent self-nature. The English rendering “form is emptiness, emptiness is form” expresses this relationship: things are intelligible through dependent origination, yet empty of inherent existence. Prajñā wisdom uses this insight to dismantle attachment and conceptual extremes without rejecting the conventional world. Practicing this view brings us closer to seeing reality as it is.
 
 - Full Interactive Guide on BuddhaChat: https://www.buddhachat.online/dharma/en/kongxing-bore/
 - Simplified Chinese: https://www.buddhachat.online/dharma/kongxing-bore/ | Traditional Chinese: https://www.buddhachat.online/dharma/zh-hant/kongxing-bore/

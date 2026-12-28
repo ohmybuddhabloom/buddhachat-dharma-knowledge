@@ -1,6 +1,6 @@
 # Avatamsaka Sutra & Samantabhadra Vows
 
-> **Direct Answer**: The Avatamsaka Sutra presents dependent arising within the Dharmadhatu: every phenomenon is interconnected, and each contains within it the whole. “One is all, and all is one” expresses this non-dual vision rather than a literal identity. The Samantabhadra Vows translate that vision into practice. Through reverence, giving, celebration of others’ merits, dedication of good actions, and compassionate service, practitioners purify the mind, strengthen bodhicitta, and advance toward complete awakening.
+> **Direct Answer**: The Avatamsaka Sutra presents dependent arising within the Dharmadhatu: every phenomenon is interconnected, and each contains within it the whole. As a paraphrase, “one is all, and all is one” expresses this non-dual vision rather than a literal identity. The Samantabhadra Vows translate that vision into practice. Through reverence, giving, celebration of others’ merits, dedication of good actions, and compassionate service, practitioners purify the mind, strengthen bodhicitta, and advance toward complete awakening.
 
 - Full Interactive Guide on BuddhaChat: https://www.buddhachat.online/dharma/en/huayan/
 - Simplified Chinese: https://www.buddhachat.online/dharma/huayan/ | Traditional Chinese: https://www.buddhachat.online/dharma/zh-hant/huayan/
@@ -12,7 +12,7 @@
 - Practice develops compassion, wisdom, and an unshakable resolve toward awakening
 
 ## Frequently Asked Questions
-### What does “one is all, and all is one” mean in the Avatamsaka Sutra?
+### How does the phrase “one is all, and all is one” illustrate Huayan thought?
 
 The phrase means that each part of reality is intimately connected with every other part and with the whole. Nothing exists in complete isolation. “One” is therefore not a separate substance opposed to “all”; each particular thing reveals the entire Dharmadhatu, while the whole is concretely present in each thing.
 

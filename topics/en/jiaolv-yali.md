@@ -1,6 +1,6 @@
 # Overcoming Anxiety, Stress & Burnout Through Dharma
 
-> **Direct Answer**: Buddhist practice does not ask you to fight anxiety or force yourself into instant calm. It helps you understand how fear, attachment, and imagination intensify inner conflict. Dependent origination shows that difficult states arise from changing conditions; impermanence reveals that thoughts and pressures will pass; mindfulness lets you experience them without automatically obeying them. Meditation, ethical discipline, compassion, and supportive community can restore steadiness. If anxiety is severe, persistent, or disrupts daily life, combine Buddhist practice with professional mental-health and medical care.
+> **Direct Answer**: Buddhist practice does not ask you to fight anxiety or force yourself into instant calm. It helps you understand how fear, attachment, and imagination intensify inner conflict. Dependent origination shows that difficult states arise from changing conditions; impermanence reveals that thoughts and pressures will pass; mindfulness lets you experience them without automatically obeying them. Meditation and reflection are personal practices, not treatments for anxiety. If anxiety is severe, persistent, or disrupts daily life, combine Buddhist practice with professional mental-health and medical care.
 
 - Full Interactive Guide on BuddhaChat: https://www.buddhachat.online/dharma/en/jiaolv-yali/
 - Simplified Chinese: https://www.buddhachat.online/dharma/jiaolv-yali/ | Traditional Chinese: https://www.buddhachat.online/dharma/zh-hant/jiaolv-yali/

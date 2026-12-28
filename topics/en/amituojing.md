@@ -1,6 +1,6 @@
 # Amitabha Sutra & Pure Land Scriptures
 
-> **Direct Answer**: The Amitabha Sutra presents trusting in Amitabha Buddha, reciting his name, and aspiring for rebirth in Sukhavati as the central path taught in the shorter Pure Land scripture. Together with the Infinite Life Sutra and the Infinite Ornament Sutra, it forms the traditional Pure Land canon. These texts describe Amitabha’s great vows, the Buddha’s presence, the assembly of bodhisattvas, and the benefits of the Western Pure Land. Recitation of the Buddha’s name is a principal practice, supported by hearing the scriptures, ethical conduct, vows, and other wholesome actions.
+> **Direct Answer**: The Amitabha Sutra presents trusting in Amitabha Buddha, reciting his name, and aspiring for rebirth in Sukhavati as the central path taught in the shorter Pure Land scripture. Together with the Infinite Life Sutra and the Contemplation Sutra, it forms the traditional Pure Land canon. These texts describe Amitabha’s great vows, the Buddha’s presence, the assembly of bodhisattvas, and the benefits of the Western Pure Land. Recitation of the Buddha’s name is a principal practice, supported by hearing the scriptures, ethical conduct, vows, and other wholesome actions.
 
 - Full Interactive Guide on BuddhaChat: https://www.buddhachat.online/dharma/en/amituojing/
 - Simplified Chinese: https://www.buddhachat.online/dharma/amituojing/ | Traditional Chinese: https://www.buddhachat.online/dharma/zh-hant/amituojing/
@@ -14,7 +14,7 @@
 ## Frequently Asked Questions
 ### What are the three Pure Land scriptures?
 
-They are the Amitabha Sutra, the Infinite Life Sutra, and the Infinite Ornament Sutra. Together they describe Amitabha Buddha, his great vows, Sukhavati, the practice of reciting the Buddha’s name, and the benefits of rebirth in the Western Pure Land.
+They are the Amitabha Sutra, the Infinite Life Sutra, and the Contemplation Sutra. Together they describe Amitabha Buddha, his great vows, Sukhavati, the practice of reciting the Buddha’s name, and the benefits of rebirth in the Western Pure Land.
 
 ### Is reciting Amitabha’s name the only way to attain rebirth?
 
@@ -22,7 +22,7 @@ The Pure Land teachings generally emphasize faith, aspiration, and practice in h
 
 ### Which Pure Land scripture should a beginner study first?
 
-The Amitabha Sutra is often recommended first because its narrative is direct and relatively concise. It introduces Sukhavati and the practice of holding the Buddha’s name. Readers can later study the Infinite Life Sutra and Infinite Ornament Sutra for fuller accounts of Amitabha’s vows and merits.
+The Amitabha Sutra is often recommended first because its narrative is direct and relatively concise. It introduces Sukhavati and the practice of holding the Buddha’s name. Readers can later study the Infinite Life Sutra and Contemplation Sutra for fuller accounts of Amitabha’s vows and merits.
 
 ## Related Master Dharma Talks (with Multilingual Subtitles)
 - [臨命終跟白光走就對了嗎？-大安法師現場答疑](https://www.buddhachat.online/videos/video/zomlWVYCod8) — 大安法师

@@ -1,6 +1,6 @@
 # Calming Insomnia & Digital Overload with Mindfulness
 
-> **Direct Answer**: Mindfulness does not mean forcing yourself to empty your mind or fall asleep immediately. Instead, notice tension, thoughts, and bodily sensations without judgment, then gently return attention to the breath. This practice may reduce the struggle with insomnia and recurring dreams. For phone addiction and information overload, combine mindfulness with delayed notifications, scheduled screen-free periods, and fewer incoming tasks. Persistent insomnia, frequent nightmares, or severe distress deserves professional assessment.
+> **Direct Answer**: Mindfulness does not mean forcing yourself to empty your mind or fall asleep immediately. Instead, notice tension, thoughts, and bodily sensations without judgment, then gently return attention to the breath. Treat this as an exercise in awareness, without expecting a particular effect on sleep or dreams. For phone addiction and information overload, combine mindfulness with delayed notifications, scheduled screen-free periods, and fewer incoming tasks. Persistent insomnia, frequent nightmares, or severe distress deserves professional assessment.
 
 - Full Interactive Guide on BuddhaChat: https://www.buddhachat.online/dharma/en/shimian-neihao/
 - Simplified Chinese: https://www.buddhachat.online/dharma/shimian-neihao/ | Traditional Chinese: https://www.buddhachat.online/dharma/zh-hant/shimian-neihao/
@@ -14,7 +14,7 @@
 ## Frequently Asked Questions
 ### Can mindfulness actually improve insomnia?
 
-Mindfulness cannot guarantee immediate sleep, but it can help identify and reduce bedtime tension, rumination, and physical arousal. Regular practice is often more useful than trying to relax intensely at the last moment. If insomnia continues for several weeks, consider consulting a healthcare or mental health professional.
+You can notice thoughts, breathing, and bodily sensations without trying to force sleep. This exercise does not guarantee better sleep or replace treatment. Consult a healthcare professional if insomnia persists or disrupts daily life.
 
 ### Should I try not to think when I have many dreams?
 

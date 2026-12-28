@@ -173,3 +173,20 @@ test('INV-11: direct Heart Sutra quotations preserve the translation of Xuanzang
   const wrong = /行深波若|观照五蕴皆空|无苦无慧|无明尽[，、]无老死/;
   assert.deepEqual(pages.filter(([, text]) => wrong.test(text)).map(([file]) => file), []);
 });
+
+test('INV-12: quoted passages use the cited editions and omit stale personal solicitations', () => {
+  const corpus = new Map(pages);
+  const readings = [
+    ['qa-top50/26-article-yuanhui-129-q001.md', '无无明亦无无明尽，乃至无老死亦无老死尽'],
+    ['qa-top50/27-article-yuanhui-037-q007.md', '若以色见我，以音声求我，是人行邪道，不能见如来'],
+    ['qa-top50/30-article-yuanhui-016-q013.md', '归元性无二，方便有多门'],
+    ['qa-top50/31-article-yuanhui-013-q006.md', '无一众生而不具有如来智慧，但以妄想颠倒执著而不证得'],
+    ['qa-top50/31-article-yuanhui-013-q006.md', '先立无念为宗，无相为体，无住为本'],
+    ['topics/zh/dizangjing.md', '将此深心奉尘刹'],
+    ['topics/zh/xinjing.md', '无苦集灭道，无智亦无得'],
+  ];
+  for (const [file, excerpt] of readings) assert.ok(corpus.get(file).includes(excerpt), file);
+  for (const [file, text] of pages) {
+    assert.doesNotMatch(text, /私信联系|六耳圆通|《无量庄严经》|six perfections of hearing|Infinite Ornament Sutra/i, file);
+  }
+});

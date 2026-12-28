@@ -45,6 +45,6 @@
 - [很多临终的人都会描述“看到光、亲人”，这些画面在不同文化里都惊人相似。您觉得这种现象是真实还是幻觉？——万行法师](https://www.buddhachat.online/videos/video/PP9IrD9mMba)（萬行法師 Master WanXing）— 法师认为，临终前看到光、亲人或美好梦境，可理解为心灵开始连接更高维度。依其讲解，生前心地单纯、善良并积累福报者，更容易出现此类景象；平日所造
 - [什么是“六道”？我们如何去往每个“道”？——万行法师](https://www.buddhachat.online/videos/video/PLCHVe-KGhp)（萬行法師 Master WanXing）— 法师以“六种频率”解释六道轮回：临终后所进入的境界，取决于生前的心态、行为与修为。嗔恨好斗易与三恶道相应，善良包容、愿意付出，则更可能与天道
 - [人死如灯灭，谁能证明？](https://www.buddhachat.online/videos/video/ys7xrWIey5J)（妙华法师）— 人死后是否有来世，不能靠解剖身体寻找灵魂来证明，而要通过修行获得的智慧与境界认识；未证得者只能借比喻和推理讨论，无法让对方直接看见。
-- [生娃是个技术活](https://www.buddhachat.online/videos/video/yYxIlqokBn9)（妙华法师）— 本讲依《包胎经》说明投胎婴灵本无男女差别、佛性平等，并借顺产逆产讨论业因与自然之道；涉及胎儿发育及生产方式的医学判断，应以现代医学为准。
+- [生娃是个技术活](https://www.buddhachat.online/videos/video/yYxIlqokBn9)（妙华法师）— 讲者按个人理解说明投胎婴灵本无男女差别、佛性平等，并借顺产逆产讨论业因与自然之道；涉及胎儿发育及生产方式的医学判断，应以现代医学为准。
 - [农历七月十五佛欢喜日，到底佛欢喜的是什么？这里面有没有一些典故？——万行法师](https://www.buddhachat.online/videos/video/sbpU3uBt3Lq)（萬行法師 Master WanXing）— 佛欢喜日源于佛陀四十四众弟子结夏安居圆满。弟子们彼此敞开心扉、交流分享并汇报修学心得，佛见众生坦诚互助，故而欢喜。
 - [百年之后，我去了哪里？](https://www.buddhachat.online/videos/video/sMwZPTZ6QTk)（妙华法师）— 这期以天子死后投生天界、享福后仍会堕落为例，说明中阴身与业果流转。人生必然经历死亡、疾病、衰老等无常，财富也难恒久 possessed，所有

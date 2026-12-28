@@ -42,7 +42,7 @@
 - [让自己成为一个观察者](https://www.buddhachat.online/videos/video/DlGKGuuChQI)（釋源慧）— 真正的觉知，是以内在不随念头驰逐、外在不随环境攀缘的方式活在当下。所见色声香味触与思想情绪皆是显现，觉知应不选择、不反应，透见其本来性质。
 - [当心静下来，时间会如何变化？](https://www.buddhachat.online/videos/video/u3tPcSSNfOP)（釋源慧）— 时间本身并未改变，心静时对快慢的感受会随情绪与注意力变化。急于摆脱时觉得漫长，紧抓快乐时觉得飞快，觉察当下则能改变主观时间感。
 - [固執已見](https://www.buddhachat.online/videos/video/WdgKnxbakGs)（開見）— 固执己见不只是脾气问题，更深层是把观点、立场和感受等同于自我。当意见被否定时便感到自我受损，人便困在自我中心；放下我执、开放心量，才能体悟空
-- [【源慧法师】众生皆有佛性，人人可以成佛](https://www.buddhachat.online/videos/video/pxWGWBXpZbI)（釋源慧）— 源慧法师认为，众生皆具如来智慧德相，妄想执着只是遮蔽佛性。佛性被界定为不生不灭、不垢不净、不增不减；要证得它，须先认识佛性是什么，并从自身寻
+- [【源慧法师】众生皆有佛性，人人可以成佛](https://www.buddhachat.online/videos/video/pxWGWBXpZbI)（釋源慧）— 源慧法师认为，众生皆具如来智慧德相，妄想执着只是遮蔽佛性。讲者借《心经》描述诸法空相的语句来阐释佛性；要证得它，须先认识佛性是什么，并从自身寻
 - [通过头脑的思考能不能获得确定的答案？](https://www.buddhachat.online/videos/video/h6qlQYVEYwB)（釋源慧）— 头脑通常想获得一个确定答案，但世界处于不断变化之中，不能被固定为永恒结论。讲者认为真理来自实践与整个过程，只能在持续践行的道路上显现，而非停
 - [成住坏空，无时不在](https://www.buddhachat.online/videos/video/eYA2CjrFNPU)（釋源慧）— 成住坏空并非遥远的变化，而是从事物出现的一刻便已开始的生灭过程。身体细胞、房屋及物质世界都在持续变化，只是变化速度不同；觉察这一点，有助于理
 - [禪修答疑：對抗貪欲就是要捨棄一切美好嗎？](https://www.buddhachat.online/videos/video/xpjW9etcYzr)（釋源慧）— 不贪不是把所有美好事物舍弃，也不是拒绝金钱、美食和感情，而是清醒地使用它们，不以占有为目的。明白财富、事业和关系都会变化、不能永远拥有，执着

@@ -43,7 +43,7 @@
 - [為什麼到寺院會忍不住想要流淚？](https://www.buddhachat.online/videos/video/CJchaBlFvEI)（釋源慧）— 源慧法师认为，人在寺院或神圣场所流泪，是因为重新触及自己本来的如来身份，却尚未真正认识本自具足的力量。原文强调，妄想、分别与执着使人局限在身
 - [找到你兜裡本來就有的那“一千塊”](https://www.buddhachat.online/videos/video/Uk0ToV2yKPe)（釋源慧）— 佛教所说的修心，不是寻找或制造一个“心”，而是觉察并回归本自具足、原本存在的自性。觉性不生不灭，不因修行增减；修行是在找回它，并将其用于生活
 - [修行不是在嘴巴上修，也不是在形式上修](https://www.buddhachat.online/videos/video/49TwCsp1RQO)（釋源慧）— 修行不只在口头自称或完成功课形式上，更应落实在行为、思想和待人接物中。真正入道与解脱，要从觉性和内心用功，培养慈悲、智慧与无私。
-- [【源慧法师】众生皆有佛性，人人可以成佛](https://www.buddhachat.online/videos/video/pxWGWBXpZbI)（釋源慧）— 源慧法师认为，众生皆具如来智慧德相，妄想执着只是遮蔽佛性。佛性被界定为不生不灭、不垢不净、不增不减；要证得它，须先认识佛性是什么，并从自身寻
+- [【源慧法师】众生皆有佛性，人人可以成佛](https://www.buddhachat.online/videos/video/pxWGWBXpZbI)（釋源慧）— 源慧法师认为，众生皆具如来智慧德相，妄想执着只是遮蔽佛性。讲者借《心经》描述诸法空相的语句来阐释佛性；要证得它，须先认识佛性是什么，并从自身寻
 - [具備這3種能力，才算得上真正的實修](https://www.buddhachat.online/videos/video/_bocR21ajqH)（釋源慧）— 真正的实修包含三种能力：把散乱心聚焦于所观之法的能力、持续保持聚焦的能力，以及在言语声音等外界干扰下仍不散失的抗干扰能力。
 - [学会放下手中的杯子——源慧法师](https://www.buddhachat.online/videos/video/uCgcvfLYZz-)（釋源慧）— 放下不是否定本具能力，而是不再用执着遮蔽更多可能。手中紧握杯子如同被单一烦恼束缚；肯把杯子放下，原本被遮蔽的功能与智慧便能重新显现。
 - [Bardo and Nature of Mind](https://www.buddhachat.online/videos/video/sN62iGdXf5P)（咏给·明就·多杰仁波切Yongey Mingyur Rinpoche）— 多杰仁波切指出，一切佛法教言最终都指向认识心的真实本性。平常的概念心与二元分别如云遮蔽佛性，但智慧、慈悲和觉悟仍会从日常生活的缝隙中显现；觉

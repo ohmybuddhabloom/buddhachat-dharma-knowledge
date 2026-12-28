@@ -39,7 +39,7 @@
 
 ## 精选法师开示视频
 - [Heart Sutra at Whittier College: Listening to Great Masters, Episode 1 (Part 1)](https://www.buddhachat.online/videos/video/AGi1aIEQtUU)（星雲大師 (Venerable Master Hsing Yun)）— 星云大师以《心经》为核心，说明般若并非抽象知识，而是帮助人认识真实自我、洞察宇宙缘起的智慧。释迦牟尼佛长期宣说般若经典，印证般若在佛法体系中
-- [妙华法师 解悟华严16](https://www.buddhachat.online/videos/video/-0aX0Qf2XE4)（妙华法师）— 《华严经》的“一多无碍”强调事相各别而理体融通，各守本分、互不妨碍；修行既应一门深入，也不应排斥其他善法与宗派。
+- [妙华法师 解悟华严16](https://www.buddhachat.online/videos/video/-0aX0Qf2XE4)（妙华法师）— 讲者以“一多无碍”释读《华严经》，强调事相各别而理体融通，各守本分、互不妨碍；修行既应一门深入，也不应排斥其他善法与宗派。
 - [禪修答疑：你現有的認知，其實都是你的妄想](https://www.buddhachat.online/videos/video/OO9-NeCuc0q)（釋源慧）— 人的感官和共同经验只能提供有限认知，未经觉察的认知会被当成真实并产生执着。佛陀指出，身体并非真正的我，永恒不变、不生不灭的佛性才是真正的我。
 - [六根和修行的关系](https://www.buddhachat.online/videos/video/tRxgkQnl8S4)（妙华法师）— 六根是眼、耳、鼻、舌、身、意接受外境与修行的基础。法师认为，各根各有功德，修行应“分别而不分别”：体上不执著，作用上善分别，并可从耳根反闻自
 - [大修行人，从哪里来到哪去？](https://www.buddhachat.online/videos/video/qzgc-iEZemC)（妙华法师）— 大修行人可从他方佛国土、兜率天或人间再来娑婆世界。菩萨与众生并非固定身份，而是同一体的两面；修行者应以般若、无相无作无住破除身份执著，不能以
