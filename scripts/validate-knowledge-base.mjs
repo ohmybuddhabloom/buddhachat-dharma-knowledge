@@ -169,7 +169,7 @@ export function publicPageErrors(text) {
   const errors = [];
   if ([...excludedVideos].some(id => text.includes(id))) errors.push('excluded video');
   if (/待核草稿|审批流程|停顿点|待批短剧|站外.{0,5}稿件包|负责人批准|未经审批|待发稿/.test(text)) errors.push('internal draft');
-  if (/治[愈好病]|自愈基因|吸引财富|镇宅辟邪|增福延寿|精神分裂.{0,60}(消业|超度)|知之为乐|池州|天童寺|无余依识/.test(text)) errors.push('unsupported claim');
+  if (/治[愈好病]|手到病除|抑郁症.{0,12}都是这么来的|自愈基因|吸引财富|镇宅辟邪|增福延寿|精神分裂.{0,60}(消业|超度)|知之为乐|池州|天童寺|无余依识/.test(text)) errors.push('unsupported claim');
   if (/appgallery\.huawei\.com|apps\.apple\.com\/cn\/|app\.mi\.com|sj\.qq\.com|appstore\.vivo\.com\.cn/i.test(text)) errors.push('unsupported store');
   return errors;
 }
@@ -311,7 +311,7 @@ export function validateKnowledgeBase(repoRoot = DEFAULT_REPO_ROOT) {
     if (!curatedFiles.includes(file)) {
       for (const { target } of checkRelativeLinksInFile(file, repoRoot)) errors.push('Broken link: ' + target);
     }
-    if (/^- \[[^\n]*$/m.test(text) && text.split('\n').some(line => line.startsWith('- [') && !line.includes(']('))) {
+    if (text.split('\n').some(line => line.startsWith('- [') && !line.includes(']('))) {
       errors.push('Incomplete Markdown link in ' + path.relative(repoRoot, file));
     }
   }

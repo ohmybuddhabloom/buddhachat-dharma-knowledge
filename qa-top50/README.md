@@ -39,7 +39,7 @@
 | 33 | article | 释源慧法师 | 为什么说修行“进得去还要出得来”？ | `wangnian-sanluan` | https://yuanhui.buddhachat.online/articles/yuanhui-021-q003 |
 | 34 | article | 释源慧法师 | 修行中的保任是什么？保与任如何次第修学 | `zhizhuo-fangxia` | https://yuanhui.buddhachat.online/articles/yuanhui-011-q008 |
 | 35 | article | 释源慧法师 | 什么是火烧功德林？发脾气对修行功德有何影响 | `fennu-chenhen` | https://yuanhui.buddhachat.online/articles/yuanhui-014-q010 |
-| 36 | article | 释源慧法师 | 老人患老年痴呆的原因与应对方法 | `yinguo-yeli` | https://yuanhui.buddhachat.online/articles/yuanhui-020-q005 |
+| 36 | article | 释源慧法师 | 怎样陪伴出现认知变化的老人 | `shengbing-yangsheng` | https://yuanhui.buddhachat.online/articles/yuanhui-020-q005 |
 | 37 | article | 释源慧法师 | 佛教与现代科学如何看待外星人与飞碟现象 | `shengsi-wuchang` | https://yuanhui.buddhachat.online/articles/yuanhui-079-q008 |
 | 38 | article | 释源慧法师 | 考试时怎样才能减轻压力发挥得更好？ | `jiating-qinzi` | https://yuanhui.buddhachat.online/articles/yuanhui-013-q010 |
 | 39 | article | 释源慧法师 | 空降新部门做主管如何打开工作局面？职场管理智慧 | `zhichang-gongzuo` | https://yuanhui.buddhachat.online/articles/yuanhui-024-q001 |

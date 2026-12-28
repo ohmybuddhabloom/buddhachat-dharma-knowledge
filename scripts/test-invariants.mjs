@@ -151,7 +151,11 @@ test('INV-11: direct Heart Sutra quotations preserve the translation of Xuanzang
   const opening = '观自在菩萨，行深般若波罗蜜多时，照见五蕴皆空，度一切苦厄';
   const quotations = pages.flatMap(([, text]) =>
     [...text.matchAll(/“(观自在菩萨[^”\n]*)”/gu)].map(match => match[1]));
-  assert.ok(quotations.length >= 6);
+  // Check actual sources, not the number of times a subtitle was syndicated.
+  const corpus = new Map(pages);
+  for (const file of ['qa-top50/01-video-3ZgQg9ex6xN.md', 'qa-top50/26-article-yuanhui-129-q001.md']) {
+    assert.ok(corpus.get(file).includes('“' + opening + '”'), file);
+  }
   for (const passage of quotations) assert.equal(passage, opening);
   const wrong = /行深波若|观照五蕴皆空|无苦无慧|无明尽[，、]无老死/;
   assert.deepEqual(pages.filter(([, text]) => wrong.test(text)).map(([file]) => file), []);
@@ -172,7 +176,12 @@ test('INV-12: quoted passages use the cited editions and omit stale personal sol
     ['topics/zh/dizangjing.md', '将此深心奉尘刹'],
     ['topics/zh/xinjing.md', '无苦集灭道，无智亦无得'],
   ];
-  for (const [file, excerpt] of readings) assert.ok(corpus.get(file).includes(excerpt), file);
+  // A changed character must invalidate the reading even if another page quotes it correctly.
+  for (const [file, excerpt] of readings) {
+    const text = corpus.get(file);
+    assert.ok(text.includes(excerpt), file);
+    assert.equal(text.replaceAll(excerpt, '□' + excerpt.slice(1)).includes(excerpt), false);
+  }
   for (const [file, text] of pages) {
     assert.doesNotMatch(text, /私信联系|《断文经》|六耳圆通|《无量庄严经》|six perfections of hearing|Infinite Ornament Sutra/i, file);
   }
